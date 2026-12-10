@@ -2,6 +2,12 @@ name: Synchronize and deploy update API
 
 on:
   workflow_dispatch:
+    inputs:
+      product:
+        description: Product to synchronize
+        type: choice
+        default: all
+        options: [all, eaclip, omnitrigger, raishot]
   repository_dispatch:
     types: [release-published]
   push:
@@ -20,6 +26,8 @@ jobs:
     if: vars.UPDATE_API_ENABLED == 'true' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
+    env:
+      SYNC_PRODUCT: ${{ inputs.product || (github.event_name == 'repository_dispatch' && github.event.client_payload.product == 'raishot' && 'raishot') || 'all' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -35,14 +43,14 @@ jobs:
       - name: Synchronize complete published product Releases
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python scripts/sync_updates.py
+        run: python scripts/sync_updates.py --product "$SYNC_PRODUCT"
       - name: Commit manifest and decide whether deployment is needed
         id: plan
         env:
           EVENT_NAME: ${{ github.event_name }}
         run: |
           set -euo pipefail
-          git add public/eaclip/version.json public/omnitrigger/version.json
+          git add public/eaclip/version.json public/omnitrigger/version.json public/raishot/version.json
           deploy=false
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
@@ -51,7 +59,7 @@ jobs:
             git push origin HEAD:main
             deploy=true
           fi
-          if [[ "$EVENT_NAME" == push || "$EVENT_NAME" == workflow_dispatch ]] || ! python scripts/sync_updates.py --verify-api; then
+          if [[ "$EVENT_NAME" == push || "$EVENT_NAME" == workflow_dispatch ]] || ! python scripts/sync_updates.py --product "$SYNC_PRODUCT" --verify-api; then
             deploy=true
           fi
           echo "deploy=$deploy" >> "$GITHUB_OUTPUT"
@@ -74,4 +82,4 @@ jobs:
           fi
           npm run deploy
       - name: Verify the public API serves the synchronized version
-        run: python scripts/sync_updates.py --verify-api --attempts 40
+        run: python scripts/sync_updates.py --product "$SYNC_PRODUCT" --verify-api --attempts 40

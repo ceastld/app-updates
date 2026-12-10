@@ -1,9 +1,11 @@
 {
   "product": "raishot",
-  "release": "0.4.16",
-  "version": "0.4.16.0",
-  "publishedAt": "2026-10-27T11:12:59Z",
-  "downloadUrl": "https://github.com/ceastld/raishot/releases/download/v0.4.16/RaiShot.0.4.16.0.zip",
-  "sha256Url": "https://github.com/ceastld/raishot/releases/download/v0.4.16/RaiShot.0.4.16.0.zip.sha256",
-  "notes": "RaiShot 0.4.16"
+  "release": "0.4.19",
+  "version": "0.4.19.0",
+  "publishedAt": "2026-12-10T01:33:29Z",
+  "downloadUrl": "https://github.com/ceastld/raishot/releases/download/v0.4.19/RaiShot.0.4.19.0.zip",
+  "sha256Url": "https://github.com/ceastld/raishot/releases/download/v0.4.19/RaiShot.0.4.19.0.zip.sha256",
+  "sha256": "15e269d79e8c46620d4cfe38524a22b0e8604e6c7e1f91a193acc43d70fea5fb",
+  "size": 29609486,
+  "notes": "- 截图和图片编辑的工具组与识别按钮去掉旁边的小下拉。悬停主按钮会展开横向图标气泡，停在图标上可看工具名称，单击主按钮可直接使用当前工具或识别方式。\n- 气泡尖角指向按钮，靠屏幕边缘时会平移或翻向，窄屏放不下一排时会换行。设置中的工具栏预览也采用同样的按钮外观。\n\n真实窗口的工具栏交互与提示显示仍待实机验证。\n"
 }

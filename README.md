@@ -42,7 +42,13 @@ OmniTrigger 复用同一 Workers 静态资源、域名和部署作业。`scripts
 
 公开发行完成后，发布仓库向本仓库发送 `release-published` 通知，载荷为 `product=omnitrigger`、`repository=ceastld/omnitrigger`、`tag=v<版本>`。接收作业校验产品与标签身份，运行两种产品的同步和回归，通过同一 Cloudflare 作业部署并分别读回验证。现有 EA Clip 通知与稳定版本规则保持原样。发布仓库需要配置仅对本仓库具有 Contents: write 权限的 `APP_UPDATES_DISPATCH_TOKEN`，不能使用仅限发布仓库的内置 `GITHUB_TOKEN`。
 
-`scripts/sync_updates.py` 统一运行两种自动同步产品；其他产品清单仍手动维护。不新增服务端轮询、不创建产品 Release。
+`scripts/sync_updates.py` 统一运行各自动同步产品。其他产品清单仍手动维护。
+
+## RaiShot 正式版本同步
+
+RaiShot 使用同一个静态 API 和部署工作流。收到 `product=raishot`、`repository=ceastld/raishot`、`tag=v<版本>` 的 `release-published` 通知，或手动运行工作流选择 `product=raishot` 时，脚本只同步 RaiShot 的 GitHub 最新正式 Release。安装包、便携包与各自的 SHA-256 附件齐全后才更新清单，并读回线上响应验证部署结果。
+
+清单保留三段 `release`、四段 `version` 以及便携包的 `downloadUrl`、`sha256Url`，同时提供 GitHub 记录的 `sha256` 和 `size`。发布仓库通过相同权限范围的 `APP_UPDATES_DISPATCH_TOKEN` 发送事件。
 
 ## 本地验证与部署
 
