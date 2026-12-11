@@ -1,10 +1,14 @@
 import copy
+import hashlib
+import io
 import json
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
+from urllib.error import HTTPError
 
-from sync_eaclip import build_manifest, encode, sync, validate_notification, verify
+from sync_eaclip import build_manifest, encode, prefer_verified_mirror, sync, validate_notification, verify
 
 
 def release(version="0.32.5"):
@@ -24,6 +28,35 @@ def release(version="0.32.5"):
 
 
 class UpdateApiTests(unittest.TestCase):
+    def test_mirror_requires_exact_checksum_file_and_zip_and_falls_back_on_errors(self):
+        candidate = release()
+        files = {".zip": b"frozen ZIP", ".SHA256SUMS.txt": b"frozen checksums"}
+        for asset in candidate["assets"]:
+            for suffix, data in files.items():
+                if asset["name"].endswith(suffix):
+                    asset.update(size=len(data), digest="sha256:" + hashlib.sha256(data).hexdigest())
+        manifest = build_manifest(candidate)
+
+        def response(request, **_):
+            address = request.full_url
+            data = next(data for suffix, data in files.items() if address.endswith(suffix))
+            stream = io.BytesIO(data)
+            stream.status = 200
+            stream.geturl = lambda: address
+            return stream
+
+        with patch("sync_eaclip.urlopen", side_effect=response):
+            preferred = prefer_verified_mirror(manifest, candidate)
+            self.assertIn("quicker-pkgs.s3.bitiful.net", preferred["downloadUrl"])
+            self.assertIn("quicker-pkgs.s3.bitiful.net", preferred["sha256SumsUrl"])
+            self.assertEqual(manifest["sha256"], preferred["sha256"])
+            files[".zip"] = b"corrupted!"
+            self.assertEqual(manifest, prefer_verified_mirror(manifest, candidate))
+            files.update({".zip": b"frozen ZIP", ".SHA256SUMS.txt": b"wrong checksums"})
+            self.assertEqual(manifest, prefer_verified_mirror(manifest, candidate))
+        with patch("sync_eaclip.urlopen", side_effect=HTTPError("https://example.test/", 404, "missing", {}, None)):
+            self.assertEqual(manifest, prefer_verified_mirror(manifest, candidate))
+
     def test_release_notifications_require_the_expected_product_repository_and_stable_tag(self):
         event = {'client_payload': {'product': 'eaclip', 'repository': 'ceastld/eaclip', 'tag': 'rust-v0.32.6'}}
         self.assertEqual(validate_notification(event), 'rust-v0.32.6')

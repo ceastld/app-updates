@@ -1,5 +1,7 @@
 """Generate the small update API from a public, complete eaclip Release."""
 import argparse
+import hashlib
+from http.client import HTTPException
 import json
 import os
 from pathlib import Path
@@ -12,6 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "public/eaclip/version.json"
 API = "https://update.alinko.cc/eaclip/version.json"
 LATEST = "https://api.github.com/repos/ceastld/eaclip/releases/latest"
+MIRROR = "https://quicker-pkgs.s3.bitiful.net/eaclip"
 
 
 def get_json(address, authenticated=False):
@@ -91,6 +94,39 @@ def encode(value):
     return json.dumps(value, ensure_ascii=False, indent=2) + "\n"
 
 
+def matches_mirror_asset(address, size, digest):
+    if not re.fullmatch(r"sha256:[0-9a-fA-F]{64}", digest or ""):
+        return False
+    request = Request(address, headers={"User-Agent": "app-updates-eaclip", "Cache-Control": "no-cache"})
+    hasher = hashlib.sha256()
+    received = 0
+    with urlopen(request, timeout=20) as response:
+        if response.status != 200 or response.geturl() != address:
+            return False
+        while chunk := response.read(min(1024 * 1024, size + 1 - received)):
+            received += len(chunk)
+            if received > size:
+                return False
+            hasher.update(chunk)
+    return received == size and hasher.hexdigest() == digest[7:].lower()
+
+
+def prefer_verified_mirror(manifest, release):
+    version = manifest["release"]
+    stem = f"eaclip-{version}-windows-x64"
+    prefix = f"{MIRROR}/rust-v{version}/{stem}"
+    checksum_name = f"{stem}.SHA256SUMS.txt"
+    checksum = next(asset for asset in release["assets"] if asset["name"] == checksum_name)
+    try:
+        if (checksum["size"] <= 16 * 1024
+                and matches_mirror_asset(f"{prefix}.SHA256SUMS.txt", checksum["size"], checksum.get("digest"))
+                and matches_mirror_asset(f"{prefix}.zip", manifest["size"], f"sha256:{manifest['sha256']}")):
+            return dict(manifest, downloadUrl=f"{prefix}.zip", sha256SumsUrl=f"{prefix}.SHA256SUMS.txt")
+    except (OSError, HTTPException) as error:
+        print(f"Bitiful mirror verification failed: {error}")
+    return manifest
+
+
 def sync(manifest, path=MANIFEST):
     previous = json.loads(path.read_text(encoding="utf-8"))
     if version_tuple(manifest["release"]) < version_tuple(previous["release"]):
@@ -142,7 +178,7 @@ def main():
             if error.code not in (403, 404) or not os.environ.get("GH_TOKEN"):
                 raise
             release, _ = get_json(LATEST)
-        manifest = build_manifest(release)
+        manifest = prefer_verified_mirror(build_manifest(release), release)
         changed = sync(manifest)
         print(f"{'Updated' if changed else 'Unchanged'} eaclip: {manifest['version']}")
 
