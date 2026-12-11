@@ -3,8 +3,8 @@
   "release": "0.32.11",
   "version": "0.32.11.0",
   "publishedAt": "2026-12-11T12:17:01Z",
-  "downloadUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.32.11/eaclip-0.32.11-windows-x64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.32.11/eaclip-0.32.11-windows-x64.SHA256SUMS.txt",
+  "downloadUrl": "https://quicker-pkgs.s3.bitiful.net/eaclip/rust-v0.32.11/eaclip-0.32.11-windows-x64.zip",
+  "sha256SumsUrl": "https://quicker-pkgs.s3.bitiful.net/eaclip/rust-v0.32.11/eaclip-0.32.11-windows-x64.SHA256SUMS.txt",
   "sha256": "05c9d4ed2359188674f099a01bd7197ce4ae96d5bd1266ff7004b23da25f96c5",
   "size": 24090901,
   "notes": "# ClipHost 0.32.11 收藏列表排版\n\n- 收藏页和双列收藏侧栏沿用剪贴板的排版。字符数和文件数与正文末行底部对齐，省去独立的统计行。\n\n本版提供 Windows x64。升级沿用原有历史、收藏与设置。[下载便携包](https://github.com/ceastld/eaclip/releases/download/rust-v0.32.11/eaclip-0.32.11-windows-x64.zip)\n"
