@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.2.1",
-  "version": "0.2.1.0",
-  "publishedAt": "2026-11-13T09:34:36Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.2.1/OmniTrigger-0.2.1-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.2.1/SHA256SUMS.txt",
-  "sha256": "36a8bfeaca83dd2e27fdf637194d4ae149da96c823d89d6e205800cfa38d1c0c",
-  "size": 10290005,
-  "notes": "# OmniTrigger v0.2.1 · Windows 预览版\n\n## 安装与配置\n\n下载 `OmniTrigger-0.2.1-windows-x86_64-setup.exe`，按向导安装到当前 Windows 用户。开始菜单的 **OmniTrigger** 打开日常配置。原有绑定、动作目录、轮盘和外观仍从 `%LOCALAPPDATA%\\OmniTrigger` 读取，卸载和重装均保留。\n\n**OmniTrigger 测试** 打开独立的本机测试配置档。首次使用加载示例，之后保留上次编辑的内容，窗口标题显示测试标识。测试实例默认关闭键鼠监听，可以和日常实例并用。配置按本机 Windows 用户保存。\n\n便携版使用 `OmniTrigger-0.2.1-windows-x86_64.zip`。两种下载的摘要均见 `SHA256SUMS.txt`。建议使用 Windows 11 x64，需要 Microsoft Visual C++ v14 x64 运行库。安装程序和应用均未签名。\n\n## 相比首个预览版\n\n- 日常主窗口关闭后收至托盘，键鼠监听继续工作。单击图标恢复窗口，右键菜单可退出。测试窗口关闭即退出。\n- 设置页可检查更新、校验下载并重启到新版。\n- 鼠标手势支持显示轨迹和形状匹配，动作轮盘可以按应用配置。\n- 动作包支持 JavaScript 入口。浏览器连接器、轻量脚本宿主等依赖沿用各自的安装方式。\n\n## 验证范围\n\n发行 CI 验证工作区、示例配置、依赖许可、安装与重装、开始菜单入口以及安装器和便携 ZIP 的 SHA-256。系统保留组合、权限较高的窗口、第三方 Hook 和显示器驱动仍会影响实际行为。Windows 10 和不同硬件组合的完整兼容性尚待验证。\n\n\n源码提交：6acdf244a610c2b5de6a4a55333abe5b31c51374\n构建记录：https://github.com/ceastld/omnitrigger/actions/runs/43399396413\n"
+  "release": "0.3.0",
+  "version": "0.3.0.0",
+  "publishedAt": "2026-12-11T14:13:30Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.3.0/OmniTrigger-0.3.0-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.3.0/SHA256SUMS.txt",
+  "sha256": "68aef6a19c34f0d876b77b9fa347c0bf9ae1a05a0661c836e1980d6206e6e146",
+  "size": 16996160,
+  "notes": "# OmniTrigger v0.3.0 · Windows 预览版\n\n## 本版更新\n\n- 工作台更新了侧栏、触发器列表和详情、轮盘编辑器及应用图标。侧栏可以滚动，设置入口固定在底部。快速搜索、触发面板和快捷键录制可从侧栏打开。颜色主题支持深色、浅色和跟随系统。\n- 设置页新增全局触发器黑名单、应用场景和开机自启。选择进程时可查看应用图标和窗口标题。开机自启在登录 Windows 后从托盘开始监听。\n- 日常配置可在「设置 → 账号与同步」连接自建服务，同步主题、全局触发器黑名单和受支持的基础触发器。两端修改同一项时，可选择保留本机或使用云端。同步服务的启动方式和具体范围见[账号与数据同步](https://github.com/ceastld/omnitrigger/blob/v0.3.0/docs/ACCOUNT_WORKSPACE.md)。\n- 快速搜索扩充了精确计算、单位换算、文本和表格处理。文本差异表可定位两侧原文，精确区间运算可用于处理流程，并能按表格查看区间中心和半径。\n- 浏览器动作新增按最近普通窗口复制标签和搜索选中文本的工作流。使用这些动作需要安装兼容的浏览器连接器。\n\n## 安装与升级\n\n运行 `OmniTrigger-0.3.0-windows-x86_64-setup.exe` 为当前用户安装或覆盖升级。开始菜单的 **OmniTrigger** 打开日常配置，**OmniTrigger 测试** 打开独立的测试配置。覆盖安装会沿用已有配置。也可通过日常窗口的设置页检查更新。\n\n便携版为 `OmniTrigger-0.3.0-windows-x86_64.zip`，两种下载的摘要见 `SHA256SUMS.txt`。建议使用 Windows 11 x64，需要 Microsoft Visual C++ v14 x64 运行库。安装器和应用均未签名。\n\n## 验证范围\n\n发行工作流检查工作区、公开示例、依赖许可、安装器和便携包摘要，并验证安装、覆盖安装、卸载、配置保留和开始菜单入口。Windows 保留的组合键、高权限窗口以及其他软件的输入 Hook 仍可能影响监听。Windows 10 和不同硬件组合的完整兼容性尚待验证。\n\n\n源码提交：d61cdd08a978318c7ec4ac7243e87493e4d2019d\n构建记录：https://github.com/ceastld/omnitrigger/actions/runs/48793249767\n"
 }
