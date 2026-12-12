@@ -1,11 +1,11 @@
 {
   "product": "eaclip",
-  "release": "0.32.11",
-  "version": "0.32.11.0",
-  "publishedAt": "2026-12-11T12:17:01Z",
-  "downloadUrl": "https://quicker-pkgs.s3.bitiful.net/eaclip/rust-v0.32.11/eaclip-0.32.11-windows-x64.zip",
-  "sha256SumsUrl": "https://quicker-pkgs.s3.bitiful.net/eaclip/rust-v0.32.11/eaclip-0.32.11-windows-x64.SHA256SUMS.txt",
-  "sha256": "05c9d4ed2359188674f099a01bd7197ce4ae96d5bd1266ff7004b23da25f96c5",
-  "size": 24090901,
-  "notes": "# ClipHost 0.32.11 收藏列表排版\n\n- 收藏页和双列收藏侧栏沿用剪贴板的排版。字符数和文件数与正文末行底部对齐，省去独立的统计行。\n\n本版提供 Windows x64。升级沿用原有历史、收藏与设置。[下载便携包](https://github.com/ceastld/eaclip/releases/download/rust-v0.32.11/eaclip-0.32.11-windows-x64.zip)\n"
+  "release": "0.32.12",
+  "version": "0.32.12.0",
+  "publishedAt": "2026-12-12T13:02:33Z",
+  "downloadUrl": "https://quicker-pkgs.s3.bitiful.net/eaclip/rust-v0.32.12/eaclip-0.32.12-windows-x64.zip",
+  "sha256SumsUrl": "https://quicker-pkgs.s3.bitiful.net/eaclip/rust-v0.32.12/eaclip-0.32.12-windows-x64.SHA256SUMS.txt",
+  "sha256": "22fc73efc47a6704f0ec1631b2ca497cd472243a3cdcb475b407da7f57e879d8",
+  "size": 24705564,
+  "notes": "# ClipHost 0.32.12 更新体验与 Alinko 登录\n\n- 剪贴板和收藏窗口检测到可安装的新版本时，标题栏会显示蓝色下载图标。点击后下载、校验并重启更新。\n- 「关于与更新」按 Markdown 排版更新说明，下载链接可以点击，也可以用键盘打开。\n- 首页可通过系统浏览器登录 Alinko。登录仅用于确认身份，剪贴板历史、收藏与设置继续保存在本机。\n- Windows x64 新增独立安装包，便携 ZIP 继续提供。升级沿用原有历史、收藏与设置。\n\n[下载安装包](https://github.com/ceastld/eaclip/releases/download/rust-v0.32.12/eaclip-0.32.12-windows-x64-setup.exe) · [下载便携包](https://github.com/ceastld/eaclip/releases/download/rust-v0.32.12/eaclip-0.32.12-windows-x64.zip)\n"
 }
