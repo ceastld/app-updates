@@ -1,11 +1,11 @@
 {
   "product": "raishot",
-  "release": "0.4.19",
-  "version": "0.4.19.0",
-  "publishedAt": "2026-12-10T01:33:29Z",
-  "downloadUrl": "https://github.com/ceastld/raishot/releases/download/v0.4.19/RaiShot.0.4.19.0.zip",
-  "sha256Url": "https://github.com/ceastld/raishot/releases/download/v0.4.19/RaiShot.0.4.19.0.zip.sha256",
-  "sha256": "15e269d79e8c46620d4cfe38524a22b0e8604e6c7e1f91a193acc43d70fea5fb",
-  "size": 29609486,
-  "notes": "- 截图和图片编辑的工具组与识别按钮去掉旁边的小下拉。悬停主按钮会展开横向图标气泡，停在图标上可看工具名称，单击主按钮可直接使用当前工具或识别方式。\n- 气泡尖角指向按钮，靠屏幕边缘时会平移或翻向，窄屏放不下一排时会换行。设置中的工具栏预览也采用同样的按钮外观。\n\n真实窗口的工具栏交互与提示显示仍待实机验证。\n"
+  "release": "0.4.20",
+  "version": "0.4.20.0",
+  "publishedAt": "2026-12-12T13:48:39Z",
+  "downloadUrl": "https://github.com/ceastld/raishot/releases/download/v0.4.20/RaiShot.0.4.20.0.zip",
+  "sha256Url": "https://github.com/ceastld/raishot/releases/download/v0.4.20/RaiShot.0.4.20.0.zip.sha256",
+  "sha256": "ff8425460021fa1cab945ddd7dd8a95fdd027e6838d1a0c9384d399f3860a53c",
+  "size": 30006835,
+  "notes": "- 新增「设置 › 关于与更新」。托盘启动后会检查正式版，此后每 5 小时检查一次，也可手动检查。后台检查只读取版本信息。\n- 发现新版后，点击主窗口标题栏的蓝色云下载按钮，或选择「更新并重启」，即可下载、校验、安装并自动重启托盘。下载过程中可取消。\n- 有未保存的设置或正在使用的截图、贴图、录屏等窗口时，会提示先处理再重试。按版本分目录的动作依赖会保留旧版，新版启动失败时尝试回退。\n\n从 0.4.19 及更早版本升级，首次仍需使用安装包、完整便携包或更新后的启动动作。已验证正式包下载、校验和模拟回退，真实桌面跨版本自动重启仍待验证。\n"
 }
