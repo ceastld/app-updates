@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.3.0",
-  "version": "0.3.0.0",
-  "publishedAt": "2026-12-11T14:13:30Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.3.0/OmniTrigger-0.3.0-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.3.0/SHA256SUMS.txt",
-  "sha256": "68aef6a19c34f0d876b77b9fa347c0bf9ae1a05a0661c836e1980d6206e6e146",
-  "size": 16996160,
-  "notes": "# OmniTrigger v0.3.0 · Windows 预览版\n\n## 本版更新\n\n- 工作台更新了侧栏、触发器列表和详情、轮盘编辑器及应用图标。侧栏可以滚动，设置入口固定在底部。快速搜索、触发面板和快捷键录制可从侧栏打开。颜色主题支持深色、浅色和跟随系统。\n- 设置页新增全局触发器黑名单、应用场景和开机自启。选择进程时可查看应用图标和窗口标题。开机自启在登录 Windows 后从托盘开始监听。\n- 日常配置可在「设置 → 账号与同步」连接自建服务，同步主题、全局触发器黑名单和受支持的基础触发器。两端修改同一项时，可选择保留本机或使用云端。同步服务的启动方式和具体范围见[账号与数据同步](https://github.com/ceastld/omnitrigger/blob/v0.3.0/docs/ACCOUNT_WORKSPACE.md)。\n- 快速搜索扩充了精确计算、单位换算、文本和表格处理。文本差异表可定位两侧原文，精确区间运算可用于处理流程，并能按表格查看区间中心和半径。\n- 浏览器动作新增按最近普通窗口复制标签和搜索选中文本的工作流。使用这些动作需要安装兼容的浏览器连接器。\n\n## 安装与升级\n\n运行 `OmniTrigger-0.3.0-windows-x86_64-setup.exe` 为当前用户安装或覆盖升级。开始菜单的 **OmniTrigger** 打开日常配置，**OmniTrigger 测试** 打开独立的测试配置。覆盖安装会沿用已有配置。也可通过日常窗口的设置页检查更新。\n\n便携版为 `OmniTrigger-0.3.0-windows-x86_64.zip`，两种下载的摘要见 `SHA256SUMS.txt`。建议使用 Windows 11 x64，需要 Microsoft Visual C++ v14 x64 运行库。安装器和应用均未签名。\n\n## 验证范围\n\n发行工作流检查工作区、公开示例、依赖许可、安装器和便携包摘要，并验证安装、覆盖安装、卸载、配置保留和开始菜单入口。Windows 保留的组合键、高权限窗口以及其他软件的输入 Hook 仍可能影响监听。Windows 10 和不同硬件组合的完整兼容性尚待验证。\n\n\n源码提交：d61cdd08a978318c7ec4ac7243e87493e4d2019d\n构建记录：https://github.com/ceastld/omnitrigger/actions/runs/48793249767\n"
+  "release": "0.3.2",
+  "version": "0.3.2.0",
+  "publishedAt": "2026-12-12T03:45:17Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.3.2/OmniTrigger-0.3.2-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.3.2/SHA256SUMS.txt",
+  "sha256": "2d27b5b653e73f7d6ff0156d78af33f12f32848dae1d7befae0d43b4f5d64558",
+  "size": 17007651,
+  "notes": "# OmniTrigger v0.3.2 · Windows 预览版\n\n## 本版更新\n\n- 侧栏底部的触发面板快捷键单独成行显示，`CapsLock + Space` 这类组合不再被截断；录制按钮移到同一行右侧，完整组合和条件可悬停查看。\n\n## 安装与升级\n\n运行 `OmniTrigger-0.3.2-windows-x86_64-setup.exe` 为当前用户安装或覆盖升级。开始菜单的 **OmniTrigger** 打开日常配置，**OmniTrigger 测试** 打开独立的测试配置。覆盖安装会沿用已有配置。也可通过日常窗口的设置页检查更新。\n\n便携版为 `OmniTrigger-0.3.2-windows-x86_64.zip`，两种下载的摘要见 `SHA256SUMS.txt`。建议使用 Windows 11 x64，需要 Microsoft Visual C++ v14 x64 运行库。安装器和应用均未签名。\n\n## 验证范围\n\n发行工作流检查工作区、公开示例、依赖许可、安装器和便携包摘要，并验证安装、覆盖安装、卸载、配置保留和开始菜单入口。侧栏改动经本机启动核对。Windows 保留的组合键、高权限窗口以及其他软件的输入 Hook 仍可能影响监听。Windows 10 和不同硬件组合的完整兼容性尚待验证。\n\n\n源码提交：1e55b87bcf6d7118db13d64113186efe8fcf8890\n构建记录：https://github.com/ceastld/omnitrigger/actions/runs/48923818000\n"
 }
