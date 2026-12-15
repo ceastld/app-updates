@@ -20,11 +20,11 @@
 
 ## EA Clip 自动同步
 
-正式发版流程在 Release 及附件校验成功后，通过 `release-published` repository dispatch 主动通知 [update-api.yml](.github/workflows/update-api.yml)，随即同步版本清单并部署。没有服务端定时轮询；手动发布的正式 Release 也由发布仓库的 `release: published` 事件通知，支持手动补发失败通知。客户端启动后检查一次，此后每 5 小时检查。
+正式发版流程在 Release 及附件校验成功后，可通过 `release-published` repository dispatch 主动通知 [update-api.yml](.github/workflows/update-api.yml)，随即同步版本清单并部署。RaiShot 另有定时补同步。客户端启动后检查一次，此后每 5 小时检查。
 
 只有正式 x64 便携 ZIP、构建清单、SHA256SUMS 三个附件完整上传，且 ZIP 有 GitHub SHA-256 摘要时，才自动更新 `public/eaclip/version.json` 并提交。清单包含 `sha256`、`size` 和版本说明，客户端正常检查只需一个小 JSON；安装包仍直接从 GitHub 或镜像下载。脚本拒绝倒退版本、草稿、预发布、错误产品地址和同版本包摘要变化。
 
-清单或部署配置变化时自动部署 Workers 静态资源，随后读回正式 API 验证版本、完整正文及 JSON/CORS 响应头。重复或迟到通知读取最新正式版本，清单及服务均未变更时不提交、不部署。失败时重跑该次 Actions，或手动补发通知；不使用定时任务重试。其它产品清单保持手动维护，push `main` 后同样自动部署。
+清单或部署配置变化时自动部署 Workers 静态资源，随后读回正式 API 验证版本、完整正文及 JSON/CORS 响应头。重复或迟到通知读取最新正式版本，清单及服务均未变更时不提交、不部署。失败时可重跑该次 Actions 或手动补发通知。
 
 部署须在本仓库 Actions Secrets 中配置 `CLOUDFLARE_API_TOKEN`，授予对应账户的 Workers 部署权限，再将仓库 Actions Variable `UPDATE_API_ENABLED` 设为 `true` 以启用自动任务；账户 ID 已在 `wrangler.toml` 中。未配置凭据时自动任务保持关闭，手动执行仍可检查部署设置。密钥不写入源码。流程参考 [Cloudflare GitHub Actions 文档](https://developers.cloudflare.com/workers/ci-cd/external-cicd/github-actions/)。
 
@@ -45,6 +45,8 @@ OmniTrigger 复用同一 Workers 静态资源、域名和部署作业。`scripts
 `scripts/sync_updates.py` 统一运行各自动同步产品。其他产品清单仍手动维护。
 
 ## RaiShot 正式版本同步
+
+[RaiShot 补同步](.github/workflows/reconcile-raishot.yml) 计划在每小时第 17 和 47 分钟运行，也可从 `main` 手动触发。它沿用 `UPDATE_API_ENABLED` 开关，无需在发布仓库配置跨仓令牌。只读作业检查最新正式版、仓库清单和线上 API。清单有变化或线上版本落后时，单独的调度作业调用现有部署流程并限定 `product=raishot`。三者一致时无需提交或部署。检查出错时查看运行日志，实际部署与线上验证结果以 `Synchronize and deploy update API` 为准。
 
 RaiShot 使用同一个静态 API 和部署工作流。收到 `product=raishot`、`repository=ceastld/raishot`、`tag=v<版本>` 的 `release-published` 通知，或手动运行工作流选择 `product=raishot` 时，脚本只同步 RaiShot 的 GitHub 最新正式 Release。安装包、便携包与各自的 SHA-256 附件齐全后才更新清单，并读回线上响应验证部署结果。
 

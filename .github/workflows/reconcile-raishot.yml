@@ -1,0 +1,73 @@
+name: Reconcile RaiShot update API
+
+on:
+  schedule:
+    - cron: '17,47 * * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: reconcile-raishot
+  cancel-in-progress: false
+
+jobs:
+  check:
+    if: >-
+      github.repository == 'ceastld/app-updates' && github.ref == 'refs/heads/main' &&
+      vars.UPDATE_API_ENABLED == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    outputs:
+      sync: ${{ steps.compare.outputs.sync }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: 只在临时工作区生成并校验最新正式版清单
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/sync_raishot.py
+      - name: 对比已提交清单和线上清单
+        id: compare
+        run: |
+          # 上次可能已经提交清单但尚未部署。网络错误、版本倒退和同版本摘要冲突均停止。
+          PYTHONPATH=scripts python3 - <<'PY'
+          import json
+          import os
+          import subprocess
+          from sync_eaclip import get_json, verify, version_tuple
+          from sync_raishot import API, MANIFEST
+
+          expected = json.loads(MANIFEST.read_text(encoding="utf-8"))
+          committed = json.loads(subprocess.check_output(["git", "show", "HEAD:public/raishot/version.json"]))
+          live, headers = get_json(API)
+          if live["product"] != "raishot":
+              raise ValueError("线上清单产品不匹配")
+          if version_tuple(live["release"]) > version_tuple(expected["release"]):
+              raise ValueError("线上版本更高，拒绝回退")
+          if live["release"] == expected["release"] and live["sha256"] != expected["sha256"]:
+              raise ValueError("线上同版本摘要不一致")
+          if expected != committed or expected != live:
+              with open(os.environ["GITHUB_OUTPUT"], "a") as output:
+                  print("sync=true", file=output)
+              print("仓库或线上清单与正式版不一致，申请补同步。")
+          else:
+              verify(expected, live, headers)
+              print("线上清单与正式版一致，跳过部署。")
+          PY
+
+  sync:
+    needs: check
+    if: needs.check.outputs.sync == 'true' && vars.UPDATE_API_ENABLED == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - name: 通过原发布流程同步 RaiShot
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run update-api.yml -R "$GITHUB_REPOSITORY" --ref main -f product=raishot
