@@ -1,11 +1,11 @@
 {
   "product": "eaclip",
-  "release": "0.32.14",
-  "version": "0.32.14.0",
-  "publishedAt": "2026-12-16T06:23:32Z",
-  "downloadUrl": "https://quicker-pkgs.s3.bitiful.net/eaclip/rust-v0.32.14/eaclip-0.32.14-windows-x64.zip",
-  "sha256SumsUrl": "https://quicker-pkgs.s3.bitiful.net/eaclip/rust-v0.32.14/eaclip-0.32.14-windows-x64.SHA256SUMS.txt",
-  "sha256": "1b5bc18b78716c76dc28970b33671f8c68323a555a540c628dc5c6f987e904da",
-  "size": 25068572,
-  "notes": "# ClipHost 0.32.14 Alinko 登录授权页\n\n- 在浏览器中完成授权后，页面会显示 Alinko 与 BetterClip 的连接状态，列出登录使用的账号权限。请返回 BetterClip 查看最终登录结果。\n- 授权未完成、登录链接无效或请求已结束时，页面会给出相应的操作提示。浏览器不允许自动关闭标签页时，可按 Ctrl + W 手动关闭。\n- 页面支持深色模式。启用脚本时，页面会从地址栏移除本次登录的临时参数。\n\n[下载安装包](https://github.com/ceastld/eaclip/releases/download/rust-v0.32.14/eaclip-0.32.14-windows-x64-setup.exe) · [下载便携包](https://github.com/ceastld/eaclip/releases/download/rust-v0.32.14/eaclip-0.32.14-windows-x64.zip)\n"
+  "release": "0.32.15",
+  "version": "0.32.15.0",
+  "publishedAt": "2026-12-16T08:17:47Z",
+  "downloadUrl": "https://quicker-pkgs.s3.bitiful.net/eaclip/rust-v0.32.15/eaclip-0.32.15-windows-x64.zip",
+  "sha256SumsUrl": "https://quicker-pkgs.s3.bitiful.net/eaclip/rust-v0.32.15/eaclip-0.32.15-windows-x64.SHA256SUMS.txt",
+  "sha256": "e0b9d940102fcc9f9c71ffef65259125150de16d0a692504401c634968e6381c",
+  "size": 25149822,
+  "notes": "# ClipHost 0.32.15 首次使用引导\n\n- 第一次打开剪贴板时，可以预览深浅主题、选择是否开机自启，并设置打开历史的快捷键。也可以跳过引导，直接使用默认设置。\n- 在示例记录上试试单击粘贴、单击复制再双击粘贴，或只在双击时粘贴。练习不会改变系统剪贴板的内容。\n- 已有数据或配置的用户升级后不会自动弹出引导。需要时可从「设置 → 首页 → 程序管理 → 首次使用引导」打开，也可以在设置里搜索“新手引导”。\n\n[下载安装包](https://github.com/ceastld/eaclip/releases/download/rust-v0.32.15/eaclip-0.32.15-windows-x64-setup.exe) · [下载便携包](https://github.com/ceastld/eaclip/releases/download/rust-v0.32.15/eaclip-0.32.15-windows-x64.zip)\n"
 }
