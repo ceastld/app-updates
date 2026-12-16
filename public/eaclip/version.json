@@ -1,11 +1,11 @@
 {
   "product": "eaclip",
-  "release": "0.32.13",
-  "version": "0.32.13.0",
-  "publishedAt": "2026-12-15T04:55:06Z",
-  "downloadUrl": "https://quicker-pkgs.s3.bitiful.net/eaclip/rust-v0.32.13/eaclip-0.32.13-windows-x64.zip",
-  "sha256SumsUrl": "https://quicker-pkgs.s3.bitiful.net/eaclip/rust-v0.32.13/eaclip-0.32.13-windows-x64.SHA256SUMS.txt",
-  "sha256": "5c1a0fd519cde3f4c052f0861c2c4d7401355dff77f0647d5b4966ed7d266c98",
-  "size": 25056351,
-  "notes": "# ClipHost 0.32.13 云端收藏与网页编辑\n\n- 在首页登录 Alinko，选择「云端收藏 → 开启同步」，确认合并后即可在多台电脑间同步收藏。同步默认关闭，暂停同步后仍可使用本机收藏。\n- 点击收藏页底栏、专栏收藏上方的云朵按钮，或首页的「打开云端编辑器」，即可在默认浏览器中打开 [Alinko 收藏](https://alinko.cc/favorites)。请使用同步收藏的同一账号登录。\n- 网页保存后，已开启同步的电脑在托盘中也能收到更新通知。断线后自动重连并核对版本。首次合并保留两端独有的收藏，正文冲突时会保留副本。\n\n[云端收藏使用说明](https://github.com/ceastld/eaclip/blob/rust-v0.32.13/docs/usage.md#云端收藏) · [下载安装包](https://github.com/ceastld/eaclip/releases/download/rust-v0.32.13/eaclip-0.32.13-windows-x64-setup.exe) · [下载便携包](https://github.com/ceastld/eaclip/releases/download/rust-v0.32.13/eaclip-0.32.13-windows-x64.zip)\n"
+  "release": "0.32.14",
+  "version": "0.32.14.0",
+  "publishedAt": "2026-12-16T06:23:32Z",
+  "downloadUrl": "https://quicker-pkgs.s3.bitiful.net/eaclip/rust-v0.32.14/eaclip-0.32.14-windows-x64.zip",
+  "sha256SumsUrl": "https://quicker-pkgs.s3.bitiful.net/eaclip/rust-v0.32.14/eaclip-0.32.14-windows-x64.SHA256SUMS.txt",
+  "sha256": "1b5bc18b78716c76dc28970b33671f8c68323a555a540c628dc5c6f987e904da",
+  "size": 25068572,
+  "notes": "# ClipHost 0.32.14 Alinko 登录授权页\n\n- 在浏览器中完成授权后，页面会显示 Alinko 与 BetterClip 的连接状态，列出登录使用的账号权限。请返回 BetterClip 查看最终登录结果。\n- 授权未完成、登录链接无效或请求已结束时，页面会给出相应的操作提示。浏览器不允许自动关闭标签页时，可按 Ctrl + W 手动关闭。\n- 页面支持深色模式。启用脚本时，页面会从地址栏移除本次登录的临时参数。\n\n[下载安装包](https://github.com/ceastld/eaclip/releases/download/rust-v0.32.14/eaclip-0.32.14-windows-x64-setup.exe) · [下载便携包](https://github.com/ceastld/eaclip/releases/download/rust-v0.32.14/eaclip-0.32.14-windows-x64.zip)\n"
 }
