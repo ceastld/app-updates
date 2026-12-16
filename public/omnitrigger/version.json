@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.3.9",
-  "version": "0.3.9.0",
-  "publishedAt": "2026-12-15T14:23:45Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.3.9/OmniTrigger-0.3.9-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.3.9/SHA256SUMS.txt",
-  "sha256": "316c00cd850d8549b0484b099a0d3245aa20079991a5952a3e444360580214ea",
-  "size": 17343315,
-  "notes": "# OmniTrigger v0.3.9 · Windows 预览版\n\n## 触发面板按应用切换\n\n- 呼出面板时先显示匹配当前应用的场景动作，再显示全局动作。两组都有卡片时可以单独查看任一组。筛选支持场景名称，数字键按当前可见卡片编号。\n- 在目标应用里呼出面板，点“新建场景”即可带入当前进程。保存后，在触发器详情中选择该场景并保存。场景同时作用于组合触发和面板卡片。\n- 已有前台应用、指针窗口和应用集合规则直接生效。未限制应用的动作保留在全局组。升级不会自动修改绑定。\n- 切换窗口会收起面板，执行前会再次确认原窗口。未安装监听的测试档会显示“未监听”，仍可用鼠标点击卡片。\n\n## 安装与验证\n\n使用 `OmniTrigger-0.3.9-windows-x86_64-setup.exe` 覆盖升级，保留日常和测试配置。便携版为 `OmniTrigger-0.3.9-windows-x86_64.zip`，摘要见 `SHA256SUMS.txt`。建议使用 Windows 11 x64，需要 Microsoft Visual C++ v14 x64 运行库。安装器和应用均未签名。\n\n本机已核对面板分组、场景预填与保存、提示动作、切换窗口和 Hook 安装卸载。未逐一验证所有应用和权限级别。无法识别应用时，依赖该进程身份的卡片不会显示。\n\n\n源码提交：28cca4530281a0ec9c55c360025c3271c85f5db3\n构建记录：https://github.com/ceastld/omnitrigger/actions/runs/49558503252\n"
+  "release": "0.3.10",
+  "version": "0.3.10.0",
+  "publishedAt": "2026-12-16T05:42:51Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.3.10/OmniTrigger-0.3.10-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.3.10/SHA256SUMS.txt",
+  "sha256": "b0891cd699d611059c82de66f1edd34c47b32f8c51effe890c141d51e745c03e",
+  "size": 17384505,
+  "notes": "# OmniTrigger v0.3.10 · Windows 预览版\n\n## 简化 Alinko 登录\n\n在“设置 → 账号与同步”点击“登录 Alinko”。本机浏览器完成授权后，OmniTrigger 自动连接账号，省去填写 6 位配对码和点击“确认连接”两步。浏览器显示“登录成功”后即可关闭该页。\n\n首次同步仍由你在应用中开启。已有设备会话、同步设置和自建服务的登录方式保持不变。若升级前已打开旧配对页，请关闭它，从新版应用重新发起登录。\n\n## 安装与验证\n\n使用 `OmniTrigger-0.3.10-windows-x86_64-setup.exe` 覆盖升级，保留日常和测试配置。便携版为 `OmniTrigger-0.3.10-windows-x86_64.zip`，摘要见 `SHA256SUMS.txt`。建议使用 Windows 11 x64，需要 Microsoft Visual C++ v14 x64 运行库。安装器和应用均未签名。\n\n本机测试覆盖浏览器回调、错误设备、超时、取消、重复兑换和自建服务同步。未使用真实个人账号完成授权。\n\n\n源码提交：3de0537e7ad05e28dd2b5017976fbad536a2a440\n构建记录：https://github.com/ceastld/omnitrigger/actions/runs/49726604508\n"
 }
