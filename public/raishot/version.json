@@ -1,11 +1,11 @@
 {
   "product": "raishot",
-  "release": "0.4.21",
-  "version": "0.4.21.0",
-  "publishedAt": "2026-12-14T01:11:32Z",
-  "downloadUrl": "https://github.com/ceastld/raishot/releases/download/v0.4.21/RaiShot.0.4.21.0.zip",
-  "sha256Url": "https://github.com/ceastld/raishot/releases/download/v0.4.21/RaiShot.0.4.21.0.zip.sha256",
-  "sha256": "541b57eca46c06279902cf67e89b296a8377c524840a669190b6a0cd3bc7ea2b",
-  "size": 30000195,
-  "notes": "- 将当前版本、检查更新和「更新并重启」移至「设置 › 常规」底部的「更新」区，移除侧栏中的「关于与更新」。\n- 发现新版时，点击标题栏的蓝色云下载按钮会定位到更新区，方便在小窗口中查看进度或取消下载。\n\n已在开发版实测手动检查更新和切换设置分类后保留检查结果。小窗口中的新版下载与自动重启仍待实测。\n"
+  "release": "0.4.22",
+  "version": "0.4.22.0",
+  "publishedAt": "2026-12-17T14:19:18Z",
+  "downloadUrl": "https://github.com/ceastld/raishot/releases/download/v0.4.22/RaiShot.0.4.22.0.zip",
+  "sha256Url": "https://github.com/ceastld/raishot/releases/download/v0.4.22/RaiShot.0.4.22.0.zip.sha256",
+  "sha256": "9daa06253a2372443ebda9d18f9184ec07ff6234c18e902301363056c1277e35",
+  "size": 38551651,
+  "notes": "- 重新设计主窗口的侧边栏和常规设置页。「贴图管理」用于管理贴图和分组，「设置 › 贴图」用于调整偏好。主题可通过缩略图选择，窄窗口下主题和语言选项会移到说明下方。\n- 常规页将开机启动与截图历史合并为一组。启动项指向其他副本时，悬停可查看路径，也可将启动项改为当前程序。\n- 图片贴图默认在本机后台识别文字。识别后可直接拖选文字并按 Ctrl+C 复制，按住 Alt 可从文字上拖动贴图。大图和长图会跳过自动识别，仍可按 O 手动识别。\n- 命令行新增单次截图复制、导出 PNG 和框选识字的 JSON 回执。脚本可在截图前预检参数，也可在识字前核对图片文件的 SHA-256。\n\n已在深色开发版实测常规页的窗口缩放、中英文切换及深色与跟随系统切换。浅色实窗、混合 DPI、启动项改指、贴图选字与拖动衔接、命令行截图的实际框选与取消仍待验证。\n"
 }
