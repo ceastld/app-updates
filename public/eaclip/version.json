@@ -1,11 +1,11 @@
 {
   "product": "eaclip",
-  "release": "0.32.16",
-  "version": "0.32.16.0",
-  "publishedAt": "2026-12-16T13:00:08Z",
-  "downloadUrl": "https://quicker-pkgs.s3.bitiful.net/eaclip/rust-v0.32.16/eaclip-0.32.16-windows-x64.zip",
-  "sha256SumsUrl": "https://quicker-pkgs.s3.bitiful.net/eaclip/rust-v0.32.16/eaclip-0.32.16-windows-x64.SHA256SUMS.txt",
-  "sha256": "2ccc4a74d0e37e059f1b339dc41b15a55dbe28087f8f92f3a57def6491c67f95",
-  "size": 25139098,
-  "notes": "# ClipHost 0.32.16 可调整列表字体大小\n\n- 点击剪贴板右下角的「列表显示设置」，在「列表外观 → 字体大小」中用加减按钮调整字号，也可以直接输入数值。默认 13 像素，可调范围为 10–24 像素。\n- 剪贴板历史、收藏列表和收藏侧栏共用同一字号。切换「标准」「简约」「我的」或重启后，都会保留你的选择。\n- 也可以在「设置 → 剪贴板」中搜索「列表字体大小」。\n\n[下载安装包](https://github.com/ceastld/eaclip/releases/download/rust-v0.32.16/eaclip-0.32.16-windows-x64-setup.exe) · [下载便携包](https://github.com/ceastld/eaclip/releases/download/rust-v0.32.16/eaclip-0.32.16-windows-x64.zip)\n"
+  "release": "0.32.17",
+  "version": "0.32.17.0",
+  "publishedAt": "2026-12-17T03:48:41Z",
+  "downloadUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.32.17/eaclip-0.32.17-windows-x64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.32.17/eaclip-0.32.17-windows-x64.SHA256SUMS.txt",
+  "sha256": "4ca8a69a62e38dd07bb2407a06d90c62490c5aa283ef763f6acd1cdd2dc97a6d",
+  "size": 25146686,
+  "notes": "# ClipHost 0.32.17 修复旧版分类导致的启动失败，改进粘贴和账号注册\n\n- 修复部分用户升级后因旧版分类字段为空而无法启动的问题。直接使用旧数据目录和导入旧版数据时都能识别这些分类，无需删除配置。\n- 从历史或收藏粘贴时，如果 Windows 没有接收到任何按键，程序会在原窗口、焦点和剪贴板内容保持不变时短暂重试。仍然受阻时，会尝试向受支持的文本框发送粘贴命令，或提示手动粘贴。\n\n- 首页按钮简化为「登录」，从系统浏览器打开 [Alinko 账号中心](https://alinko.cc/account)。\n- 第一次使用时，点击「用邮箱注册」即可创建账号并登录 EaClip，无需返回桌面重新发起授权。\n- 登录页和授权结果页换用新图标，统一显示 EaClip 名称。原有登录状态和收藏不受影响。\n\n[下载安装包](https://github.com/ceastld/eaclip/releases/download/rust-v0.32.17/eaclip-0.32.17-windows-x64-setup.exe) · [下载便携包](https://github.com/ceastld/eaclip/releases/download/rust-v0.32.17/eaclip-0.32.17-windows-x64.zip)\n"
 }
