@@ -158,7 +158,7 @@ def main():
                     raise
                 time.sleep(10)
     else:
-        releases, _ = get_json(RELEASES)
+        releases, _ = get_json(RELEASES, authenticated=True)
         manifest = build_manifest(select_release(releases))
         legacy_changed = sync(old_client_manifest(manifest), OLD_MANIFEST)
         changed = sync(manifest) or legacy_changed

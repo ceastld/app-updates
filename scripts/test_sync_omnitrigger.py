@@ -3,6 +3,8 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
+import sync_omnitrigger
 
 from sync_eaclip import verify
 from sync_omnitrigger import build_manifest, old_client_manifest, select_release, sync, version_key
@@ -24,6 +26,14 @@ def release(version="0.1.0"):
 
 
 class ReflexTests(unittest.TestCase):
+    def test_release_query_uses_workflow_identity(self):
+        with patch("sys.argv", ["sync_omnitrigger.py"]), \
+                patch.object(sync_omnitrigger, "get_json", return_value=([release()], {})) as fetch, \
+                patch.object(sync_omnitrigger, "sync", return_value=False):
+            sync_omnitrigger.main()
+        fetch.assert_called_once_with("https://api.github.com/repos/ceastld/reflex/releases?per_page=100",
+                                      authenticated=True)
+
     def test_old_clients_use_compatible_addresses_for_the_same_archive(self):
         current = build_manifest(release("0.4.1"))
         old = old_client_manifest(current)
