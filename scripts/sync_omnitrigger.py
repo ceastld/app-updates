@@ -1,4 +1,4 @@
-"""同步 OmniTrigger 的公开 Windows 预览版到现有更新服务。"""
+"""同步 Reflex 的公开 Windows 预览版到现有更新服务。"""
 import argparse
 import json
 from pathlib import Path
@@ -9,10 +9,12 @@ import time
 from sync_eaclip import encode, get_json, verify
 
 ROOT = Path(__file__).resolve().parents[1]
-MANIFEST = ROOT / "public/omnitrigger/version.json"
-API = "https://update.alinko.cc/omnitrigger/version.json"
-RELEASES = "https://api.github.com/repos/ceastld/omnitrigger/releases?per_page=100"
-BASE = "https://github.com/ceastld/omnitrigger/releases"
+MANIFEST = ROOT / "public/reflex/version.json"
+API = "https://update.alinko.cc/reflex/version.json"
+OLD_MANIFEST = ROOT / "public/omnitrigger/version.json"
+OLD_API = "https://update.alinko.cc/omnitrigger/version.json"
+RELEASES = "https://api.github.com/repos/ceastld/reflex/releases?per_page=100"
+BASE = "https://github.com/ceastld/reflex/releases"
 VERSION = re.compile(r"(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)(?:-([0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*))?")
 
 
@@ -44,9 +46,9 @@ def validate_notification(event):
     payload = event.get("client_payload", {})
     tag = payload.get("tag")
     if (payload.get("product") != "omnitrigger"
-            or payload.get("repository") != "ceastld/omnitrigger"
+            or payload.get("repository") != "ceastld/reflex"
             or not isinstance(tag, str) or not tag.startswith("v")):
-        raise ValueError("OmniTrigger 发布通知身份无效")
+        raise ValueError("Reflex 发布通知身份无效")
     version_key(tag[1:])
     return tag
 
@@ -54,7 +56,7 @@ def validate_notification(event):
 def build_manifest(release):
     tag = release.get("tag_name", "")
     if release.get("draft") is not False or not tag.startswith("v"):
-        raise ValueError("仅同步已经公开的 OmniTrigger 发行")
+        raise ValueError("仅同步已经公开的 Reflex 发行")
     version = tag[1:]
     version_key(version)
     if release.get("html_url") != f"{BASE}/tag/{tag}" or not release.get("published_at"):
@@ -74,10 +76,10 @@ def build_manifest(release):
     digest = archive.get("digest") or ""
     if not re.fullmatch(r"sha256:[0-9a-fA-F]{64}", digest):
         raise ValueError("发行 ZIP 缺少 GitHub SHA-256 摘要")
-    notes = (release.get("body") or release.get("name") or f"OmniTrigger {version}")
+    notes = (release.get("body") or release.get("name") or f"Reflex {version}")
     notes = notes.encode("utf-8")[:48 * 1024].decode("utf-8", errors="ignore")
     result = {
-        "product": "omnitrigger", "release": version, "version": manifest_version(version),
+        "product": "reflex", "release": version, "version": manifest_version(version),
         "publishedAt": release["published_at"], "downloadUrl": archive["browser_download_url"],
         "sha256SumsUrl": assets["SHA256SUMS.txt"]["browser_download_url"],
         "sha256": digest[7:].lower(), "size": archive["size"], "notes": notes,
@@ -85,6 +87,16 @@ def build_manifest(release):
     if len(encode(result).encode("utf-8")) > 64 * 1024:
         raise ValueError("版本清单超过 64 KiB")
     return result
+
+
+def old_client_manifest(manifest):
+    # 旧客户端严格核对最初的产品标识和资产路径。只从已验证的新发行构造兼容地址。
+    version = manifest["release"]
+    tag = f"v{version}"
+    root = f"https://github.com/ceastld/omnitrigger/releases/download/{tag}"
+    return dict(manifest, product="omnitrigger",
+                downloadUrl=f"{root}/OmniTrigger-{version}-windows-x86_64.zip",
+                sha256SumsUrl=f"{root}/SHA256SUMS.txt")
 
 
 def select_release(releases):
@@ -100,7 +112,7 @@ def select_release(releases):
         if key is not None:
             candidates.append((key, release))
     if not candidates:
-        raise ValueError("没有已公开的 OmniTrigger 发行")
+        raise ValueError("没有已公开的 Reflex 发行")
     # 最高版本不完整时直接失败，避免发布过时清单掩盖错误。
     return max(candidates, key=lambda item: item[0])[1]
 
@@ -132,11 +144,14 @@ def main():
         print("已验证通知：", validate_notification(json.loads(args.validate_notification.read_text(encoding="utf-8"))))
     elif args.verify_api:
         expected = json.loads(MANIFEST.read_text(encoding="utf-8"))
+        previous = old_client_manifest(expected)
         for attempt in range(max(1, args.attempts)):
             try:
                 actual, headers = get_json(API)
                 verify(expected, actual, headers)
-                print(f"线上 OmniTrigger 清单已验证：{expected['version']}")
+                actual, headers = get_json(OLD_API)
+                verify(previous, actual, headers)
+                print(f"线上 Reflex 清单和旧版兼容清单已验证：{expected['version']}")
                 return
             except Exception:
                 if attempt + 1 >= args.attempts:
@@ -145,8 +160,9 @@ def main():
     else:
         releases, _ = get_json(RELEASES)
         manifest = build_manifest(select_release(releases))
-        changed = sync(manifest)
-        print(f"{'已更新' if changed else '无变化'} OmniTrigger：{manifest['version']}")
+        legacy_changed = sync(old_client_manifest(manifest), OLD_MANIFEST)
+        changed = sync(manifest) or legacy_changed
+        print(f"{'已更新' if changed else '无变化'} Reflex：{manifest['version']}")
 
 
 if __name__ == "__main__":

@@ -5,12 +5,12 @@ import tempfile
 import unittest
 
 from sync_eaclip import verify
-from sync_omnitrigger import build_manifest, select_release, sync, version_key
+from sync_omnitrigger import build_manifest, old_client_manifest, select_release, sync, version_key
 from sync_updates import validate_notification
 
 
 def release(version="0.1.0"):
-    base = "https://github.com/ceastld/omnitrigger/releases"
+    base = "https://github.com/ceastld/reflex/releases"
     tag = "v" + version
     return {
         "tag_name": tag, "draft": False, "prerelease": True,
@@ -23,7 +23,18 @@ def release(version="0.1.0"):
     }
 
 
-class OmniTriggerTests(unittest.TestCase):
+class ReflexTests(unittest.TestCase):
+    def test_old_clients_use_compatible_addresses_for_the_same_archive(self):
+        current = build_manifest(release("0.4.1"))
+        old = old_client_manifest(current)
+        self.assertEqual(current["product"], "reflex")
+        self.assertEqual(old["product"], "omnitrigger")
+        for field in ("release", "version", "size", "sha256", "publishedAt", "notes"):
+            self.assertEqual(old[field], current[field])
+        for field in ("downloadUrl", "sha256SumsUrl"):
+            self.assertIn("/ceastld/reflex/releases/download/", current[field])
+            self.assertEqual(old[field], current[field].replace("/reflex/", "/omnitrigger/"))
+
     def test_preview_selection_and_manifest_match_client_semver(self):
         releases = [release("0.9.0"), release("0.10.0-beta.2"), release("0.10.0-beta.10")]
         selected = select_release(releases)
@@ -37,7 +48,7 @@ class OmniTriggerTests(unittest.TestCase):
 
     def test_notification_routing_preserves_existing_eaclip_contract(self):
         for product, repo, tag in (("eaclip", "ceastld/eaclip", "rust-v0.32.6"),
-                                  ("omnitrigger", "ceastld/omnitrigger", "v0.2.0-beta.1")):
+                                  ("omnitrigger", "ceastld/reflex", "v0.2.0-beta.1")):
             event = {"client_payload": {"product": product, "repository": repo, "tag": tag}}
             self.assertEqual(validate_notification(event), tag)
             event["client_payload"]["repository"] = "ceastld/other"
