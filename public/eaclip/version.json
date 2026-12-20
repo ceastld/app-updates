@@ -1,11 +1,11 @@
 {
   "product": "eaclip",
-  "release": "0.32.22",
-  "version": "0.32.22.0",
-  "publishedAt": "2026-12-19T05:08:07Z",
-  "downloadUrl": "https://quicker-pkgs.s3.bitiful.net/eaclip/rust-v0.32.22/eaclip-0.32.22-windows-x64.zip",
-  "sha256SumsUrl": "https://quicker-pkgs.s3.bitiful.net/eaclip/rust-v0.32.22/eaclip-0.32.22-windows-x64.SHA256SUMS.txt",
-  "sha256": "f82796594ab76933dc0f5d9c8ecaa4845060916fb0c3e1dc96e56ecf41c94dee",
-  "size": 25316217,
-  "notes": "# ClipHost 0.32.22 恢复红蓝标记，修复文件夹粘贴\n\n- 剪贴板历史左侧重新显示红蓝细条。刚复制的条目显示红色，粘贴或使用后变为浅蓝色，再次复制会变回红色。标记在最后一次操作 10 分钟后消失。标准和简约列表都支持，置顶标识也会保留。\n- 修复从剪贴板历史复制、粘贴文件夹时目录被跳过的问题。置顶的文件夹可以直接粘贴，文件和文件夹一起复制时也会保留目录。\n\n[下载安装包](https://github.com/ceastld/eaclip/releases/download/rust-v0.32.22/eaclip-0.32.22-windows-x64-setup.exe) · [下载便携包](https://github.com/ceastld/eaclip/releases/download/rust-v0.32.22/eaclip-0.32.22-windows-x64.zip) · [下载命令行工具](https://github.com/ceastld/eaclip/releases/download/rust-v0.32.22/eaclip-0.32.22-windows-x64-cli.zip)\n"
+  "release": "0.32.23",
+  "version": "0.32.23.0",
+  "publishedAt": "2026-12-20T14:50:58Z",
+  "downloadUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.32.23/eaclip-0.32.23-windows-x64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.32.23/eaclip-0.32.23-windows-x64.SHA256SUMS.txt",
+  "sha256": "1ffbe2db381228ac7fb28c6e7a59cd456e6f6cbd2b7202109309b38922b37e1c",
+  "size": 25345709,
+  "notes": "# ClipHost 0.32.23 修复企业微信图片粘贴，减少复制图片时的卡顿\n\n- 修复从剪贴板历史或收藏向企业微信粘贴单张静态图片时，输入框可能没有反应的问题。截图和单张图片文件都支持，动图保留原文件。\n- 从企业微信复制图片时，若已有可用的临时图片文件，剪贴板会直接保存图片，减少等待企业微信生成位图造成的卡顿。临时文件已失效时，仍会尝试读取位图。\n\n[下载安装包](https://github.com/ceastld/eaclip/releases/download/rust-v0.32.23/eaclip-0.32.23-windows-x64-setup.exe) · [下载便携包](https://github.com/ceastld/eaclip/releases/download/rust-v0.32.23/eaclip-0.32.23-windows-x64.zip) · [下载命令行工具](https://github.com/ceastld/eaclip/releases/download/rust-v0.32.23/eaclip-0.32.23-windows-x64-cli.zip)\n"
 }
