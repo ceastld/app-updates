@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.3.12",
-  "version": "0.3.12.0",
-  "publishedAt": "2026-12-19T07:05:08Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.3.12/OmniTrigger-0.3.12-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.3.12/SHA256SUMS.txt",
-  "sha256": "ecb9e18a03514030c5a1f6e20ca42fac50dc197d49155f446f75cc9c98f3a99e",
-  "size": 17345643,
-  "notes": "# OmniTrigger v0.3.12 · Windows 预览版\n\n## 唤起 Skydive\n\n在「扩展」或「动作库」里找到 Skydive，点「启用」后可以直接点「唤起」，打开本机 Codex 的 Skydive 窗口。需要 Windows 开始菜单中已有 Skydive 入口。\n\n点「设置触发」可以使用 `左 Ctrl + 左 Alt + S`，也可以录制自己的组合。只有保存后快捷键才会生效。停用插件或找不到入口时保留已有绑定，暂停对应的触发。\n\n## 安装与验证\n\n使用 `OmniTrigger-0.3.12-windows-x86_64-setup.exe` 覆盖升级，保留日常和测试配置。便携版为 `OmniTrigger-0.3.12-windows-x86_64.zip`，摘要见 `SHA256SUMS.txt`。建议使用 Windows 11 x64，需要 Microsoft Visual C++ v14 x64 运行库。安装器和应用均未签名。\n\n本机已验证 Skydive 窗口唤起、测试档保存触发器和停用后保留绑定。键盘和鼠标 Hook 已通过安装与卸载检查，未用物理按键验证触发。\n\n\n源码提交：c53eabf35f1f58efc23f598ec4588ad52519b901\n构建记录：https://github.com/ceastld/omnitrigger/actions/runs/50456722224\n"
+  "release": "0.4.2",
+  "version": "0.4.2.0",
+  "publishedAt": "2026-12-20T16:47:31Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.2/OmniTrigger-0.4.2-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.2/SHA256SUMS.txt",
+  "sha256": "63e5ac70724dd5d7dce9c09094e0389f24accf21394c8b1ef9c729483a9ebddb",
+  "size": 17523124,
+  "notes": "# Reflex v0.4.2 · Windows 预览版\n\n## 我的操作\n\n打开「我的操作」选择浏览器侧键切换标签、键盘移动光标或屏幕边缘调节音量。可以用本机 Codex CLI 起草基础操作，也可以把需求复制给能操作本机的助手。使用 Codex 可能联网并产生用量。方案需要确认后才保存，试按只验证触发。通过 `--reflex guide` 可查看外部提交协议。\n\n## 官网和下载地址\n\n- [打开 Reflex 官网](https://ceastld.github.io/reflex/) · [定制操作](https://ceastld.github.io/reflex/docs/reflex) · [查看发行版](https://github.com/ceastld/reflex/releases)。\n- 仓库已迁移到 [ceastld/reflex](https://github.com/ceastld/reflex)。官网、文档、源码链接、安装器和更新检查已使用新地址。旧的项目站点书签需要更新。\n- 新版从 [Reflex 更新服务](https://update.alinko.cc/reflex/version.json)检查版本，旧版兼容清单继续提供相同的发行文件和摘要。\n\n## 升级\n\n安装包仍为 `OmniTrigger-0.4.2-windows-x86_64-setup.exe`，便携版为同名前缀 ZIP。沿用原程序名、安装路径和配置，现有命令行调用可继续使用。从开始菜单打开「Reflex」，在「我的操作」试用示例或起草新操作。\n\n建议使用 Windows 11 x64，需要 Microsoft Visual C++ v14 x64 运行库。安装器和程序尚未签名，校验摘要见 `SHA256SUMS.txt`。验证覆盖版本清单、发行通知、下载来源及新旧入口的兼容性，未逐一验证所有历史客户端。\n\n\n源码提交：a425088b8de49e98234f0fd040a188e89e6a6f7a\n构建记录：https://github.com/ceastld/reflex/actions/runs/50650355768\n"
 }
