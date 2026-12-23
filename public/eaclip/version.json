@@ -1,11 +1,11 @@
 {
   "product": "eaclip",
-  "release": "0.32.24",
-  "version": "0.32.24.0",
-  "publishedAt": "2026-12-23T14:39:49Z",
-  "downloadUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.32.24/eaclip-0.32.24-windows-x64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.32.24/eaclip-0.32.24-windows-x64.SHA256SUMS.txt",
-  "sha256": "ba0e5636bd9e585889214bf0bd47e759d0b915aa9fcade07ba452620c3ffbf9d",
-  "size": 25356412,
-  "notes": "<table>\n<thead><tr><th>下载</th><th>Windows x64</th></tr></thead>\n<tbody>\n<tr><td>安装版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.32.24/eaclip-0.32.24-windows-x64-setup.exe\">eaclip-0.32.24-windows-x64-setup.exe</a></td></tr>\n<tr><td>便携版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.32.24/eaclip-0.32.24-windows-x64.zip\">eaclip-0.32.24-windows-x64.zip</a></td></tr>\n</tbody>\n</table>\n<p>(2026-12-23)</p>\n\n### 新增\n\n- 首次使用时，可以在「打开与隐藏」这一步选择 **常规**、**贴边** 或 **折叠**。新用户默认使用「常规」，窗口失去焦点后完全隐藏。跳过引导也使用这个默认值。\n\n### 改进\n\n- 设置侧栏分为「基本设置」「功能与工具」「数据与支持」。在首页点击「剪贴板设置」，就能调整列表粘贴方式、窗口隐藏方式和历史记录上限。其他选项按用途展开。\n- 搜索「纯文本」「字号」「排除应用」或原来的页面名称，可以直接在搜索结果中修改设置，包括折叠分组里的选项。\n\n### 修复\n\n- 修复了更改窗口隐藏方式后，重启可能又变回「贴边」的问题。升级会保留原有选择，随时可在「设置 → 剪贴板 → 窗口隐藏方式」中更改。\n"
+  "release": "0.32.25",
+  "version": "0.32.25.0",
+  "publishedAt": "2026-12-23T17:11:52Z",
+  "downloadUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.32.25/eaclip-0.32.25-windows-x64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.32.25/eaclip-0.32.25-windows-x64.SHA256SUMS.txt",
+  "sha256": "0f291dd6aee11a841093fbd59ec3e6fc41d1799631a47e04be33657d03d781fd",
+  "size": 25347242,
+  "notes": "<table>\n<thead><tr><th>下载</th><th>Windows x64</th></tr></thead>\n<tbody>\n<tr><td>安装版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.32.25/eaclip-0.32.25-windows-x64-setup.exe\">eaclip-0.32.25-windows-x64-setup.exe</a></td></tr>\n<tr><td>便携版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.32.25/eaclip-0.32.25-windows-x64.zip\">eaclip-0.32.25-windows-x64.zip</a></td></tr>\n</tbody>\n</table>\n<p>(2026-12-24)</p>\n\n### 改进\n\n- 窗口标题、托盘、设置、帮助和 Windows 文件属性中的产品名统一为 **EaClip**。安装目录和程序文件名 `cliphost-app.exe` 保持不变，原有快捷方式和 Quicker 动作可以继续使用。升级后无需迁移剪贴板历史、收藏或设置。\n- 应用内更新优先从 CNB 下载，下载失败时自动切换到 GitHub。\n"
 }
