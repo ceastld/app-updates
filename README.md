@@ -25,7 +25,7 @@ EA Clip 和 Reflex 由发布通知触发同步。仅 RaiShot 另有定时检查�
 
 正式发版流程在 Release 及附件校验成功后，通过 `release-published` repository dispatch 主动通知 [update-api.yml](.github/workflows/update-api.yml)，随即同步版本清单并部署。没有服务端定时轮询；手动发布的正式 Release 也由发布仓库的 `release: published` 事件通知，支持手动补发失败通知。客户端启动后检查一次，此后每 5 小时检查。
 
-只有正式 x64 便携 ZIP、构建清单、SHA256SUMS 三个附件完整上传，且 ZIP 有 GitHub SHA-256 摘要时，才自动更新 `public/eaclip/version.json` 并提交。清单包含 `sha256`、`size` 和版本说明，客户端正常检查只需一个小 JSON；安装包仍直接从 GitHub 或镜像下载。脚本拒绝倒退版本、草稿、预发布、错误产品地址和同版本包摘要变化。
+只有正式 x64 便携 ZIP、构建清单、SHA256SUMS 三个附件完整上传，且 ZIP 有 GitHub SHA-256 摘要时，才自动更新 `public/eaclip/version.json` 并提交。清单包含 `sha256`、`size` 和版本说明，客户端正常检查只需一个小 JSON。为兼容 0.32.24 及之前的客户端，便携 ZIP 和校验文件固定使用 [GitHub Release](https://github.com/ceastld/eaclip/releases) 的下载地址。支持 [CNB](https://cnb.cool/alinko-downloads/eaclip/-/releases) 的客户端自行查找同版本 ZIP 并对照清单校验。脚本拒绝倒退版本、草稿、预发布、错误产品地址和同版本包摘要变化。
 
 清单或部署配置变化时自动部署 Workers 静态资源，随后读回正式 API 验证版本、完整正文及 JSON/CORS 响应头。重复或迟到通知读取最新正式版本，清单及服务均未变更时不提交、不部署。失败时重跑该次 Actions，或手动补发通知；不使用定时任务重试。其它产品清单保持手动维护，push `main` 后同样自动部署。
 
