@@ -1,11 +1,11 @@
 {
   "product": "eaclip",
-  "release": "0.32.27",
-  "version": "0.32.27.0",
-  "publishedAt": "2026-12-24T12:54:05Z",
-  "downloadUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.32.27/eaclip-0.32.27-windows-x64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.32.27/eaclip-0.32.27-windows-x64.SHA256SUMS.txt",
-  "sha256": "2edb755080820d7570b140398a86c7b851331ab2853303375c0d853d5fd08d56",
-  "size": 25442935,
-  "notes": "<table>\n<thead><tr><th>下载</th><th>Windows x64</th></tr></thead>\n<tbody>\n<tr><td>安装版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.32.27/eaclip-0.32.27-windows-x64-setup.exe\">eaclip-0.32.27-windows-x64-setup.exe</a></td></tr>\n<tr><td>便携版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.32.27/eaclip-0.32.27-windows-x64.zip\">eaclip-0.32.27-windows-x64.zip</a></td></tr>\n</tbody>\n</table>\n<p>(2026-12-24)</p>\n\n### 新增\n\n- 在超级菜单的「文件」中，按住 Ctrl 单击文件夹即可打开内置浏览器。再按住 Ctrl 单击另一个文件夹可并排浏览，按空格预览图片或文本。\n- 在「设置 → 快捷键与唤起」中开启「重新打开时保留上次页签」，下次用快捷键或 Quicker 唤起时就能接着浏览收藏。\n\n### 改进\n\n- 在历史列表中多选文字和图片，直接粘贴到 QQ 或微信聊天输入框时保留图文顺序。\n- 标题栏可查看更新下载进度。更新后自动清理过期的下载缓存，保留最近两次成功更新的回滚备份。\n- 在「帮助」中可搜索和复制命令、查看更新记录、复制版本信息。资源管理器设置移到了「超级菜单」下。\n\n### 修复\n\n- Windows 登录或 Quicker 自动运行动作时，剪贴板保持后台运行，避免意外弹窗或展开已经贴边隐藏的窗口。\n- 修复部分字体无法匹配时程序可能异常退出的问题。\n"
+  "release": "0.32.28",
+  "version": "0.32.28.0",
+  "publishedAt": "2026-12-25T21:32:57Z",
+  "downloadUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.32.28/eaclip-0.32.28-windows-x64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.32.28/eaclip-0.32.28-windows-x64.SHA256SUMS.txt",
+  "sha256": "bef11d5ca241947a0f057ab05a0c0dd0620536239c4f5f28381dd11c4b8762f7",
+  "size": 25445286,
+  "notes": "<table>\n<thead><tr><th>下载</th><th>Windows x64</th></tr></thead>\n<tbody>\n<tr><td>安装版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.32.28/eaclip-0.32.28-windows-x64-setup.exe\">eaclip-0.32.28-windows-x64-setup.exe</a></td></tr>\n<tr><td>便携版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.32.28/eaclip-0.32.28-windows-x64.zip\">eaclip-0.32.28-windows-x64.zip</a></td></tr>\n</tbody>\n</table>\n<p>(2026-12-26)</p>\n\n### 改进\n\n- 检查更新时优先读取 EaClip 更新清单，暂时无法连接时改用 GitHub。两个来源都不可用时会提示检查失败，已安装的版本仍可正常使用。\n- 更新包优先从 CNB 下载，失败时改用 GitHub。版本检查和更新下载均不再访问缤纷云。\n"
 }
