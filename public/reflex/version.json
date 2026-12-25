@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.2",
-  "version": "0.4.2.0",
-  "publishedAt": "2026-12-20T16:47:31Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.2/OmniTrigger-0.4.2-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.2/SHA256SUMS.txt",
-  "sha256": "63e5ac70724dd5d7dce9c09094e0389f24accf21394c8b1ef9c729483a9ebddb",
-  "size": 17523124,
-  "notes": "# Reflex v0.4.2 · Windows 预览版\n\n## 我的操作\n\n打开「我的操作」选择浏览器侧键切换标签、键盘移动光标或屏幕边缘调节音量。可以用本机 Codex CLI 起草基础操作，也可以把需求复制给能操作本机的助手。使用 Codex 可能联网并产生用量。方案需要确认后才保存，试按只验证触发。通过 `--reflex guide` 可查看外部提交协议。\n\n## 官网和下载地址\n\n- [打开 Reflex 官网](https://ceastld.github.io/reflex/) · [定制操作](https://ceastld.github.io/reflex/docs/reflex) · [查看发行版](https://github.com/ceastld/reflex/releases)。\n- 仓库已迁移到 [ceastld/reflex](https://github.com/ceastld/reflex)。官网、文档、源码链接、安装器和更新检查已使用新地址。旧的项目站点书签需要更新。\n- 新版从 [Reflex 更新服务](https://update.alinko.cc/reflex/version.json)检查版本，旧版兼容清单继续提供相同的发行文件和摘要。\n\n## 升级\n\n安装包仍为 `OmniTrigger-0.4.2-windows-x86_64-setup.exe`，便携版为同名前缀 ZIP。沿用原程序名、安装路径和配置，现有命令行调用可继续使用。从开始菜单打开「Reflex」，在「我的操作」试用示例或起草新操作。\n\n建议使用 Windows 11 x64，需要 Microsoft Visual C++ v14 x64 运行库。安装器和程序尚未签名，校验摘要见 `SHA256SUMS.txt`。验证覆盖版本清单、发行通知、下载来源及新旧入口的兼容性，未逐一验证所有历史客户端。\n\n\n源码提交：a425088b8de49e98234f0fd040a188e89e6a6f7a\n构建记录：https://github.com/ceastld/reflex/actions/runs/50650355768\n"
+  "release": "0.4.3",
+  "version": "0.4.3.0",
+  "publishedAt": "2026-12-25T21:43:52Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.3/OmniTrigger-0.4.3-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.3/SHA256SUMS.txt",
+  "sha256": "d56bf11ed16197c9ce9a0b00f0265b19e71fbc81056b2b97843dd0e937ef6772",
+  "size": 14555502,
+  "notes": "# Reflex v0.4.3 · Windows 预览版\n\n## 减少主程序体积\n\n桌面界面按体积优化编译，移除未使用的 AVIF 编码器。保留进程图标、剪贴板图片原有的解码能力和 PNG 写入。输入匹配与 Windows Hook 继续使用原有优化级别，动作异常恢复机制不变。\n\n## 升级与验证\n\n安装包为 `OmniTrigger-0.4.3-windows-x86_64-setup.exe`，便携版为同名前缀 ZIP。沿用安装路径、快捷键和现有配置。\n\n新增测试用应用图标验证 ICO 解码、PNG 写入和像素回读，并检查常用格式及 AVIF 编码开关。未逐一手动验证所有图片来源和历史版本升级路径。\n\n建议使用 Windows 11 x64，需要 Microsoft Visual C++ v14 x64 运行库。安装器与程序尚未签名，下载校验摘要见 `SHA256SUMS.txt`。\n\n\n源码提交：45f1ece4da4664f91e988f4475dec94061b08e6e\n构建记录：https://github.com/ceastld/reflex/actions/runs/51851002928\n"
 }
