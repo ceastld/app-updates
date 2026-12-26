@@ -1,11 +1,11 @@
 {
   "product": "eaclip",
-  "release": "0.32.28",
-  "version": "0.32.28.0",
-  "publishedAt": "2026-12-25T21:32:57Z",
-  "downloadUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.32.28/eaclip-0.32.28-windows-x64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.32.28/eaclip-0.32.28-windows-x64.SHA256SUMS.txt",
-  "sha256": "bef11d5ca241947a0f057ab05a0c0dd0620536239c4f5f28381dd11c4b8762f7",
-  "size": 25445286,
-  "notes": "<table>\n<thead><tr><th>下载</th><th>Windows x64</th></tr></thead>\n<tbody>\n<tr><td>安装版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.32.28/eaclip-0.32.28-windows-x64-setup.exe\">eaclip-0.32.28-windows-x64-setup.exe</a></td></tr>\n<tr><td>便携版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.32.28/eaclip-0.32.28-windows-x64.zip\">eaclip-0.32.28-windows-x64.zip</a></td></tr>\n</tbody>\n</table>\n<p>(2026-12-26)</p>\n\n### 改进\n\n- 检查更新时优先读取 EaClip 更新清单，暂时无法连接时改用 GitHub。两个来源都不可用时会提示检查失败，已安装的版本仍可正常使用。\n- 更新包优先从 CNB 下载，失败时改用 GitHub。版本检查和更新下载均不再访问缤纷云。\n"
+  "release": "0.34.8",
+  "version": "0.34.8.0",
+  "publishedAt": "2026-12-26T19:49:07Z",
+  "downloadUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.34.8/eaclip-0.34.8-windows-x64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.34.8/eaclip-0.34.8-windows-x64.SHA256SUMS.txt",
+  "sha256": "77589a7eed4095772bb5392a357ce1a9ee4b6b58faadfcb98290c4a270a47e91",
+  "size": 34528953,
+  "notes": "<table>\n<thead><tr><th>下载</th><th>Windows x64</th></tr></thead>\n<tbody>\n<tr><td>安装版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.34.8/eaclip-0.34.8-windows-x64-setup.exe\">eaclip-0.34.8-windows-x64-setup.exe</a></td></tr>\n<tr><td>便携版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.34.8/eaclip-0.34.8-windows-x64.zip\">eaclip-0.34.8-windows-x64.zip</a></td></tr>\n</tbody>\n</table>\n<p>(2026-12-27)</p>\n\n## 剪贴板和截图共用一个工作台\n\n从开始菜单打开 EaClip，可直接截图、贴图、标注、录屏、识别文字和管理图库。点击托盘图标仍然打开剪贴板。剪贴板里的单张图片可以直接贴到屏幕上。\n\n## 动作与触发\n\n- 在同一行设置快捷键和托盘显示。点「⋯」可立即运行、清除按键或为支持的操作添加另一种触发方式。\n- 点「新建自定义动作」组合采集和输出步骤。选择「动作流程」只看这些流程，展开后可编辑或停用。\n- 保留原有快捷键和自定义流程。隐藏托盘入口不影响按键调用。\n\n## 图库按所选素材显示操作\n\n- 选择一张图片即可贴出或编辑。选中多张图片后，可按顺序对照、拼接、转 PDF 或批量导出。右键已选项目会保留选择顺序。\n- 选择一段录屏可播放或转 GIF。多段视频或混选时隐藏不适用的操作。\n- 工作台随窗口宽度排列，图库顶部为素材腾出更多空间。\n\n## 从旧版本升级\n\n首次升级请退出旧程序，使用 Windows x64 安装包。旧版更新器无法识别新增的截图运行库。安装器沿用已有目录，同时装有两个版本时优先升级原正式版。升级保留剪贴板、截图和贴图数据。便携版请完整解压到新文件夹。\n\n[查看工作台与动作使用说明](https://github.com/ceastld/eaclip/blob/rust-v0.34.8/docs/fusion.md)\n"
 }
