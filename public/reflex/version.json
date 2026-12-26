@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.5",
-  "version": "0.4.5.0",
-  "publishedAt": "2026-12-26T10:55:28Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.5/OmniTrigger-0.4.5-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.5/SHA256SUMS.txt",
-  "sha256": "cd02c9c01e2b017c34ef772c99769a7d5a3e0a3c084da751ff043bb317809f14",
-  "size": 14617129,
-  "notes": "# Reflex v0.4.5 · Windows 预览版\n\n## 用 JSX 编写交互窗口\n\nNode 动作可以从 `reflex/ui` 导入组件，在原生窗口中显示卡片、文本、代码、链接、复选框和按钮。函数组件支持 `useState`，勾选、展开详情或调整列表后可以在同一窗口更新内容。按 Tab 移动焦点，空格或 Enter 激活控件，Esc 取消。\n\n可从[示例工程](https://github.com/ceastld/reflex/tree/v0.4.5/examples/actions/interactive-ui)开始。使用支持 `registerHooks` 的 Node.js，在动作包内安装 TypeScript 5.9.3 即可运行 JSX。应用不会自动安装依赖。命令行调试时给 `--run-action` 加上 `--with-ui`，会实际运行动作并返回交互结果。\n\n## 支持范围\n\n当前只支持 Node 动作和内置组件。组件同步返回界面，事件回调可以异步执行，完成后刷新。暂不支持 HTML、CSS、React DOM 或定时器驱动的自动重绘。窗口等待计入动作的 60 秒总时限。同一时间只能有一个交互窗口。\n\n## 升级与验证\n\n使用 `OmniTrigger-0.4.5-windows-x86_64-setup.exe` 覆盖安装，保留现有配置。便携版为同名前缀 ZIP。建议使用 Windows 11 x64，需要 Microsoft Visual C++ v14 x64 运行库。安装器和应用尚未签名，摘要见 `SHA256SUMS.txt`。\n\n本机已验证 JSX 示例窗口的勾选、展开、键盘切换、确认返回和 Esc 取消。未实测外部网页打开或物理快捷键触发。\n\n\n源码提交：e42fb767e2e252668313db442177aa6b9a75ab15\n构建记录：https://github.com/ceastld/reflex/actions/runs/51935764824\n"
+  "release": "0.4.6",
+  "version": "0.4.6.0",
+  "publishedAt": "2026-12-26T12:37:02Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.6/OmniTrigger-0.4.6-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.6/SHA256SUMS.txt",
+  "sha256": "3000b3269c2ccd585b9dc1f86060c3b30df6e66c61248e0db115da9f23139e54",
+  "size": 14616628,
+  "notes": "# Reflex v0.4.6 · Windows 预览版\n\n## 用一句话配置简单工作流\n\n在「我的操作」说明触发方式和想做的事，点「用 Codex 生成」。现在可以组合复制选中文字、读取窗口标题、写入剪贴板、按键、等待和网页搜索等步骤，也可以选择浏览器预设或复用已经安装的动作。确认页会按顺序列出步骤，便于核对按键、剪贴板改动和目标网址。\n\n例如，安装了无痕打开动作后，点「示例 · 无痕打开当前页」可以填入一条限定 Chrome 的需求。组合可以修改。起草、检查和试按都不会打开网页，确认保存并触发后才会运行。实际使用需要浏览器连接器和 Chrome 扩展。\n\n## 动作库和权限\n\n「参考动作库」默认开启。点击生成时，最多提供 32 个候选动作的名称、标识、版本和空参数。可在起草前关闭。修改已有操作时仍会发送该项的完整定义。内置起草不生成新脚本。请只启用可信的本机动作包。外部助手检查和提交方案时也会预检启用项的动作包引用和运行环境。\n\n## 升级与验证\n\n使用 `OmniTrigger-0.4.6-windows-x86_64-setup.exe` 覆盖安装，保留现有配置。便携版为同名前缀 ZIP。建议使用 Windows 11 x64，需要 Microsoft Visual C++ v14 x64 运行库。安装器和应用尚未签名，摘要见 `SHA256SUMS.txt`。\n\n本机使用测试配置和模拟的 Codex CLI 回复验证了示例填写、动作库开关、生成、预览和放弃。未使用在线模型生成方案，未在实际浏览器中触发无痕打开。\n\n\n源码提交：615e71083cec70aacad90ece5f652b1ca14ae048\n构建记录：https://github.com/ceastld/reflex/actions/runs/51947218434\n"
 }
