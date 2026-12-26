@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.8",
-  "version": "0.4.8.0",
-  "publishedAt": "2026-12-26T18:31:31Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.8/OmniTrigger-0.4.8-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.8/SHA256SUMS.txt",
-  "sha256": "c5dfcf93136b6abc8d8c3dc6d64661980aa77b02005578cb651ff7005b7ed30a",
-  "size": 14724219,
-  "notes": "# Reflex v0.4.8 · Windows 预览版\n\n## 云端插件库\n\n在 [Alinko 插件工坊](https://alinko.cc/reflex?mode=plugin) 用对话生成插件，点「保存到云端」。回到 Reflex，打开侧栏的「云端插件库」，点「连接 Alinko」并在浏览器核对连接码。允许连接后即可安装、运行或设置触发。设备只读插件，不读取对话，连接 30 天有效。\n\n点「继续编辑」能回到原插件和最近的对话。保存后回到 Reflex 点「更新」，已有触发继续生效。安装和更新不会自动执行代码，也不会覆盖本机改过的插件。断开连接或删除云端版本后，已安装的动作包仍留在本机。\n\n桌面运行需要支持 `registerHooks` 的 Node.js，例如 22.15 以上的 22.x 或 24.x。桌面代码可以访问本机文件、网络和进程，只安装可信代码。\n\n## 升级\n\n使用 `OmniTrigger-0.4.8-windows-x86_64-setup.exe` 覆盖安装，保留原配置。便携版为同名前缀 ZIP。建议使用 Windows 11 x64，需要 Microsoft Visual C++ v14 x64 运行库。应用和安装器尚未签名，摘要见 `SHA256SUMS.txt`。\n\n\n源码提交：40dff2e56797ea28d869aba46fd7b01c4d395f91\n构建记录：https://github.com/ceastld/reflex/actions/runs/51988021793\n"
+  "release": "0.4.9",
+  "version": "0.4.9.0",
+  "publishedAt": "2026-12-26T21:47:57Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.9/OmniTrigger-0.4.9-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.9/SHA256SUMS.txt",
+  "sha256": "2f825e931c8a64799dd62eb76303e23290716feec81f84e258ddff46b0b0f192",
+  "size": 14722708,
+  "notes": "# Reflex v0.4.9 · Windows 预览版\n\n## 为应用配置轮盘\n\n在“轨道轮盘”右侧直接选 Chrome、Edge、VS Code 或桌面，也可以从运行中的进程选择其他应用。已有布局会直接打开。新建浏览器布局可以从新标签、前进、关闭标签、后退四个动作开始，也可以复制现有布局。\n\n选中应用布局后，轮盘上方显示适用的呼出范围。如果没有对应的呼出组合，可点“仅为此应用设置”，核对范围和组合后保存。已有的全局绑定保持不变。应用和场景布局的“试一试”只预览格子内容，不执行动作。\n\n## 整理外部动作\n\n右侧“外部动作”列出同一个轮盘里重复使用的外部调用。可以查看涉及的布局和格子，从同名本地动作中选择替代项。核对后一次替换，保留各个格子的名称、位置和场景。同名动作可能具有不同效果，请先看清候选的来源和步骤。\n\n常用动作新增“搜索选中”和“打开选中网址”。两者都会复制选中文本并留在剪贴板。前者默认提交到 Google 搜索，后者最多打开 8 个不同的网址。源码中的可选示例包 `examples/actions/browser-link` 提供网址、Markdown 链接、标题和网址两行三种复制格式，需要 Node.js 与浏览器连接器，安装包不会自动安装这个示例。\n\n## 升级与验证\n\n使用 `OmniTrigger-0.4.9-windows-x86_64-setup.exe` 覆盖安装，保留日常档和测试档。便携版为同名前缀 ZIP。建议使用 Windows 11 x64，需要 Microsoft Visual C++ v14 x64 运行库。应用和安装器尚未签名，摘要见 `SHA256SUMS.txt`。\n\n本机使用隔离测试档验证了 Chrome 布局的创建和复用、限定前台应用的呼出组合、跨布局替换和配置读回。网页链接示例通过离线模拟测试与调用检查，未对真实网页和系统剪贴板执行复制。\n\n\n源码提交：a1de9207e633404dd65cbf65ba2ea1f1fff4d25f\n构建记录：https://github.com/ceastld/reflex/actions/runs/52011349044\n"
 }
