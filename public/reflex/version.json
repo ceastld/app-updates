@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.9",
-  "version": "0.4.9.0",
-  "publishedAt": "2026-12-26T21:47:57Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.9/OmniTrigger-0.4.9-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.9/SHA256SUMS.txt",
-  "sha256": "2f825e931c8a64799dd62eb76303e23290716feec81f84e258ddff46b0b0f192",
-  "size": 14722708,
-  "notes": "# Reflex v0.4.9 · Windows 预览版\n\n## 为应用配置轮盘\n\n在“轨道轮盘”右侧直接选 Chrome、Edge、VS Code 或桌面，也可以从运行中的进程选择其他应用。已有布局会直接打开。新建浏览器布局可以从新标签、前进、关闭标签、后退四个动作开始，也可以复制现有布局。\n\n选中应用布局后，轮盘上方显示适用的呼出范围。如果没有对应的呼出组合，可点“仅为此应用设置”，核对范围和组合后保存。已有的全局绑定保持不变。应用和场景布局的“试一试”只预览格子内容，不执行动作。\n\n## 整理外部动作\n\n右侧“外部动作”列出同一个轮盘里重复使用的外部调用。可以查看涉及的布局和格子，从同名本地动作中选择替代项。核对后一次替换，保留各个格子的名称、位置和场景。同名动作可能具有不同效果，请先看清候选的来源和步骤。\n\n常用动作新增“搜索选中”和“打开选中网址”。两者都会复制选中文本并留在剪贴板。前者默认提交到 Google 搜索，后者最多打开 8 个不同的网址。源码中的可选示例包 `examples/actions/browser-link` 提供网址、Markdown 链接、标题和网址两行三种复制格式，需要 Node.js 与浏览器连接器，安装包不会自动安装这个示例。\n\n## 升级与验证\n\n使用 `OmniTrigger-0.4.9-windows-x86_64-setup.exe` 覆盖安装，保留日常档和测试档。便携版为同名前缀 ZIP。建议使用 Windows 11 x64，需要 Microsoft Visual C++ v14 x64 运行库。应用和安装器尚未签名，摘要见 `SHA256SUMS.txt`。\n\n本机使用隔离测试档验证了 Chrome 布局的创建和复用、限定前台应用的呼出组合、跨布局替换和配置读回。网页链接示例通过离线模拟测试与调用检查，未对真实网页和系统剪贴板执行复制。\n\n\n源码提交：a1de9207e633404dd65cbf65ba2ea1f1fff4d25f\n构建记录：https://github.com/ceastld/reflex/actions/runs/52011349044\n"
+  "release": "0.4.10",
+  "version": "0.4.10.0",
+  "publishedAt": "2026-12-26T22:10:12Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.10/OmniTrigger-0.4.10-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.10/SHA256SUMS.txt",
+  "sha256": "40805f569e23ec36fbdd44d179512566c195ed83a9e9dbacb748138a8c109b2d",
+  "size": 14769678,
+  "notes": "# Reflex v0.4.10 · Windows 预览版\n\n## 从轮盘打开菜单和收藏\n\n在日常档的「扩展」中启用 EaClip，点轮盘里的空格子，就能放入文件菜单、书签菜单、重开、选中收藏或网页收藏。也可以在「动作库」为它们设置触发组合。已有同名外部动作时，打开「轨道轮盘 → 外部动作」，核对动作说明和受影响的布局，再确认替换。升级不会自动启用扩展或替换格子。\n\n- 在资源管理器窗口里呼出文件菜单，已选路径会作为临时条目传给本机 EaClip。最多 32 项，选区不明确或路径中含分号时整批取消。\n- 选中收藏读取原窗口选中的纯文本。网页收藏需要浏览器连接器和一个已连接的 Chrome 配置，只支持普通窗口中加载完成的 HTTP(S) 网页，会传入标题和完整网址。两者都先创建文字草稿，请核对内容后再保存。\n- 安装或停用浏览器连接器后，已有绑定会根据可用状态重新注册。已适配 EaClip 0.34.8 的运行库和许可文件清单。\n\n## 多网址选择\n\n源码中的可选动作包 `examples/actions/open-selected-links` 可以从选中文字中识别网页链接。单个网址直接打开，多个网址先勾选再打开，最多 8 个。需要 Node.js 和支持读取文本选区的控件。安装器不会自动安装此示例。\n\n需要从选区打开本地文件或搜索普通文字时，可使用 `examples/actions/common-search` 1.7.0 及其 `safe-selection-call.json`。它会复制选区，遇到目录、缺失文件或多文件列表时停止。旧版动作包不识别新策略，请连同脚本一起更新。\n\n## 升级与验证\n\n使用 `OmniTrigger-0.4.10-windows-x86_64-setup.exe` 覆盖安装，保留日常档和测试档。便携版为同名前缀 ZIP。建议使用 Windows 11 x64，需要 Microsoft Visual C++ v14 x64 运行库。应用和安装器尚未签名，摘要见 `SHA256SUMS.txt`。\n\n本机验证了测试档隔离、轮盘替换预览、动作包调用检查和 EaClip 连接。文件、选区和网页内容使用合成数据测试，未向日常收藏库提交内容。\n\n\n源码提交：378bdc13dab66a57d390dfb5f55a2f5e1c596b14\n构建记录：https://github.com/ceastld/reflex/actions/runs/52014046746\n"
 }
