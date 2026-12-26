@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.3",
-  "version": "0.4.3.0",
-  "publishedAt": "2026-12-25T21:43:52Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.3/OmniTrigger-0.4.3-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.3/SHA256SUMS.txt",
-  "sha256": "d56bf11ed16197c9ce9a0b00f0265b19e71fbc81056b2b97843dd0e937ef6772",
-  "size": 14555502,
-  "notes": "# Reflex v0.4.3 · Windows 预览版\n\n## 减少主程序体积\n\n桌面界面按体积优化编译，移除未使用的 AVIF 编码器。保留进程图标、剪贴板图片原有的解码能力和 PNG 写入。输入匹配与 Windows Hook 继续使用原有优化级别，动作异常恢复机制不变。\n\n## 升级与验证\n\n安装包为 `OmniTrigger-0.4.3-windows-x86_64-setup.exe`，便携版为同名前缀 ZIP。沿用安装路径、快捷键和现有配置。\n\n新增测试用应用图标验证 ICO 解码、PNG 写入和像素回读，并检查常用格式及 AVIF 编码开关。未逐一手动验证所有图片来源和历史版本升级路径。\n\n建议使用 Windows 11 x64，需要 Microsoft Visual C++ v14 x64 运行库。安装器与程序尚未签名，下载校验摘要见 `SHA256SUMS.txt`。\n\n\n源码提交：45f1ece4da4664f91e988f4475dec94061b08e6e\n构建记录：https://github.com/ceastld/reflex/actions/runs/51851002928\n"
+  "release": "0.4.4",
+  "version": "0.4.4.0",
+  "publishedAt": "2026-12-26T02:54:29Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.4/OmniTrigger-0.4.4-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.4/SHA256SUMS.txt",
+  "sha256": "a7973c76ad713d17a9911e685fd1bceb73be599ebfe76dd8b1443a2b3b25e487",
+  "size": 14546240,
+  "notes": "# Reflex v0.4.4 · Windows 预览版\n\n## 松开左键及时结束组合\n\n按住左键再长按右键时，如果提前松开左键，Reflex 会取消等待并补发右键按下，避免稍后误触长按动作。恰好达到长按时长时仍会触发。\n\n## 及时归还滚轮余量\n\n在屏幕边缘等指定区域滚动不足一格时，松开左键前缀、开始独立按键动作或切换到优先匹配的应用规则，会补发尚未用掉的滚轮增量。已经触发的整格不会再补发。补发可能改变输入时序。\n\n## 提前检查大文本方案\n\n检查或提交定制方案时，会同时核对待确认方案和撤销记录的大小。超过 512 KiB 会指出哪份记录过大，方便分批修改，避免占用待确认位置。\n\n## 升级与验证\n\n使用 `OmniTrigger-0.4.4-windows-x86_64-setup.exe` 覆盖安装，保留现有配置。便携版为同名前缀 ZIP。建议使用 Windows 11 x64，需要 Microsoft Visual C++ v14 x64 运行库。安装器和应用尚未签名，摘要见 `SHA256SUMS.txt`。\n\n输入边界通过事件序列验证，方案容量通过临时配置验证。本机已验证 Windows 键盘和鼠标 Hook 的安装与卸载，未实测物理按键和高精度滚轮的触发效果。\n\n\n源码提交：e214b15758ea6175a6f56fc1159d09215e14e222\n构建记录：https://github.com/ceastld/reflex/actions/runs/51885291918\n"
 }
