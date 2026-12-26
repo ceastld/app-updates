@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.10",
-  "version": "0.4.10.0",
-  "publishedAt": "2026-12-26T22:10:12Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.10/OmniTrigger-0.4.10-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.10/SHA256SUMS.txt",
-  "sha256": "40805f569e23ec36fbdd44d179512566c195ed83a9e9dbacb748138a8c109b2d",
-  "size": 14769678,
-  "notes": "# Reflex v0.4.10 · Windows 预览版\n\n## 从轮盘打开菜单和收藏\n\n在日常档的「扩展」中启用 EaClip，点轮盘里的空格子，就能放入文件菜单、书签菜单、重开、选中收藏或网页收藏。也可以在「动作库」为它们设置触发组合。已有同名外部动作时，打开「轨道轮盘 → 外部动作」，核对动作说明和受影响的布局，再确认替换。升级不会自动启用扩展或替换格子。\n\n- 在资源管理器窗口里呼出文件菜单，已选路径会作为临时条目传给本机 EaClip。最多 32 项，选区不明确或路径中含分号时整批取消。\n- 选中收藏读取原窗口选中的纯文本。网页收藏需要浏览器连接器和一个已连接的 Chrome 配置，只支持普通窗口中加载完成的 HTTP(S) 网页，会传入标题和完整网址。两者都先创建文字草稿，请核对内容后再保存。\n- 安装或停用浏览器连接器后，已有绑定会根据可用状态重新注册。已适配 EaClip 0.34.8 的运行库和许可文件清单。\n\n## 多网址选择\n\n源码中的可选动作包 `examples/actions/open-selected-links` 可以从选中文字中识别网页链接。单个网址直接打开，多个网址先勾选再打开，最多 8 个。需要 Node.js 和支持读取文本选区的控件。安装器不会自动安装此示例。\n\n需要从选区打开本地文件或搜索普通文字时，可使用 `examples/actions/common-search` 1.7.0 及其 `safe-selection-call.json`。它会复制选区，遇到目录、缺失文件或多文件列表时停止。旧版动作包不识别新策略，请连同脚本一起更新。\n\n## 升级与验证\n\n使用 `OmniTrigger-0.4.10-windows-x86_64-setup.exe` 覆盖安装，保留日常档和测试档。便携版为同名前缀 ZIP。建议使用 Windows 11 x64，需要 Microsoft Visual C++ v14 x64 运行库。应用和安装器尚未签名，摘要见 `SHA256SUMS.txt`。\n\n本机验证了测试档隔离、轮盘替换预览、动作包调用检查和 EaClip 连接。文件、选区和网页内容使用合成数据测试，未向日常收藏库提交内容。\n\n\n源码提交：378bdc13dab66a57d390dfb5f55a2f5e1c596b14\n构建记录：https://github.com/ceastld/reflex/actions/runs/52014046746\n"
+  "release": "0.4.11",
+  "version": "0.4.11.0",
+  "publishedAt": "2026-12-26T22:35:44Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.11/OmniTrigger-0.4.11-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.11/SHA256SUMS.txt",
+  "sha256": "f56c6837b8979b03724ea1e405f13fc8e1c66475bcbf38b65f43811a3743bb47",
+  "size": 14753971,
+  "notes": "# Reflex v0.4.11 · Windows 预览版\n\n## 只整理当前应用的轮盘\n\n在「轨道轮盘」选择 Chrome，再打开「外部动作」。列表默认仅显示 Chrome 布局里的调用。核对替换范围和涉及的格子后，点击确认，其他应用和通用布局保持原样。想一次整理多个应用时，可切换到「全部布局」。\n\n在通用布局中，默认只改没有指定场景的通用格。在场景布局中，默认只改明确属于该场景的通用布局格子。确认时会重新核对范围、数量、原动作和替换候选。\n\n## 直接复制 Chrome 网页链接\n\n选择 Chrome 专用布局，点一个空格子，在「Chrome · 复制当前网页」中选择「复制网址」「MD 链接」或「两行链接」。也可以从动作库设置触发组合，或在安装浏览器连接器后从快速搜索运行。已有链接类外部动作时，可在「外部动作」里预览内置替换项。升级不会自动改动已有配置。\n\n使用时需要一个已连接的 Chrome 配置和读取标签页的权限，无需另装脚本包。在普通窗口已加载的 HTTP(S) 网页中触发，复制结果会覆盖剪贴板。完整网址可能包含私人查询参数。无法确认原窗口、遇到无痕页或检测到标签切换时会取消。\n\n## 升级与验证\n\n使用 `OmniTrigger-0.4.11-windows-x86_64-setup.exe` 覆盖安装，保留日常档和测试档。便携版为同名前缀 ZIP。建议使用 Windows 11 x64，需要 Microsoft Visual C++ v14 x64 运行库。应用和安装器尚未签名，摘要见 `SHA256SUMS.txt`。\n\n本机用隔离档验证了仅替换 Chrome 格子、切换到全部布局、放入链接动作和配置读回。复制格式、标签切换与写入失败使用合成数据验证，未读取私人网页或覆盖系统剪贴板。\n\n\n源码提交：bb1b2599b4e9e01d702740b5527eaa27298ae9c7\n构建记录：https://github.com/ceastld/reflex/actions/runs/52017007831\n"
 }
