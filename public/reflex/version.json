@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.33",
-  "version": "0.4.33.0",
-  "publishedAt": "2026-12-27T18:59:12Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.33/OmniTrigger-0.4.33-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.33/SHA256SUMS.txt",
-  "sha256": "50fdddc89c1342740571f524b05ac62824ca1a36dd61f73676226ecc66b100a5",
-  "size": 15078881,
-  "notes": "# Reflex v0.4.33 · Windows 预览版\n\n## 一次挑选 Chrome 轮盘动作\n\n在“轨道轮盘”点 Chrome，再点“挑选 Chrome 动作…”。可从 12 个动作中勾选所需项，左侧同步预览方位。新建时默认只勾选新标签、前进、关闭标签和后退。\n\n- **添加专属布局**只给当前轮盘添加 Chrome 布局。原来的四键模板和复制入口仍可直接使用。\n- 已有 Chrome 布局时，**补到空位**会避开普通格和场景格。普通格中已经配置过的相同动作不再添加，旧动作和依赖保留。\n- **独立新轮盘**只把勾选的动作放进新的 Chrome 布局。通用布局提供复制、粘贴、全选和撤销。原轮盘不变，呼出组合需要另设。\n\n确认后才会保存。网页动作可以先配置再连接 Chrome。网页收藏和选中收藏需要先准备好对应的 EaClip 功能。挑选和保存都不会执行动作或安装组件。\n\n\n源码提交：34b566e6de3aeaa8d1a864fe00ec82fdd80f85d1\n构建记录：https://github.com/ceastld/reflex/actions/runs/52154402127\n"
+  "release": "0.4.34",
+  "version": "0.4.34.0",
+  "publishedAt": "2026-12-27T19:52:48Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.34/OmniTrigger-0.4.34-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.34/SHA256SUMS.txt",
+  "sha256": "b6273093d4c58db7faabec85989efa9c58330e381493716bca08d0594e3a90bd",
+  "size": 15080048,
+  "notes": "# Reflex v0.4.34 · Windows 预览版\n\n## 保留 Chrome 的轮盘方位，单独精简一套应用布局\n\n在“轨道轮盘”选择含外部动作的应用，点“精简此应用…”。按格名预选的内置动作可撤销，未选的格子默认保留。可以逐项替换、保留或省去。\n\n“仅此应用”只带入该应用的布局和场景格。通用布局改用复制、粘贴、全选、撤销。切到“完整副本”可保留所有布局，已选的动作不变。两种方式都另存为新轮盘，原轮盘和呼出组合不变。\n\n筛选时左侧显示原轮盘，核对时切换到只读的副本预览。点预览不会执行动作或丢弃取舍。直接外部动作的剩余数按实际副本计算，应用内动作包的格数另行提示。\n\n\n源码提交：e06a942a4369336eebd11ce59e7240a628e011af\n构建记录：https://github.com/ceastld/reflex/actions/runs/52160753545\n"
 }
