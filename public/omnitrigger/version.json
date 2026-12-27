@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.36",
-  "version": "0.4.36.0",
-  "publishedAt": "2026-12-27T21:39:32Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.36/OmniTrigger-0.4.36-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.36/SHA256SUMS.txt",
-  "sha256": "da6d759cf3c828b14a1303476c73475edb63132563b18bb0e94d2de5896d4142",
-  "size": 15111462,
-  "notes": "# Reflex v0.4.36 · Windows 预览版\n\n## 配置 Chrome 轮盘时直接选择搜索站点\n\n- “精简此应用…”和“筛选另存”可在首页切换 `www.google.com` 与 `www.google.com.hk`。已有的内置搜索预选和后续补选使用所选站点。手动选择的动作不变。核对时会标明选中文字将发往哪里。\n- “挑选 Chrome 动作…”可在勾选“搜索选中”前后选择站点。当前轮盘与独立新轮盘分别记住这次挑选的站点。普通格已有相同搜索动作时不会重复添加。\n- 编辑单格时，可以点站点填入模板，也可以继续使用自定义网址。点“保存搜索网址”后生效。\n\n默认站点仍为 `www.google.com`。升级不会更改已有搜索格和触发绑定。\n\n\n源码提交：8e48f4cc65b9338876e413a6f9d82b9acd06de61\n构建记录：https://github.com/ceastld/reflex/actions/runs/52173659029\n"
+  "release": "0.4.37",
+  "version": "0.4.37.0",
+  "publishedAt": "2026-12-27T22:38:36Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.37/OmniTrigger-0.4.37-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.37/SHA256SUMS.txt",
+  "sha256": "3e58ada3bd45de267e39934c45d4f3606c4d5db73106026594d92c103cf88203",
+  "size": 15148793,
+  "notes": "# Reflex v0.4.37 · Windows 预览版\n\n## 一次看清 Chrome 轮盘的外部动作\n\n在“轨道轮盘”选中 Chrome 或其他已有应用布局，点“精简此应用…”。左侧清单每页列出最多 8 个外部动作格，显示格名、原位置、场景和当前取舍。右侧保留搜索站点、扩展与批量操作。\n\n- 点“待选”集中处理剩余格子，切回“全部”可以重新调整。\n- 同一调用出现在多个格子时，可以分别保留、省去或替换。只查看候选就返回会保留原来的分组。\n- 点“查看原轮盘”核对方向和分组，再切回清单时取舍仍在。点“核对副本”查看实际结果，最后确认另存。\n\n新轮盘不会接管原来的呼出组合。\n\n\n源码提交：0e43b33ea32bffe99f3002db160eb47010767203\n构建记录：https://github.com/ceastld/reflex/actions/runs/52180365565\n"
 }
