@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.19",
-  "version": "0.4.19.0",
-  "publishedAt": "2026-12-27T05:56:41Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.19/OmniTrigger-0.4.19-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.19/SHA256SUMS.txt",
-  "sha256": "1bd8facce65628adf5303f390df44c6a32426c53e2f26959663acd1b83d8b7e1",
-  "size": 14929739,
-  "notes": "# Reflex v0.4.19 · Windows 预览版\n\n## 在 Chrome 轮盘中打开空白页\n\n在“轨道轮盘”里选择 Chrome 布局，点选格子，再点“Chrome · 当前窗口”下的“空白页”。使用前请连接 Chrome。触发后会在原窗口新建并切换到 `about:blank`，原标签页仍然保留。原有“新标签页”继续打开浏览器默认页。\n\n动作库可以搜索“空白页”或 `about:blank`。安装浏览器连接器后，快搜也能找到同一动作。它不需要模拟按键、等待后输入网址或读取当前网页。\n\n## 从旧动作切换\n\n“外部动作”中同名的空白页可以选择内置候选，支持单项、批量和“筛选另存”。如果不同应用复用了同一个调用，可以用“逐格选择”只替换 Chrome 里的那一格。确认前不会改动轮盘，保存时也不会打开网页。\n\n仅支持前台的 Chrome 普通窗口。无法确认唯一的目标窗口、连接会话或原窗口焦点时，取消打开。发出请求后如未收到明确回执，请先检查浏览器，Reflex 不会自动重试。\n\n\n源码提交：8aeaffd24b6c4d91871376ae1f08ab2d1cd9bc67\n构建记录：https://github.com/ceastld/reflex/actions/runs/52063879360\n"
+  "release": "0.4.20",
+  "version": "0.4.20.0",
+  "publishedAt": "2026-12-27T07:11:40Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.20/OmniTrigger-0.4.20-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.20/SHA256SUMS.txt",
+  "sha256": "c36824b119712eee00e93e5d13485de08ad00431ffe65355986ecb78c20c6256",
+  "size": 14904029,
+  "notes": "# Reflex v0.4.20 · Windows 预览版\n\n## 找出容易选错的替换动作\n\n在“轨道轮盘”里选中应用，打开“外部动作”，点“多种候选”。列表会标出同一组外部调用可用来对照的操作类型，例如“快捷键 / EaClip”或“Chrome / 本地步骤”。配置完全相同的动作只算一种，暂不可选的方案也会列出。\n\n例如，轮盘里已有一套先发送 Ctrl+T 再输入网址的“空白页”，现在可以把它和 Chrome 内置“空白页”放在一起核对。列表筛选只影响当前显示。“批量替换”和“筛选另存”仍按所选布局范围处理。\n\n## 核对差异和来源\n\n如果只有一个候选，列表会直接显示具体操作或关键步骤。例如，同名的“设置菜单”如果发送 `Win+I`，可以在点开前就看到这个快捷键。\n\n单项替换、批量替换、筛选另存和逐格选择都会提示候选数和本地动作最早出现差异的步骤。按键序列会列出修饰键和顺序。网址搜索仅显示站点，输入文本、目标路径和查询参数保持隐藏。选好替换回到筛选页后，也能看到动作摘要和来源。\n\n保存前会核对原轮盘和所选候选。如果来源格子换了轮盘、场景或方位，旧选择将不再生效，需要重新核对。\n\n\n源码提交：f769e01e94cbddac53870e6ea2b15ed047d910ff\n构建记录：https://github.com/ceastld/reflex/actions/runs/52069840016\n"
 }
