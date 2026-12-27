@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.23",
-  "version": "0.4.23.0",
-  "publishedAt": "2026-12-27T10:06:28Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.23/OmniTrigger-0.4.23-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.23/SHA256SUMS.txt",
-  "sha256": "038103a0dcfb3719b964e52e5b7f3bec42857564d6dd0d68dcade38ad6c1b382",
-  "size": 14955517,
-  "notes": "# Reflex v0.4.23 · Windows 预览版\n\n## 按轮盘方位核对动作\n\n打开“轨道轮盘 → 外部动作”，固定位置的格子会显示圈名和方向序号，例如“内圈 6/8”。从上方开始顺时针计数，旧均分布局仍显示原槽位序号。\n\n单项替换、批量核对和筛选另存使用相同的位置说明。选择已有轮盘动作时也能看到来源位置。更改只影响显示，未调整格子或触发绑定。\n\n\n源码提交：ae98686db7a6a514996e91a62e0476a764c2c64c\n构建记录：https://github.com/ceastld/reflex/actions/runs/52090954404\n"
+  "release": "0.4.24",
+  "version": "0.4.24.0",
+  "publishedAt": "2026-12-27T11:00:07Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.24/OmniTrigger-0.4.24-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.24/SHA256SUMS.txt",
+  "sha256": "6bdfd6a8461e240b48ee2b8ba6524920a7af1f3a4c1c6e2bd87a732317763763",
+  "size": 14951122,
+  "notes": "# Reflex v0.4.24 · Windows 预览版\n\n## 先选好要留的格子，再批量省去其余项\n\n例如，只整理 Chrome 的外部动作时，在“轨道轮盘”选择 Chrome，打开“外部动作 → 仅当前应用 → 筛选另存”。点一下“保留”，将仍需要的入口标为“手动保留”。再预选或手选替换动作，点“省去待选 N 格”，只会省去还处于默认保留状态的格子。\n\n## 撤销批量操作时保留手动选择\n\n- 撤销时只恢复仍标为“批量省去”的格子。手动保留、手动省去、手选替换和预选都不受影响。\n- 点“批量省去”可把该项转为手动省去。再点手动省去或手动保留的按钮，可恢复默认保留。\n- 筛选主页处理所选范围的所有分页。“逐格选择”页只处理当前组。手动省去和批量省去混在同一组时，需先统一选择才能转回整组处理。\n\n这些操作只改草稿。点“核对副本”检查后再“确认另存”，原轮盘和呼出组合不变。\n\n\n源码提交：685a594446e8ed44462118981b50baa477875cfe\n构建记录：https://github.com/ceastld/reflex/actions/runs/52096827576\n"
 }
