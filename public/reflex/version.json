@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.11",
-  "version": "0.4.11.0",
-  "publishedAt": "2026-12-26T22:35:44Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.11/OmniTrigger-0.4.11-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.11/SHA256SUMS.txt",
-  "sha256": "f56c6837b8979b03724ea1e405f13fc8e1c66475bcbf38b65f43811a3743bb47",
-  "size": 14753971,
-  "notes": "# Reflex v0.4.11 · Windows 预览版\n\n## 只整理当前应用的轮盘\n\n在「轨道轮盘」选择 Chrome，再打开「外部动作」。列表默认仅显示 Chrome 布局里的调用。核对替换范围和涉及的格子后，点击确认，其他应用和通用布局保持原样。想一次整理多个应用时，可切换到「全部布局」。\n\n在通用布局中，默认只改没有指定场景的通用格。在场景布局中，默认只改明确属于该场景的通用布局格子。确认时会重新核对范围、数量、原动作和替换候选。\n\n## 直接复制 Chrome 网页链接\n\n选择 Chrome 专用布局，点一个空格子，在「Chrome · 复制当前网页」中选择「复制网址」「MD 链接」或「两行链接」。也可以从动作库设置触发组合，或在安装浏览器连接器后从快速搜索运行。已有链接类外部动作时，可在「外部动作」里预览内置替换项。升级不会自动改动已有配置。\n\n使用时需要一个已连接的 Chrome 配置和读取标签页的权限，无需另装脚本包。在普通窗口已加载的 HTTP(S) 网页中触发，复制结果会覆盖剪贴板。完整网址可能包含私人查询参数。无法确认原窗口、遇到无痕页或检测到标签切换时会取消。\n\n## 升级与验证\n\n使用 `OmniTrigger-0.4.11-windows-x86_64-setup.exe` 覆盖安装，保留日常档和测试档。便携版为同名前缀 ZIP。建议使用 Windows 11 x64，需要 Microsoft Visual C++ v14 x64 运行库。应用和安装器尚未签名，摘要见 `SHA256SUMS.txt`。\n\n本机用隔离档验证了仅替换 Chrome 格子、切换到全部布局、放入链接动作和配置读回。复制格式、标签切换与写入失败使用合成数据验证，未读取私人网页或覆盖系统剪贴板。\n\n\n源码提交：bb1b2599b4e9e01d702740b5527eaa27298ae9c7\n构建记录：https://github.com/ceastld/reflex/actions/runs/52017007831\n"
+  "release": "0.4.12",
+  "version": "0.4.12.0",
+  "publishedAt": "2026-12-27T00:05:16Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.12/OmniTrigger-0.4.12-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.12/SHA256SUMS.txt",
+  "sha256": "f796503497f46c7ae2083441cf9c107b27c6a3988a90dbb24e86c6d3580ec5cc",
+  "size": 14817278,
+  "notes": "# Reflex v0.4.12 · Windows 预览版\n\n## 选中文字后直接搜索或打开网址\n\n在「轨道轮盘」选择 Chrome 或其他布局，点空格子，选择「搜索选中」或「打开选中网址」。这两个动作也可以从动作库设置触发组合，或通过快速搜索运行。内置动作不需要脚本宿主或浏览器扩展。\n\n- 「搜索选中」将普通文字交给 Google。要换搜索站点，在格子里编辑搜索网址，用 `%s` 表示搜索词，再点「保存搜索网址」。选中单个支持的本地文件路径时直接打开文件，资源管理器也支持只选择一个文件。识别到目录、缺失文件或不可用路径时停止，不把路径交给搜索站点。\n- 「打开选中网址」识别 HTTP、HTTPS 和以 www. 开头的地址。一个不同网址直接打开，多个先勾选，最多 8 个。列表隐藏查询参数和页内锚点，打开时使用完整地址。取消或未勾选时不提交。\n\n文字选区通过 Windows UI 自动化读取，不模拟复制，也不读取剪贴板。部分应用、密码框和不支持选区读取的控件不可用。原窗口无法确认时取消操作。资源管理器按文件列表的选择处理，使用前请确认列表中选中的文件。路径识别无法涵盖所有写法，请只搜索适合发送给搜索站点的文字，只打开可信的文件和网址。\n\n## 现有配置\n\n升级保留已有绑定和轮盘。先前保存的本地步骤仍按原步骤运行。想改用新入口，可以点格子中的「更换」。整理外部动作时，也能在替换候选中找到这两项内置操作，核对范围再确认。\n\n## 升级与验证\n\n使用 `OmniTrigger-0.4.12-windows-x86_64-setup.exe` 覆盖安装。便携版为同名前缀 ZIP。建议使用 Windows 11 x64，需要 Microsoft Visual C++ v14 x64 运行库。应用和安装器尚未签名，摘要见 `SHA256SUMS.txt`。\n\n本机使用隔离档核对了按 Chrome 布局替换、搜索网址校验与保存、触发器配置读回，并用合成网址验证多选顺序。没有向真实搜索站点提交文字或打开测试链接。\n\n\n源码提交：aadf7e2b4fbfcc44b1f687d370839093853707c1\n构建记录：https://github.com/ceastld/reflex/actions/runs/52027047488\n"
 }
