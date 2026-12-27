@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.31",
-  "version": "0.4.31.0",
-  "publishedAt": "2026-12-27T17:11:35Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.31/OmniTrigger-0.4.31-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.31/SHA256SUMS.txt",
-  "sha256": "7dbcb1ed903fa2212b6dfefcdc00d509d64e0144d95144e8c9e870be3b91d0e5",
-  "size": 15024078,
-  "notes": "# Reflex v0.4.31 · Windows 预览版\n\n## 一次更换多个布局中的相同历史入口\n\n把轮盘上的程序或动作包改成 EaClip 的“剪贴板历史”或“聚合搜索”时，确认页会列出同一轮盘里调用完全相同的其他格子。默认只改当前格。可按布局、格名和位置逐项勾选，或用“全选其余格”跨页选择。确认按钮显示本次将更换的总格数。\n\n程序路径、参数顺序、工作目录，或动作包、动作版本和输入有差异的格子不会合并。场景格单独列出。若起点是当前场景沿用的格子，只会为该场景新增覆盖。\n\n确认后一次保存，保留各格名称和位置。其他轮盘及触发器不变。新入口不沿用旧参数，不迁移旧数据。\n\n\n源码提交：7b0a6efa048e5cd4eed310a69c7fe94211a29f3a\n构建记录：https://github.com/ceastld/reflex/actions/runs/52140909515\n"
+  "release": "0.4.32",
+  "version": "0.4.32.0",
+  "publishedAt": "2026-12-27T18:00:29Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.32/OmniTrigger-0.4.32-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.32/SHA256SUMS.txt",
+  "sha256": "d4d162e30eda0cc9e14bc6b4069ba608a1b45674bf4bfb33efea2bf4578c38c2",
+  "size": 15036161,
+  "notes": "# Reflex v0.4.32 · Windows 预览版\n\n## 在 Chrome 等应用布局里编辑场景格\n\n从“动作清单”或外部动作详情点“定位”，就能打开对应应用里的场景格。普通格和场景格在同一方向时，可以分别改名、更换或移除。也可以先选择 Chrome，再在“用于”里选择该应用下的前台场景，给沿用格添加专属动作。\n\n选中应用内场景后，右侧会显示专属格和沿用格数量。点专属格旁的“编辑”可以直接修改。动作清单的当前范围只列出这个应用中明确引用该场景的格子。\n\n右上角显示所属应用的呼出方式。点“返回应用布局”可查看普通格。移除这一场景的最后一格也会回到应用布局。\n\n\n源码提交：e013fabb39c5afd27e7eba4b046b43784016874b\n构建记录：https://github.com/ceastld/reflex/actions/runs/52147031212\n"
 }
