@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.30",
-  "version": "0.4.30.0",
-  "publishedAt": "2026-12-27T16:01:07Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.30/OmniTrigger-0.4.30-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.30/SHA256SUMS.txt",
-  "sha256": "a985d41c93d43d0fe5441ae63b472ca845ee641dae809f9a4bd013ffd086b3cf",
-  "size": 15012969,
-  "notes": "# Reflex v0.4.30 · Windows 预览版\n\n## 轮盘里直接选择剪贴板历史和聚合搜索\n\n选好 Chrome 等应用的布局，点空格子或已有格子的“更换”，在 EaClip 一栏就能选“剪贴板历史”和“聚合搜索”。这两项只供手选，不参与同名预选。已保存的格子和动作清单也会显示具体动作名。\n\n从程序或动作包改用这两个入口时，确认后才会保存。原格名和位置保留，原参数、工作目录和数据目录设置不会带到新动作。日常档使用标准安装的 EaClip，资料来源可能不同，旧数据不会迁移。取消会保留原动作。\n\n测试档可在轮盘中单独启用这两项，分别打开和筛选本档文本历史，不连接日常 EaClip。\n\n\n源码提交：e065a76fa7436ae379a46f379e2920f6f5fa765a\n构建记录：https://github.com/ceastld/reflex/actions/runs/52132745173\n"
+  "release": "0.4.31",
+  "version": "0.4.31.0",
+  "publishedAt": "2026-12-27T17:11:35Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.31/OmniTrigger-0.4.31-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.31/SHA256SUMS.txt",
+  "sha256": "7dbcb1ed903fa2212b6dfefcdc00d509d64e0144d95144e8c9e870be3b91d0e5",
+  "size": 15024078,
+  "notes": "# Reflex v0.4.31 · Windows 预览版\n\n## 一次更换多个布局中的相同历史入口\n\n把轮盘上的程序或动作包改成 EaClip 的“剪贴板历史”或“聚合搜索”时，确认页会列出同一轮盘里调用完全相同的其他格子。默认只改当前格。可按布局、格名和位置逐项勾选，或用“全选其余格”跨页选择。确认按钮显示本次将更换的总格数。\n\n程序路径、参数顺序、工作目录，或动作包、动作版本和输入有差异的格子不会合并。场景格单独列出。若起点是当前场景沿用的格子，只会为该场景新增覆盖。\n\n确认后一次保存，保留各格名称和位置。其他轮盘及触发器不变。新入口不沿用旧参数，不迁移旧数据。\n\n\n源码提交：7b0a6efa048e5cd4eed310a69c7fe94211a29f3a\n构建记录：https://github.com/ceastld/reflex/actions/runs/52140909515\n"
 }
