@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.28",
-  "version": "0.4.28.0",
-  "publishedAt": "2026-12-27T14:29:36Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.28/OmniTrigger-0.4.28-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.28/SHA256SUMS.txt",
-  "sha256": "bdf4bd362383506fa791462b12b827d8e399adbdf6b32fbf5cf9af213b941dbb",
-  "size": 14969473,
-  "notes": "# Reflex v0.4.28 · Windows 预览版\n\n## 修复第一次右键快拖没有显示轮盘的问题\n\n过去首次创建轮盘时，窗口可能短暂抢走焦点，导致刚刚识别的拖拽被取消。继续按住右键移动也不会显示轮盘，松开后再拖一次才会出现。\n\n现在，启用了快拖轮盘的配置会在监听就绪时提前准备隐藏窗口。第一次拖动达到原有阈值后，轮盘直接在按下点显示，原应用保持前台。拖动距离、时间限制和右键长按设置均保持不变。\n\n本次在 Windows 上用模拟拖拽事件检查了首次呼出、连续呼出和空闲 65 秒后再次呼出。实际切换前台仍会取消拖拽。未在无开发工具的全新系统上手动验证。\n\n\n源码提交：1e1b9e8f3a8e2c0c05cd60c6492b7b79d9bc10f1\n构建记录：https://github.com/ceastld/reflex/actions/runs/52121330305\n"
+  "release": "0.4.29",
+  "version": "0.4.29.0",
+  "publishedAt": "2026-12-27T15:05:12Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.29/OmniTrigger-0.4.29-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.29/SHA256SUMS.txt",
+  "sha256": "53baf5d96020d6a64b1b8d6c309b62a365ae2dc793884384316678361d12d0c3",
+  "size": 15013343,
+  "notes": "# Reflex v0.4.29 · Windows 预览版\n\n## 按应用查看轮盘动作和依赖\n\n在“轨道轮盘”中结束格子编辑，选择 Chrome 等应用布局，点“动作清单”。可在“仅当前应用”和“全部布局”之间切换，按外部动作、程序、动作包、EaClip、连接器、其他插件、本地步骤或内置动作筛选。只显示有格子的类别。\n\n清单逐格计数。“网页收藏”和“书签菜单”在“EaClip”和“连接器”中都能找到，查看全部时每格只算一次。可按布局、方位或原槽位序号和场景核对，点“定位”打开原格子。应用专属布局中的场景格可查看，不能直接定位。\n\n清单只读，不执行动作或更改配置。它显示配置中的直接依赖，不检查插件可用性、脚本内部依赖或实时连接。原有“外部动作”入口和格数仍保留。\n\n\n源码提交：909e438bd2f06557135613339818a09ab79643b8\n构建记录：https://github.com/ceastld/reflex/actions/runs/52124941552\n"
 }
