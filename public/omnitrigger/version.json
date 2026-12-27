@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.15",
-  "version": "0.4.15.0",
-  "publishedAt": "2026-12-27T02:27:12Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.15/OmniTrigger-0.4.15-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.15/SHA256SUMS.txt",
-  "sha256": "066a1f3b03a6e16cd7ab2ec4022edf2671a5e843d52ff7ce15ea72976e24a5b0",
-  "size": 14866284,
-  "notes": "# Reflex v0.4.15 · Windows 预览版\n\n## 在轮盘上记笔记、找收藏\n\n在日常窗口打开“轨道轮盘”，点一个空格子，或选中已有格子点“更换”。在 EaClip 一栏选择动作，保存后就能从其他应用触发。\n\n- “新建笔记”打开空白文字草稿，不读取选区或剪贴板。输入内容，选择收藏文件夹后手动保存。还没有文件夹时，先在 EaClip 里创建一个。\n- “搜索收藏”只查找 EaClip 收藏，可以搜笔记标题或正文。\n- “打开收藏”进入收藏页并聚焦搜索框，可能沿用上次所在的文件夹。\n\n这三项都不需要浏览器连接器。选择“网页收藏”预填当前网页标题和网址时仍需要连接器。\n\n## 留在当前页面完成配置\n\n可以在轮盘、同名外部动作的替换预览或动作库中启用和修复 EaClip。准备完成后保留原格子或筛选，等待你选择动作或确认替换。也可以在动作库单独设置触发方式。快捷键草稿仅在保存后生效。\n\n请先保存或取消当前草稿再打开另一条，旧版 EaClip 可能用新草稿替换正在编辑的内容。在 EaClip 窗口内触发“新建笔记”或“打开收藏”会被拦截。已有轮盘、收藏数据和同步设置不会自动迁移。测试档可以查看动作名称，不连接日常 EaClip。\n\n\n源码提交：1ab6bdf4674617d85ec9b415153e7a06acda5c9b\n构建记录：https://github.com/ceastld/reflex/actions/runs/52042352912\n"
+  "release": "0.4.16",
+  "version": "0.4.16.0",
+  "publishedAt": "2026-12-27T03:16:37Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.16/OmniTrigger-0.4.16-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.16/SHA256SUMS.txt",
+  "sha256": "63e070bd14e173f596f015d36fdc0518c4f3feffc8699a5f5abc715cc94c18c7",
+  "size": 14877555,
+  "notes": "# Reflex v0.4.16 · Windows 预览版\n\n## 在 Chrome 轮盘里配置网页操作\n\n在“轨道轮盘”里选 Chrome，点空格子，或点已有格子的“更换”。网页复制、无痕打开和 EaClip 的网页收藏、选中收藏都排在常用动作前面。\n\n日常窗口可在编辑格子或核对单项替换时安装浏览器连接器，保留当前选择。安装只准备本机连接器，Chrome 扩展仍需单独启用和授权。安装结束后不会自动执行或替换动作。\n\n## 避免把网页动作放进不适用的布局\n\n“复制网址”“MD 链接”“两行链接”“无痕打开”和“网页收藏”需要前台 Chrome 普通网页。明确排除 Chrome 的应用布局或场景会提示原因，不能直接放入这些动作或从触发器复制。通用布局和允许 Chrome 的场景仍可使用。\n\n替换外部动作时，如果同一组包含不适用的格子，整组保持原样。可以切到 Chrome 布局，选“仅当前应用”后再替换。批量替换也会在保存前重新检查全部选择。\n\n已有格子和整套复制的布局都会保留。实际呼出轮盘时，能确定目标不匹配的网页动作会置灰，快速拖拽松开时也不会执行。\n\n## 从其他应用打开书签\n\nEaClip 书签菜单可以从其他应用打开。读取书签需要浏览器连接器和扩展的书签权限。多个配置同时在线时，请在 EaClip 中选择“书签来源”。\n\n\n源码提交：e01c09c58b50090cf2d1a462bf50c9dcb25592b1\n构建记录：https://github.com/ceastld/reflex/actions/runs/52048140383\n"
 }
