@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.18",
-  "version": "0.4.18.0",
-  "publishedAt": "2026-12-27T05:04:05Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.18/OmniTrigger-0.4.18-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.18/SHA256SUMS.txt",
-  "sha256": "dcb1c396ea5a24b793772343e471696915e2d63d37b7c4422a3fd829d9ea51e4",
-  "size": 14915873,
-  "notes": "# Reflex v0.4.18 · Windows 预览版\n\n## 同一动作可以在不同格子里分别取舍\n\n在“轨道轮盘”中打开“外部动作”，选好范围并点“筛选另存”。同一调用占用多个格子时，点“逐格选择”，即可按布局、原方位和场景分别保留、省去或替换。\n\n例如，想只在 Chrome 用“网页收藏”，可以选“全部布局”，打开这组动作的“逐格选择”。点“省去未替换项”后，在 Chrome 那一格选用 EaClip 的网页收藏。返回筛选页，核对后另存，其他应用里的同一调用就会从副本中省去。一个布局里的重复入口也可以只保留其中一个。\n\n## 核对每个格子的决定\n\n逐格页的批量操作只处理当前组。回到筛选主页，批量操作覆盖整个所选范围，已选好的替换会保留。拆开后各格按自己的名称查找候选，并分别核对应用和场景条件。\n\n核对页会列出各格的选择。确认后生成独立副本，原轮盘和呼出组合保持不变。直接在原轮盘上进行的单项替换和批量替换仍按完整调用处理。\n\n\n源码提交：b1c56b9d9bb981e3c91f3ce90c00dcb7e23d77bb\n构建记录：https://github.com/ceastld/reflex/actions/runs/52058846335\n"
+  "release": "0.4.19",
+  "version": "0.4.19.0",
+  "publishedAt": "2026-12-27T05:56:41Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.19/OmniTrigger-0.4.19-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.19/SHA256SUMS.txt",
+  "sha256": "1bd8facce65628adf5303f390df44c6a32426c53e2f26959663acd1b83d8b7e1",
+  "size": 14929739,
+  "notes": "# Reflex v0.4.19 · Windows 预览版\n\n## 在 Chrome 轮盘中打开空白页\n\n在“轨道轮盘”里选择 Chrome 布局，点选格子，再点“Chrome · 当前窗口”下的“空白页”。使用前请连接 Chrome。触发后会在原窗口新建并切换到 `about:blank`，原标签页仍然保留。原有“新标签页”继续打开浏览器默认页。\n\n动作库可以搜索“空白页”或 `about:blank`。安装浏览器连接器后，快搜也能找到同一动作。它不需要模拟按键、等待后输入网址或读取当前网页。\n\n## 从旧动作切换\n\n“外部动作”中同名的空白页可以选择内置候选，支持单项、批量和“筛选另存”。如果不同应用复用了同一个调用，可以用“逐格选择”只替换 Chrome 里的那一格。确认前不会改动轮盘，保存时也不会打开网页。\n\n仅支持前台的 Chrome 普通窗口。无法确认唯一的目标窗口、连接会话或原窗口焦点时，取消打开。发出请求后如未收到明确回执，请先检查浏览器，Reflex 不会自动重试。\n\n\n源码提交：8aeaffd24b6c4d91871376ae1f08ab2d1cd9bc67\n构建记录：https://github.com/ceastld/reflex/actions/runs/52063879360\n"
 }
