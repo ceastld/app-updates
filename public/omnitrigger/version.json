@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.21",
-  "version": "0.4.21.0",
-  "publishedAt": "2026-12-27T08:08:11Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.21/OmniTrigger-0.4.21-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.21/SHA256SUMS.txt",
-  "sha256": "fcdbdb7b8299e730ac47d77419f32caea2c8a48ef0db4350ea5c3574dfa33b8a",
-  "size": 14911538,
-  "notes": "# Reflex v0.4.21 · Windows 预览版\n\n## 一次预选可用的内置动作\n\n在“轨道轮盘”里选择 Chrome，打开“外部动作 → 筛选另存”，点“预选内置”。Reflex 按格名和已知别名，在当前范围的所有分页中匹配内置预设、Chrome 网页复制和空白页。跨应用复用的同一调用如果只有部分格子适用，会按格拆开。进入“逐格选择”后，预选只处理当前组。\n\n预选只改草稿，不会执行动作或改写原轮盘。插件和已有的手动选择会跳过。遇到没有唯一内置匹配或连接器未安装的格子，保留原选择。已保存的同名动作只有在配置与内置动作完全一致时，才会作为相同候选的来源显示。\n\n## 保留需要的格子\n\n- 点“保留”标记为“手动保留”，预选会跳过这项。再点一次恢复默认。\n- “撤销预选”只清除当前范围内仍标为预选的替换。在候选页把某一格改为手动选用，之后撤销预选仍会保留这项选择。\n- “省去未替换项”会移除副本中尚未替换的外部动作，也包括手动保留项。使用前请确认所选范围。\n\n名称只能帮助匹配，实际操作可能与旧动作不同。内置“搜索选中”默认使用 `www.google.com`。请在“核对副本”里检查搜索站点、各格动作和剩余外部调用，再点“确认另存”。新副本没有绑定呼出组合。\n\n\n源码提交：c82e732e2488921380d9e5905f2c4b45c0784ad3\n构建记录：https://github.com/ceastld/reflex/actions/runs/52077836263\n"
+  "release": "0.4.22",
+  "version": "0.4.22.0",
+  "publishedAt": "2026-12-27T08:44:21Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.22/OmniTrigger-0.4.22-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.22/SHA256SUMS.txt",
+  "sha256": "2a67c1d49224141f0dc6242d981eaea51d375759a75911a7ef592c570208ec99",
+  "size": 14954298,
+  "notes": "# Reflex v0.4.22 · Windows 预览版\n\n## 单独预选 EaClip 动作\n\n筛选页会列出匹配的 EaClip 动作及格数。未启用插件时也能查看，先决定哪些功能值得保留。\n\n在日常档启用 EaClip 后，打开“轨道轮盘 → 外部动作 → 筛选另存”，点“预选 EaClip”。Reflex 按原格名匹配“新建笔记”“搜索收藏”“打开收藏”“文件菜单”“书签菜单”“重开”“选中收藏”和“网页收藏”。不可用的动作和已手动处理的格子会跳过。\n\n“预选内置”和“预选 EaClip”可以一起用，也可以单独撤销。预选只改草稿，不会启用插件或执行动作。点“核对副本”检查每格的选择，再点“确认另存”。原轮盘及其呼出组合保持不变。\n\n## 核对浏览器连接\n\n- “网页收藏”仅在 Chrome 专属布局中预选，还需场景允许 Chrome 且已安装浏览器连接器。通用布局仍可手动选用。\n- “书签菜单”使用 EaClip 找到的共享连接器。请确认浏览器已连接、扩展有书签权限。多个配置在线时，在 EaClip 的“书签来源”中选择一个。\n\n\n源码提交：6013cad1b2d559b8eb61f3e3526f5f333eea8a39\n构建记录：https://github.com/ceastld/reflex/actions/runs/52081879580\n"
 }
