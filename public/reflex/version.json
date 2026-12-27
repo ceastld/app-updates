@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.22",
-  "version": "0.4.22.0",
-  "publishedAt": "2026-12-27T08:44:21Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.22/OmniTrigger-0.4.22-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.22/SHA256SUMS.txt",
-  "sha256": "2a67c1d49224141f0dc6242d981eaea51d375759a75911a7ef592c570208ec99",
-  "size": 14954298,
-  "notes": "# Reflex v0.4.22 · Windows 预览版\n\n## 单独预选 EaClip 动作\n\n筛选页会列出匹配的 EaClip 动作及格数。未启用插件时也能查看，先决定哪些功能值得保留。\n\n在日常档启用 EaClip 后，打开“轨道轮盘 → 外部动作 → 筛选另存”，点“预选 EaClip”。Reflex 按原格名匹配“新建笔记”“搜索收藏”“打开收藏”“文件菜单”“书签菜单”“重开”“选中收藏”和“网页收藏”。不可用的动作和已手动处理的格子会跳过。\n\n“预选内置”和“预选 EaClip”可以一起用，也可以单独撤销。预选只改草稿，不会启用插件或执行动作。点“核对副本”检查每格的选择，再点“确认另存”。原轮盘及其呼出组合保持不变。\n\n## 核对浏览器连接\n\n- “网页收藏”仅在 Chrome 专属布局中预选，还需场景允许 Chrome 且已安装浏览器连接器。通用布局仍可手动选用。\n- “书签菜单”使用 EaClip 找到的共享连接器。请确认浏览器已连接、扩展有书签权限。多个配置在线时，在 EaClip 的“书签来源”中选择一个。\n\n\n源码提交：6013cad1b2d559b8eb61f3e3526f5f333eea8a39\n构建记录：https://github.com/ceastld/reflex/actions/runs/52081879580\n"
+  "release": "0.4.23",
+  "version": "0.4.23.0",
+  "publishedAt": "2026-12-27T10:06:28Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.23/OmniTrigger-0.4.23-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.23/SHA256SUMS.txt",
+  "sha256": "038103a0dcfb3719b964e52e5b7f3bec42857564d6dd0d68dcade38ad6c1b382",
+  "size": 14955517,
+  "notes": "# Reflex v0.4.23 · Windows 预览版\n\n## 按轮盘方位核对动作\n\n打开“轨道轮盘 → 外部动作”，固定位置的格子会显示圈名和方向序号，例如“内圈 6/8”。从上方开始顺时针计数，旧均分布局仍显示原槽位序号。\n\n单项替换、批量核对和筛选另存使用相同的位置说明。选择已有轮盘动作时也能看到来源位置。更改只影响显示，未调整格子或触发绑定。\n\n\n源码提交：ae98686db7a6a514996e91a62e0476a764c2c64c\n构建记录：https://github.com/ceastld/reflex/actions/runs/52090954404\n"
 }
