@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.29",
-  "version": "0.4.29.0",
-  "publishedAt": "2026-12-27T15:05:12Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.29/OmniTrigger-0.4.29-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.29/SHA256SUMS.txt",
-  "sha256": "53baf5d96020d6a64b1b8d6c309b62a365ae2dc793884384316678361d12d0c3",
-  "size": 15013343,
-  "notes": "# Reflex v0.4.29 · Windows 预览版\n\n## 按应用查看轮盘动作和依赖\n\n在“轨道轮盘”中结束格子编辑，选择 Chrome 等应用布局，点“动作清单”。可在“仅当前应用”和“全部布局”之间切换，按外部动作、程序、动作包、EaClip、连接器、其他插件、本地步骤或内置动作筛选。只显示有格子的类别。\n\n清单逐格计数。“网页收藏”和“书签菜单”在“EaClip”和“连接器”中都能找到，查看全部时每格只算一次。可按布局、方位或原槽位序号和场景核对，点“定位”打开原格子。应用专属布局中的场景格可查看，不能直接定位。\n\n清单只读，不执行动作或更改配置。它显示配置中的直接依赖，不检查插件可用性、脚本内部依赖或实时连接。原有“外部动作”入口和格数仍保留。\n\n\n源码提交：909e438bd2f06557135613339818a09ab79643b8\n构建记录：https://github.com/ceastld/reflex/actions/runs/52124941552\n"
+  "release": "0.4.30",
+  "version": "0.4.30.0",
+  "publishedAt": "2026-12-27T16:01:07Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.30/OmniTrigger-0.4.30-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.30/SHA256SUMS.txt",
+  "sha256": "a985d41c93d43d0fe5441ae63b472ca845ee641dae809f9a4bd013ffd086b3cf",
+  "size": 15012969,
+  "notes": "# Reflex v0.4.30 · Windows 预览版\n\n## 轮盘里直接选择剪贴板历史和聚合搜索\n\n选好 Chrome 等应用的布局，点空格子或已有格子的“更换”，在 EaClip 一栏就能选“剪贴板历史”和“聚合搜索”。这两项只供手选，不参与同名预选。已保存的格子和动作清单也会显示具体动作名。\n\n从程序或动作包改用这两个入口时，确认后才会保存。原格名和位置保留，原参数、工作目录和数据目录设置不会带到新动作。日常档使用标准安装的 EaClip，资料来源可能不同，旧数据不会迁移。取消会保留原动作。\n\n测试档可在轮盘中单独启用这两项，分别打开和筛选本档文本历史，不连接日常 EaClip。\n\n\n源码提交：e065a76fa7436ae379a46f379e2920f6f5fa765a\n构建记录：https://github.com/ceastld/reflex/actions/runs/52132745173\n"
 }
