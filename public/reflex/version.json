@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.35",
-  "version": "0.4.35.0",
-  "publishedAt": "2026-12-27T20:46:59Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.35/OmniTrigger-0.4.35-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.35/SHA256SUMS.txt",
-  "sha256": "e36cff45f20207186f633f2281eee5dac4d6b6be02a0cf5e2c0fd17ff9f0ec55",
-  "size": 15087338,
-  "notes": "# Reflex v0.4.35 · Windows 预览版\n\n## 在筛选页准备扩展，接着补选动作\n\n精简 Chrome 布局时，筛选页会列出哪些网页动作还需要浏览器连接器、哪些动作可由 EaClip 处理。预选按钮显示现在可以新增的格数。批量省去前，页面会提示有多少格暂时无法预选。\n\n已有预选时，点“补选”加上刚刚可用的格子。点“撤销”可清除同类预选。两项操作都保留手动选择。核对和另存时会重新检查候选与依赖。\n\n日常档可在这里单独点击安装浏览器连接器或启用 EaClip。准备完成后由你选择要替换的动作。取消另存不会撤销已安装或启用的扩展。Chrome 扩展需要另行启用和授权。\n\n\n源码提交：2db75d617e6daf49c40e5277bd3252efeeed8499\n构建记录：https://github.com/ceastld/reflex/actions/runs/52167678360\n"
+  "release": "0.4.36",
+  "version": "0.4.36.0",
+  "publishedAt": "2026-12-27T21:39:32Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.36/OmniTrigger-0.4.36-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.36/SHA256SUMS.txt",
+  "sha256": "da6d759cf3c828b14a1303476c73475edb63132563b18bb0e94d2de5896d4142",
+  "size": 15111462,
+  "notes": "# Reflex v0.4.36 · Windows 预览版\n\n## 配置 Chrome 轮盘时直接选择搜索站点\n\n- “精简此应用…”和“筛选另存”可在首页切换 `www.google.com` 与 `www.google.com.hk`。已有的内置搜索预选和后续补选使用所选站点。手动选择的动作不变。核对时会标明选中文字将发往哪里。\n- “挑选 Chrome 动作…”可在勾选“搜索选中”前后选择站点。当前轮盘与独立新轮盘分别记住这次挑选的站点。普通格已有相同搜索动作时不会重复添加。\n- 编辑单格时，可以点站点填入模板，也可以继续使用自定义网址。点“保存搜索网址”后生效。\n\n默认站点仍为 `www.google.com`。升级不会更改已有搜索格和触发绑定。\n\n\n源码提交：8e48f4cc65b9338876e413a6f9d82b9acd06de61\n构建记录：https://github.com/ceastld/reflex/actions/runs/52173659029\n"
 }
