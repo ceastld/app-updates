@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.34",
-  "version": "0.4.34.0",
-  "publishedAt": "2026-12-27T19:52:48Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.34/OmniTrigger-0.4.34-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.34/SHA256SUMS.txt",
-  "sha256": "b6273093d4c58db7faabec85989efa9c58330e381493716bca08d0594e3a90bd",
-  "size": 15080048,
-  "notes": "# Reflex v0.4.34 · Windows 预览版\n\n## 保留 Chrome 的轮盘方位，单独精简一套应用布局\n\n在“轨道轮盘”选择含外部动作的应用，点“精简此应用…”。按格名预选的内置动作可撤销，未选的格子默认保留。可以逐项替换、保留或省去。\n\n“仅此应用”只带入该应用的布局和场景格。通用布局改用复制、粘贴、全选、撤销。切到“完整副本”可保留所有布局，已选的动作不变。两种方式都另存为新轮盘，原轮盘和呼出组合不变。\n\n筛选时左侧显示原轮盘，核对时切换到只读的副本预览。点预览不会执行动作或丢弃取舍。直接外部动作的剩余数按实际副本计算，应用内动作包的格数另行提示。\n\n\n源码提交：e06a942a4369336eebd11ce59e7240a628e011af\n构建记录：https://github.com/ceastld/reflex/actions/runs/52160753545\n"
+  "release": "0.4.35",
+  "version": "0.4.35.0",
+  "publishedAt": "2026-12-27T20:46:59Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.35/OmniTrigger-0.4.35-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.35/SHA256SUMS.txt",
+  "sha256": "e36cff45f20207186f633f2281eee5dac4d6b6be02a0cf5e2c0fd17ff9f0ec55",
+  "size": 15087338,
+  "notes": "# Reflex v0.4.35 · Windows 预览版\n\n## 在筛选页准备扩展，接着补选动作\n\n精简 Chrome 布局时，筛选页会列出哪些网页动作还需要浏览器连接器、哪些动作可由 EaClip 处理。预选按钮显示现在可以新增的格数。批量省去前，页面会提示有多少格暂时无法预选。\n\n已有预选时，点“补选”加上刚刚可用的格子。点“撤销”可清除同类预选。两项操作都保留手动选择。核对和另存时会重新检查候选与依赖。\n\n日常档可在这里单独点击安装浏览器连接器或启用 EaClip。准备完成后由你选择要替换的动作。取消另存不会撤销已安装或启用的扩展。Chrome 扩展需要另行启用和授权。\n\n\n源码提交：2db75d617e6daf49c40e5277bd3252efeeed8499\n构建记录：https://github.com/ceastld/reflex/actions/runs/52167678360\n"
 }
