@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.37",
-  "version": "0.4.37.0",
-  "publishedAt": "2026-12-27T22:38:36Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.37/OmniTrigger-0.4.37-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.37/SHA256SUMS.txt",
-  "sha256": "3e58ada3bd45de267e39934c45d4f3606c4d5db73106026594d92c103cf88203",
-  "size": 15148793,
-  "notes": "# Reflex v0.4.37 · Windows 预览版\n\n## 一次看清 Chrome 轮盘的外部动作\n\n在“轨道轮盘”选中 Chrome 或其他已有应用布局，点“精简此应用…”。左侧清单每页列出最多 8 个外部动作格，显示格名、原位置、场景和当前取舍。右侧保留搜索站点、扩展与批量操作。\n\n- 点“待选”集中处理剩余格子，切回“全部”可以重新调整。\n- 同一调用出现在多个格子时，可以分别保留、省去或替换。只查看候选就返回会保留原来的分组。\n- 点“查看原轮盘”核对方向和分组，再切回清单时取舍仍在。点“核对副本”查看实际结果，最后确认另存。\n\n新轮盘不会接管原来的呼出组合。\n\n\n源码提交：0e43b33ea32bffe99f3002db160eb47010767203\n构建记录：https://github.com/ceastld/reflex/actions/runs/52180365565\n"
+  "release": "0.4.38",
+  "version": "0.4.38.0",
+  "publishedAt": "2026-12-27T23:12:10Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.38/OmniTrigger-0.4.38-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.38/SHA256SUMS.txt",
+  "sha256": "eeb9ea17dc18a6b2bddbcb57e54233a12e468641c8a68ce1b7d808928c8fefba",
+  "size": 15128297,
+  "notes": "# Reflex v0.4.38 · Windows 预览版\n\n## 文件菜单和剪贴板历史可连接已登记的 EaClip 开发宿主\n\n使用 EaClip 的日常开发版本时，Reflex 可以连接已登记并正在运行的宿主。文件菜单和剪贴板历史可直接使用 EaClip 插件动作。程序会核对进程、登记信息和日常数据目录，拒绝未登记或隔离的实例。未运行时仍只启动已校验的安装版。\n\n运行 `omnitrigger.exe --check-eaclip` 可核对宿主状态、插件是否开启，以及文件菜单、剪贴板历史和聚合搜索分别有多少格轮盘和已启用的快捷键在使用直连动作。检查不会打开菜单或读取剪贴板。\n\n在「我的操作」核对从旧剪贴板动作包切换到 EaClip 的快捷键时，可以直接启用插件。同一轮盘中的旧剪贴板和文件菜单可以原位替换。先核对并单独保存轮盘，再确认快捷键。升级程序本身不会替换个人动作。\n\n\n源码提交：e93b37dfd40d1ac058e6acba5add1f345e8aca68\n构建记录：https://github.com/ceastld/reflex/actions/runs/52184149770\n"
 }
