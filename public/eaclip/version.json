@@ -1,11 +1,11 @@
 {
   "product": "eaclip",
-  "release": "0.34.12",
-  "version": "0.34.12.0",
-  "publishedAt": "2026-12-28T15:33:56Z",
-  "downloadUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.34.12/eaclip-0.34.12-windows-x64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.34.12/eaclip-0.34.12-windows-x64.SHA256SUMS.txt",
-  "sha256": "39cc49125ac961660bad97e66d4fa026e79bc457b987f60c55b6e59184837dd7",
-  "size": 29278524,
-  "notes": "<table>\n<thead><tr><th>下载</th><th>Windows x64</th></tr></thead>\n<tbody>\n<tr><td>安装版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.34.12/eaclip-0.34.12-windows-x64-setup.exe\">eaclip-0.34.12-windows-x64-setup.exe</a></td></tr>\n<tr><td>便携版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.34.12/eaclip-0.34.12-windows-x64.zip\">eaclip-0.34.12-windows-x64.zip</a></td></tr>\n</tbody>\n</table>\n<p>(2026-12-28)</p>\n\n### 新增\n\n- 预览剪贴板历史或收藏中的图片时，点图片旁的图钉就能贴到屏幕。鼠标移到图片或图钉上，还能直接复制或标注这张图。\n- 区域截图支持多边形选区。按一次 `Ctrl+Tab` 切换，依次单击顶点，闭合后可继续标注。保存为 PNG 时，轮廓外保持透明。\n- 多孔截图可以把分散的内容自动拼成一张图。例如框住表头，点选区尺寸栏的 **＋**，再框住需要的几行，按 `Enter` 查看拼接结果。按住 `Alt` 拖动可以减选。\n\n### 改进\n\n- 双栏显示时，历史预览优先在窗口左侧打开，收藏预览优先在右侧打开。屏幕边缘空间不足时自动换边。\n- 快速移向预览时，经过其他条目不会立刻换图。图片保留细边框，图标与图片之间的空隙透明，鼠标经过时预览保持打开。\n"
+  "release": "0.34.13",
+  "version": "0.34.13.0",
+  "publishedAt": "2026-12-28T17:51:53Z",
+  "downloadUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.34.13/eaclip-0.34.13-windows-x64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.34.13/eaclip-0.34.13-windows-x64.SHA256SUMS.txt",
+  "sha256": "7551636116de6b0af51e109fb08b9004531ec6f6ad8a4559669cd7d3a395c7b4",
+  "size": 29419491,
+  "notes": "<table>\n<thead><tr><th>下载</th><th>Windows x64</th></tr></thead>\n<tbody>\n<tr><td>安装版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.34.13/eaclip-0.34.13-windows-x64-setup.exe\">eaclip-0.34.13-windows-x64-setup.exe</a></td></tr>\n<tr><td>便携版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.34.13/eaclip-0.34.13-windows-x64.zip\">eaclip-0.34.13-windows-x64.zip</a></td></tr>\n</tbody>\n</table>\n<p>(2026-12-29)</p>\n\n### 新增\n\n- **用图中文字找截图**。在剪贴板历史按 `Ctrl+F`，输入截图里的文字，例如「订单编号」，选中后就能粘贴原图。图片分类和聚合搜索也支持，多个关键词用空格分隔。EaClip 使用 Windows OCR 在本机后台识别，先处理新图，再逐步补录历史图片。识别语言取决于已安装的语言包。\n- **从右键菜单处理图片**。单张图可以调整大小和格式，两张图可以对比，多张图可以按选择顺序拼接、转为 PDF 或批量导出。在「设置 → 剪贴板 → 图片右键菜单」中，可以把常用工具放到一级菜单，隐藏不常用的工具。\n- **一次贴出多张图**。按住 `Ctrl` 依次选中 2～8 张历史图片，右键点「复制」旁的图钉。图片按选择顺序平铺，每张都可以单独移动、缩放或关闭。\n\n### 改进\n\n- 右侧图片编辑器支持适宽查看长截图，按 `Ctrl+0` 适配窗口，按 `Ctrl+1` 查看原始大小。打开「标注图片」可以拖动框选裁剪、画箭头或打码，复制或另存结果时保留历史原图。\n- 贴图选字时不再显示「敏感文字」按钮。需要打码时，右键选择「识别 → 隐私信息打码」，勾选电话、邮箱或身份证号，再确认使用马赛克或模糊。\n- 剪贴板设置分成六页。在「历史与分类」中可以拖动标签排序，也可以把分类栏设为「仅图标」，窄窗口能显示更多分类。\n- 在超级菜单的「窗口」中，鼠标停在目标窗口上就能按数字键操作。例如按 `1` 切换置顶，按 `5` 居中。不透明度可从 10% 到 100% 逐档选择。\n- 「关于与更新」集中显示版本、更新说明、使用引导和反馈入口。发现新版本时自动展开更新说明。\n- 手动运行收藏的 Quicker 动作时，优先使用已连接的启动插件，未连接时尝试通过外部协议启动。复制文本时的预处理只在本机执行，遇到不支持的表达式或空结果时保留原文。\n- 登录 Alinko 或恢复会话后，即使未开启同步，EaClip 也会登记按账号生成的设备标识，用于统计登录设备数。登记不包含硬件序列号或剪贴板内容，退出后保留登记记录。\n\n### 修复\n\n- 修复图片编辑器滚轮缩放方向相反的问题。现在向上滚动放大，向下滚动缩小，缩放时保持鼠标所指的位置。\n- 修复下载更新时进度条空白的问题。获取到文件总大小后会显示百分比和已下载大小。\n- 修复设置搜索结果在窄窗口中挤成竖排或相互重叠，以及超级菜单切换置顶后图钉状态未及时刷新的问题。\n- 减少局域网发现失败时重复写入的警告，限制日志文件大小，并修复导出日志时中文被截断产生乱码的问题。\n"
 }
