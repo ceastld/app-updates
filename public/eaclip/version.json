@@ -1,11 +1,11 @@
 {
   "product": "eaclip",
-  "release": "0.34.9",
-  "version": "0.34.9.0",
-  "publishedAt": "2026-12-27T08:38:20Z",
-  "downloadUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.34.9/eaclip-0.34.9-windows-x64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.34.9/eaclip-0.34.9-windows-x64.SHA256SUMS.txt",
-  "sha256": "6ddb7121a06029ba5a51aa84c07fd5186f86fc4155fbab4eba0cd137e2d4c8d7",
-  "size": 29212933,
-  "notes": "<table>\n<thead><tr><th>下载</th><th>Windows x64</th></tr></thead>\n<tbody>\n<tr><td>安装版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.34.9/eaclip-0.34.9-windows-x64-setup.exe\">eaclip-0.34.9-windows-x64-setup.exe</a></td></tr>\n<tr><td>便携版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.34.9/eaclip-0.34.9-windows-x64.zip\">eaclip-0.34.9-windows-x64.zip</a></td></tr>\n</tbody>\n</table>\n<p>(2026-12-27)</p>\n\n### 改进\n\n- 精简 Windows x64 安装包和便携包。首次需要文字识别时按需下载并校验 OCR 运行库、模型和字典，已有缓存可继续使用。\n- 本地 OCR 优先通过 CNB 下载，失败时尝试清单固定的官方来源。表格结构模型仍使用 ModelScope。\n- 恢复旧更新包可识别的文件布局，第三方许可仍随程序完整分发。0.32.28 用户可优先在「关于与更新」检查升级；如旧客户端仍无法升级，请使用安装包。\n\n### 修复\n\n- 在原剪贴板数据库缺失时临时使用默认库，保留原自定义路径并在重启时重试，避免误删或覆盖原库。\n- 改善剪贴板图片的色彩配置、透明度和不透明 PNG 保存。\n"
+  "release": "0.34.10",
+  "version": "0.34.10.0",
+  "publishedAt": "2026-12-28T01:04:14Z",
+  "downloadUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.34.10/eaclip-0.34.10-windows-x64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.34.10/eaclip-0.34.10-windows-x64.SHA256SUMS.txt",
+  "sha256": "d0da11b7e657d16848392a789995009f0e4ebf9c617c8b217469502b34965563",
+  "size": 29228499,
+  "notes": "<table>\n<thead><tr><th>下载</th><th>Windows x64</th></tr></thead>\n<tbody>\n<tr><td>安装版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.34.10/eaclip-0.34.10-windows-x64-setup.exe\">eaclip-0.34.10-windows-x64-setup.exe</a></td></tr>\n<tr><td>便携版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.34.10/eaclip-0.34.10-windows-x64.zip\">eaclip-0.34.10-windows-x64.zip</a></td></tr>\n</tbody>\n</table>\n<p>(2026-12-28)</p>\n\n### 改进\n\n- 工作台直接显示「托盘与关闭」，无需展开即可设置托盘图标和关闭窗口后的行为。窗口较窄时，两个选项会自动分行。重启和退出按钮保留在工作台底部。\n- 从「帮助」打开首次使用引导或查看本地命令接口状态，从「数据管理」查看和复制日志。在设置中搜索这些功能可直接跳到对应位置。\n\n### 修复\n\n- 修复单击贴图中自动识别出的文字后，「敏感文字」按钮一直显示、需要按两次 Esc 才能关闭贴图的问题。现在单击后按一次 Esc 即可关闭。拖选了文字或按 E 进入选字模式时，Esc 仍会先退出选字。\n"
 }
