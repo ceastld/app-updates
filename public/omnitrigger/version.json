@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.42",
-  "version": "0.4.42.0",
-  "publishedAt": "2026-12-28T02:49:25Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.42/OmniTrigger-0.4.42-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.42/SHA256SUMS.txt",
-  "sha256": "04bb8b57af59c05c569a420d2af1fa4a6c59be515351f5d6033c110a7c1a6673",
-  "size": 15130458,
-  "notes": "# Reflex v0.4.42 · Windows 预览版\n\n## 文件菜单支持 Windows 桌面选区\n\n启用 EaClip 后，在 Windows 原生桌面选中文件或文件夹，再用快捷键、轮盘或快速搜索中的 `wjcd` 打开 EaClip 文件菜单。选中路径会作为临时条目显示。未选中内容时打开普通菜单。\n\n最多传递 32 项。选区变化、包含回收站等虚拟图标或无法确认原桌面时，整次请求都会取消。Reflex 不模拟复制。第三方桌面工具、脚本和“搜索选中”保留原有行为。\n\n本次更新不会更改已有轮盘或快捷键。\n\n\n源码提交：fe2626a0bed45609ca6ea2e2538bb56c67c8a04d\n构建记录：https://github.com/ceastld/reflex/actions/runs/52210009532\n"
+  "release": "0.4.43",
+  "version": "0.4.43.0",
+  "publishedAt": "2026-12-28T03:19:10Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.43/OmniTrigger-0.4.43-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.43/SHA256SUMS.txt",
+  "sha256": "07cdc9d7bb0ba666c15cd075de4770174353c3c153a6314741f368364fd2f0fe",
+  "size": 15165781,
+  "notes": "# Reflex v0.4.43 · Windows 预览版\n\n## 文件菜单和剪贴板可按布局切换到 EaClip\n\n在「我的操作」点「选择直连布局…」，逐行核对原轮盘里可以替换的文件菜单和剪贴板。两种候选都有的普通布局默认勾选，只有一种候选的布局和场景格需要单独选。选择「场景格」会包含该布局所有场景的候选。\n\n确认总格数后点「原位替换」。格子位置、名称、呼出组合和其他布局保留。点「返回」不会保存，已有快捷键方案仍可单独确认。\n\n\n源码提交：ca5df5ffdbc81e6b7cf2d8254dbb2636c198f58f\n构建记录：https://github.com/ceastld/reflex/actions/runs/52213989355\n"
 }
