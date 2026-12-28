@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.57",
-  "version": "0.4.57.0",
-  "publishedAt": "2026-12-28T17:37:46Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.57/OmniTrigger-0.4.57-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.57/SHA256SUMS.txt",
-  "sha256": "62016fbc2fb31d1975bf5af955412cd59fdb3041b9c583305ba99f0c0098e7ef",
-  "size": 15382967,
-  "notes": "# Reflex 0.4.57\n\n## 一次确认文件菜单和剪贴板的轮盘直连\n\n「我的操作」现在能单独接收轮盘直连方案。核对每个应用中的动作和方位，就能一次把指定旧格改用日常 EaClip，同时给已有的 Chrome 轮盘补上缺少的入口。替换和新增分开计数。呼出组合、其他格子和快捷键保持不变。\n\n文件菜单会带上资源管理器或 Windows 原生桌面的选中路径。在 Chrome 中打开普通文件菜单。剪贴板使用日常 EaClip 的数据，不沿用旧动作参数。\n\n用 `--reflex wheel-routes <轮盘标识>` 读取候选，用 `--reflex check` 核对，再用 `--reflex propose` 提交。只有在桌面确认后才会写入轮盘。配置有变化时需重新核对。保存后可在本次运行期间、下次修改轮盘前撤销。\n\n## 轮盘名称\n\n修复保存轮盘名称后，首尾空格仍被识别为未保存编辑、导致无法从轮盘进入编辑器的问题。\n\n\n源码提交：c0be5787b99e0db69a08852d934fbf856b67ee52\n构建记录：https://github.com/ceastld/reflex/actions/runs/52345977268\n"
+  "release": "0.4.58",
+  "version": "0.4.58.0",
+  "publishedAt": "2026-12-28T18:39:15Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.58/OmniTrigger-0.4.58-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.58/SHA256SUMS.txt",
+  "sha256": "9304b56df7a9b9d06b2a621e5e696a87ce54c5b15718e8be75479d701748a534",
+  "size": 15414542,
+  "notes": "# Reflex 0.4.58\n\n## 在多个轮盘布局中替换搜索、网址和书签\n\n「我的操作」可以一次核对多个布局中的「搜索选中」「打开网页」和「书签菜单」。方案按布局列出每格的位置、用途和所需连接，确认后保留原格名、方位和呼出组合。\n\n- 「搜索选中」改用内置的「搜索前 128」。搜索站点为 `www.google.com.hk`，普通文字最多发送选区开头 128 个 UTF-16 单元。单个受支持的本地文档仍按完整路径打开。已保存的普通搜索不变。\n- 「打开网页」使用系统选区读取。单个网址直接打开，多个网址先勾选，最多 8 个。两项选区操作都不模拟复制。若应用不提供可读取的选区，请保留原动作。\n- 「书签菜单」改由日常 EaClip 打开，需要浏览器连接和书签权限。\n\n用 `--reflex wheel-routes <轮盘标识>` 读取候选，按需选择后通过 `--reflex check` 和 `--reflex propose` 核对、提交。两项内置选区操作可单独提交，无需启用 EaClip。\n\n首次保存「搜索前 128」轮盘格时备份原文件并升级到版本 8。本次运行期间、下一次修改轮盘前可以撤销直连。撤销会恢复原格，文件保留版本 8。\n\n\n源码提交：2dcb4351f298f12e5168954307471658b498fbbf\n构建记录：https://github.com/ceastld/reflex/actions/runs/52357433246\n"
 }
