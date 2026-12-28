@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.40",
-  "version": "0.4.40.0",
-  "publishedAt": "2026-12-28T01:06:36Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.40/OmniTrigger-0.4.40-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.40/SHA256SUMS.txt",
-  "sha256": "c6d5d4b293bb2c713cacc3d59c36ebd73e7e6f69f7706345e6a3ff3ce2a91a8b",
-  "size": 15144788,
-  "notes": "# Reflex v0.4.40 · Windows 预览版\n\n## 在原轮盘上替换选区和书签动作\n\n打开「我的操作」，在相应轮盘旁点「选择布局…」，核对应用和动作后点「原位替换」。各布局分别显示格数。未选布局和场景格保持原样，原呼出组合继续使用。\n\n- 「搜索选中」和「打开网页」可以直接读取前台选区。搜索站点可在 `www.google.com.hk` 和 `www.google.com` 间选择，本次替换默认使用前者。单个网址交给系统打开，多个网址先勾选。\n- 「书签菜单」可单独改用 EaClip。执行时需要浏览器连接器和书签权限。\n\n遇到同名操作对应多种调用或不同操作共用同一编号时，相关类型会跳过。升级本身不会改动现有轮盘。\n\n\n源码提交：5ffe19851709f173c5078c8ed1f28a172d066191\n构建记录：https://github.com/ceastld/reflex/actions/runs/52197711988\n"
+  "release": "0.4.41",
+  "version": "0.4.41.0",
+  "publishedAt": "2026-12-28T02:14:35Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.41/OmniTrigger-0.4.41-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.41/SHA256SUMS.txt",
+  "sha256": "7e9be3c448f67986503e95f40affe7ae94952dd759177ad9ff6889206906a5a9",
+  "size": 15129744,
+  "notes": "# Reflex v0.4.41 · Windows 预览版\n\n## 从快速搜索直达 EaClip 文件菜单和剪贴板\n\n启用日常档 EaClip 后，在目标应用中唤起快速搜索，输入 `文件菜单` 或 `wjcd`，核对首项后按回车。剪贴板窗口可用 `剪贴板` 或 `jtb` 切换。要查看 Reflex 文本历史，使用 `剪贴板:`。\n\n只有直连动作可用且已捕获原窗口时才会将它排在首位。其他搜索结果保留。此更新不会更改已有快捷键或轮盘格。\n\n“切换剪贴板历史”会明确请求显示剪贴板页，避免因 EaClip 记住上次的收藏页而打开收藏。再次触发仍由 EaClip 按原偏好收起。\n\n从触发组合或轮盘执行 EaClip 和 Chrome 前台网页动作时，提交失败或结果不确定会显示短提示。提示不回显路径、网址或选区。结果不明时不会自动重试。\n\n\n源码提交：1ee0baddced5235b33fcd151eaa62b67bf0c3184\n构建记录：https://github.com/ceastld/reflex/actions/runs/52206081078\n"
 }
