@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.46",
-  "version": "0.4.46.0",
-  "publishedAt": "2026-12-28T06:43:40Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.46/OmniTrigger-0.4.46-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.46/SHA256SUMS.txt",
-  "sha256": "bbef497e2603a6fd60f3e7ea0b5f346c344b0333f53421f49745004ff547c0a1",
-  "size": 15251940,
-  "notes": "# Reflex 0.4.46\n\n## 在 Chrome 轮盘里直接用文件菜单和剪贴板\n\n打开“轨道轮盘”→“Chrome”→“挑选 Chrome 动作…”，在“EaClip 常用”下勾选文件菜单或剪贴板。可以在同一页启用 EaClip，无需浏览器连接器。\n\n如果正在“我的操作”里替换旧的文件菜单和剪贴板，也可以开启“补到 Chrome 空位”。已有 Chrome 布局、呼出组合适用且方位和空位满足要求时，会显示可添加的入口和位置。确认按钮分别显示替换与新增数量。\n\n补位默认关闭。更新保留原有动作、场景与手势。在 Chrome 中打开文件菜单时不会附加资源管理器选区。\n\n\n源码提交：c545c2737a51f00eab17f11d9328a07839a1bd54\n构建记录：https://github.com/ceastld/reflex/actions/runs/52239122488\n"
+  "release": "0.4.47",
+  "version": "0.4.47.0",
+  "publishedAt": "2026-12-28T07:46:00Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.47/OmniTrigger-0.4.47-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.47/SHA256SUMS.txt",
+  "sha256": "117b1b0bada59e5c265ea1ca632cfe4a92a27d11bb6a7fddb856197e683d2d7b",
+  "size": 15265437,
+  "notes": "# Reflex 0.4.47\n\n## 从触发面板打开文件菜单和剪贴板\n\n日常配置已启用 EaClip 时，在目标窗口呼出触发面板，点击顶部的“文件菜单”或“剪贴板”即可直接使用。无需新增快捷键，原卡片顺序、数字键和轮盘保持不变。\n\n文件菜单会附带资源管理器或 Windows 原生桌面的选中路径，其他应用打开普通菜单。剪贴板按钮打开或收起剪贴板历史。\n\n面板在提交前收起并核对原窗口。切换窗口或重新呼出面板后，旧点击失效。测试档不显示这两个入口。\n\n\n源码提交：5a7a704dd4962c3ead429ad2e92cf6183ec0073a\n构建记录：https://github.com/ceastld/reflex/actions/runs/52248260764\n"
 }
