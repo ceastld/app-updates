@@ -1,11 +1,11 @@
 {
   "product": "eaclip",
-  "release": "0.34.10",
-  "version": "0.34.10.0",
-  "publishedAt": "2026-12-28T01:04:14Z",
-  "downloadUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.34.10/eaclip-0.34.10-windows-x64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.34.10/eaclip-0.34.10-windows-x64.SHA256SUMS.txt",
-  "sha256": "d0da11b7e657d16848392a789995009f0e4ebf9c617c8b217469502b34965563",
-  "size": 29228499,
-  "notes": "<table>\n<thead><tr><th>下载</th><th>Windows x64</th></tr></thead>\n<tbody>\n<tr><td>安装版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.34.10/eaclip-0.34.10-windows-x64-setup.exe\">eaclip-0.34.10-windows-x64-setup.exe</a></td></tr>\n<tr><td>便携版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.34.10/eaclip-0.34.10-windows-x64.zip\">eaclip-0.34.10-windows-x64.zip</a></td></tr>\n</tbody>\n</table>\n<p>(2026-12-28)</p>\n\n### 改进\n\n- 工作台直接显示「托盘与关闭」，无需展开即可设置托盘图标和关闭窗口后的行为。窗口较窄时，两个选项会自动分行。重启和退出按钮保留在工作台底部。\n- 从「帮助」打开首次使用引导或查看本地命令接口状态，从「数据管理」查看和复制日志。在设置中搜索这些功能可直接跳到对应位置。\n\n### 修复\n\n- 修复单击贴图中自动识别出的文字后，「敏感文字」按钮一直显示、需要按两次 Esc 才能关闭贴图的问题。现在单击后按一次 Esc 即可关闭。拖选了文字或按 E 进入选字模式时，Esc 仍会先退出选字。\n"
+  "release": "0.34.11",
+  "version": "0.34.11.0",
+  "publishedAt": "2026-12-28T03:56:16Z",
+  "downloadUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.34.11/eaclip-0.34.11-windows-x64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.34.11/eaclip-0.34.11-windows-x64.SHA256SUMS.txt",
+  "sha256": "604d2194f0d921d42dfd4772bbbcd971670cc7f7018e1b78b8a87a7b9cf44b35",
+  "size": 29254918,
+  "notes": "<table>\n<thead><tr><th>下载</th><th>Windows x64</th></tr></thead>\n<tbody>\n<tr><td>安装版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.34.11/eaclip-0.34.11-windows-x64-setup.exe\">eaclip-0.34.11-windows-x64-setup.exe</a></td></tr>\n<tr><td>便携版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.34.11/eaclip-0.34.11-windows-x64.zip\">eaclip-0.34.11-windows-x64.zip</a></td></tr>\n</tbody>\n</table>\n<p>(2026-12-28)</p>\n\n### 改进\n\n- 视频转 GIF 时，宽窗口在画面右侧显示导出选项，窄窗口改在下方显示。标记起点和终点后，可在时间轴查看选中范围，导出面板会显示片段时长。\n- 图片处理、分割、拼接、批量导出、转 PDF、对照、取色测量和条码识别工具重新安排了预览与操作区。窗口较窄时可单独滚动参数，保存按钮保持可见。\n- 批量导出和转 PDF 时可查看进度。拼接图片时可在预览下方拖动缩略图排序，转 PDF 时可查看 A4 纸张扣除页边距后的可用区域。\n- 放大预览小尺寸二维码时边缘更清晰，复制和保存仍使用所选尺寸。\n\n### 修复\n\n- 修复录屏时松开鼠标后标注消失的问题。按一次 Esc 即可退出绘制并继续操作下方软件，录制不中断。正在画的这一笔会取消，已完成的标注仍会保留。\n"
 }
