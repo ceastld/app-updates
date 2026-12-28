@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.38",
-  "version": "0.4.38.0",
-  "publishedAt": "2026-12-27T23:12:10Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.38/OmniTrigger-0.4.38-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.38/SHA256SUMS.txt",
-  "sha256": "eeb9ea17dc18a6b2bddbcb57e54233a12e468641c8a68ce1b7d808928c8fefba",
-  "size": 15128297,
-  "notes": "# Reflex v0.4.38 · Windows 预览版\n\n## 文件菜单和剪贴板历史可连接已登记的 EaClip 开发宿主\n\n使用 EaClip 的日常开发版本时，Reflex 可以连接已登记并正在运行的宿主。文件菜单和剪贴板历史可直接使用 EaClip 插件动作。程序会核对进程、登记信息和日常数据目录，拒绝未登记或隔离的实例。未运行时仍只启动已校验的安装版。\n\n运行 `omnitrigger.exe --check-eaclip` 可核对宿主状态、插件是否开启，以及文件菜单、剪贴板历史和聚合搜索分别有多少格轮盘和已启用的快捷键在使用直连动作。检查不会打开菜单或读取剪贴板。\n\n在「我的操作」核对从旧剪贴板动作包切换到 EaClip 的快捷键时，可以直接启用插件。同一轮盘中的旧剪贴板和文件菜单可以原位替换。先核对并单独保存轮盘，再确认快捷键。升级程序本身不会替换个人动作。\n\n\n源码提交：e93b37dfd40d1ac058e6acba5add1f345e8aca68\n构建记录：https://github.com/ceastld/reflex/actions/runs/52184149770\n"
+  "release": "0.4.39",
+  "version": "0.4.39.0",
+  "publishedAt": "2026-12-28T00:13:48Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.39/OmniTrigger-0.4.39-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.39/SHA256SUMS.txt",
+  "sha256": "49b9bd76b1febacad5900d1f9e0a679bbe7ec30d914cc9d2b4cca3df02ef38ea",
+  "size": 15151484,
+  "notes": "# Reflex v0.4.39 · Windows 预览版\n\n## 直接替换 Chrome 和桌面轮盘里的旧动作\n\n在「我的操作」里可以把已绑定轮盘中的旧动作原位替换。页面只列出识别到的组，每组单独确认并保存。原呼出组合、格子名称、位置和场景都保留。\n\n- Chrome 的空白页、复制网址、Markdown 链接和两行链接可以改用浏览器连接器。请保持 Chrome 扩展在线。执行复制时会改写剪贴板。\n- 桌面上的「重开」可以改用 EaClip，按该应用的偏好打开最近关闭的文件夹或显示列表。\n- 如果先保存了直连 EaClip 的剪贴板快捷键，仍可从「我的操作」补换同一轮盘内参数一致的旧剪贴板格和对应的文件菜单。\n\n安装更新不会自动替换动作。\n\n\n源码提交：70bdfc77c8d860a09803f277b3640cf141f65c1a\n构建记录：https://github.com/ceastld/reflex/actions/runs/52191123376\n"
 }
