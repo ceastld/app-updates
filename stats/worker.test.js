@@ -92,6 +92,7 @@ const visitor = (clientIp, product, sampleInterval = 1) => ({
 });
 
 test("distinct addresses are unioned over the range and across products without sampling multipliers", async () => {
+  const windows = [];
   const result = await readStats(env, "7d", at + hour, async (_, options) => {
     const { query, variables: { filter } } = JSON.parse(options.body);
     if (!query.includes("clientIp")) return response([row(at, "eaclip", 200, 42)]);
@@ -99,10 +100,15 @@ test("distinct addresses are unioned over the range and across products without 
     assert.equal(filter.clientRequestHttpMethodName, "GET");
     assert.equal(filter.edgeResponseStatus_geq, 200);
     assert.equal(filter.edgeResponseStatus_lt, 400);
-    assert.equal(filter.datetime_geq, new Date(at - 6 * day).toISOString());
+    windows.push([Date.parse(filter.datetime_geq), Date.parse(filter.datetime_lt)]);
+    if (windows.length === 1) return response([visitor("192.0.2.1", "eaclip")]);
     return response([visitor("192.0.2.1", "eaclip"), visitor("192.0.2.1", "eaclip"),
       visitor("192.0.2.1", "reflex"), visitor("2001:db8::42", "eaclip", 10)]);
   });
+  assert.equal(windows.length, 2);
+  assert.equal(windows[0][0], at - 6 * day);
+  assert.equal(windows[0][1], windows[1][0]);
+  assert.equal(windows[1][1], at + hour);
   assert.equal(result.visitors.total, 2);
   assert.equal(result.visitors.products.eaclip, 2);
   assert.equal(result.visitors.products.reflex, 1);

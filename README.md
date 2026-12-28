@@ -27,7 +27,11 @@ EA Clip 和 Reflex 由发布通知触发同步。仅 RaiShot 另有定时检查�
 
 统计按北京时间展示今天、昨天的每小时趋势，或包含今天在内的近 7 个自然日。点击产品行可筛选，再次点击恢复全部产品。
 
-页面按需查询 [Cloudflare 按域名汇总的 HTTP 请求](https://developers.cloudflare.com/analytics/graphql-api/tutorials/end-customer-analytics/)。统计仅包含到达 `update.alinko.cc` 的各产品 `version.json` 的外部 GET 请求，包含自动检查、手动检查和发版验证。HTTP 304 算正常响应，400 及以上算错误。采样时显示“抽样估算”。数据不代表独立用户、安装次数、GitHub 回退或 CNB 下载量。无需修改客户端。
+页面按需查询 [Cloudflare 按域名汇总的 HTTP 请求](https://developers.cloudflare.com/analytics/graphql-api/tutorials/end-customer-analytics/)。统计仅包含到达 `update.alinko.cc` 的各产品 `version.json` 的外部 GET 请求，包含自动检查、手动检查和发版验证。HTTP 304 算正常响应，400 及以上算错误。统计不含 GitHub 回退或 CNB 下载量。无需修改客户端。
+
+活跃用户估算仅使用 HTTP 2xx 和 3xx 的请求。Worker 查询时在内存中按来源 IP 去重，分别计算各产品和跨产品的独立 IP 数，只向主站返回汇总，不记录地址。近 7 天按整个时段去重，不累加每日数据。查询达到行数上限时会缩小时间范围再合并，若仍不完整则保留请求量，省略访客数据。
+
+遇到 [Cloudflare 抽样](https://developers.cloudflare.com/analytics/graphql-api/sampling/) 时，仅展示样本中观察到的独立 IP 数，不按采样倍率放大。共享网络和抽样可能少计，网络切换和自动化请求可能多计。该指标用于观察活跃规模，无法识别个人或推算安装量。
 
 ### 启用和验证
 

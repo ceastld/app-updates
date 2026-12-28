@@ -86,12 +86,18 @@ async function visitors(env, request, filter, start, until) {
       const { clientIp, clientRequestPath } = row.dimensions;
       const product = sets.get(manifests.get(clientRequestPath));
       if (!product || !isIP(clientIp) || clientIp === "0.0.0.0" || clientIp === "::") throw new StatsError("address");
-      sampled ||= !(row.avg?.sampleInterval === 1);
+      sampled ||= row.avg?.sampleInterval !== 1;
       product.add(clientIp);
       all.add(clientIp);
     }
   }
-  await collect(start, until, 0);
+  // A week already exceeds a single page. Avoid a wasted 10,000-row round trip.
+  if (until - start > DAY) {
+    const mid = Math.floor((start + until) / 2000) * 1000;
+    await Promise.all([collect(start, mid, 1), collect(mid, until, 1)]);
+  } else {
+    await collect(start, until, 0);
+  }
   return { total: all.size, products: Object.fromEntries(Array.from(sets, ([id, set]) => [id, set.size])), sampled };
 }
 
