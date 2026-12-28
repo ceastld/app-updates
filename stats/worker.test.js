@@ -83,7 +83,57 @@ test("only trusted GET requests can read stats, with separate credentials for an
   assert.match(res.headers.get("cache-control"), /no-store/);
   assert.equal(res.headers.get("access-control-allow-origin"), null);
   assert.equal((await res.json()).buckets[0].products.eaclip.requests, 42);
-  assert.equal(upstream.mock.callCount(), 1);
+  assert.equal(upstream.mock.callCount(), 2);
+});
+
+const visitor = (clientIp, product, sampleInterval = 1) => ({
+  dimensions: { clientIp, clientRequestPath: "/" + product + "/version.json" },
+  avg: { sampleInterval },
+});
+
+test("distinct addresses are unioned over the range and across products without sampling multipliers", async () => {
+  const result = await readStats(env, "7d", at + hour, async (_, options) => {
+    const { query, variables: { filter } } = JSON.parse(options.body);
+    if (!query.includes("clientIp")) return response([row(at, "eaclip", 200, 42)]);
+    assert.equal(filter.clientRequestHttpHost, "update.alinko.cc");
+    assert.equal(filter.clientRequestHttpMethodName, "GET");
+    assert.equal(filter.edgeResponseStatus_geq, 200);
+    assert.equal(filter.edgeResponseStatus_lt, 400);
+    assert.equal(filter.datetime_geq, new Date(at - 6 * day).toISOString());
+    return response([visitor("192.0.2.1", "eaclip"), visitor("192.0.2.1", "eaclip"),
+      visitor("192.0.2.1", "reflex"), visitor("2001:db8::42", "eaclip", 10)]);
+  });
+  assert.equal(result.visitors.total, 2);
+  assert.equal(result.visitors.products.eaclip, 2);
+  assert.equal(result.visitors.products.reflex, 1);
+  assert.equal(result.visitors.sampled, true);
+  assert.doesNotMatch(JSON.stringify(result), /192\.0\.2|2001:db8/);
+});
+
+test("a full visitor page is split in time and repeated addresses are counted only once", async () => {
+  const result = await readStats(env, "today", at + 2 * hour, async (_, options) => {
+    const { query, variables: { filter } } = JSON.parse(options.body);
+    if (!query.includes("clientIp")) return response([row(at, "eaclip", 304, 3)]);
+    const from = Date.parse(filter.datetime_geq), to = Date.parse(filter.datetime_lt);
+    if (to - from === 2 * hour) return response(Array(10000).fill(null));
+    assert.equal(to - from, hour);
+    const rows = [visitor("192.0.2.10", "eaclip")];
+    if (from === at) rows.push(visitor("192.0.2.11", "eaclip"));
+    return response(rows);
+  });
+  assert.equal(result.visitors.total, 2);
+  assert.equal(result.visitors.sampled, false);
+});
+
+test("missing, forbidden, invalid or truncated visitors never hide traffic or disclose details", async () => {
+  for (const reply of [() => response([]), () => response([visitor("0.0.0.0", "eaclip")]),
+    () => response(Array(10000).fill(null)), () => Response.json({errors:[{message:"access denied private-id"}]})]) {
+    const result = await readStats(env, "today", at + hour, async (_, opts) =>
+      JSON.parse(opts.body).query.includes("clientIp") ? reply() : response([row(at, "eaclip", 200, 5)]));
+    assert.equal(result.visitors, undefined);
+    assert.equal(result.buckets[0].products.eaclip.requests, 5);
+    assert.doesNotMatch(JSON.stringify(result), /private-id/);
+  }
 });
 
 test("Asia/Shanghai midnight has a new partial hour and exactly 24 previous hours", async () => {

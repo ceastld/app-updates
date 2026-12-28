@@ -1,3 +1,4 @@
+import { isIP } from "node:net";
 import catalog from "../public/index.json" with { type: "json" };
 
 const HOUR = 3600_000;
@@ -20,7 +21,7 @@ function queryError(errors) {
     : "query";
   const field = ["clientRequestHttpHost", "clientRequestHttpMethodName", "clientRequestPath_in",
     "clientRequestPath", "datetimeHour", "datetime_geq", "datetime_lt", "requestSource",
-    "sampleInterval", "edgeResponseStatus", "httpRequestsAdaptiveGroups", "zoneTag", "filter"]
+    "sampleInterval", "edgeResponseStatus", "clientIp", "httpRequestsAdaptiveGroups", "zoneTag", "filter"]
     .find(name => msg.toLowerCase().includes(name.toLowerCase()));
   return new StatsError(field ? kind + "/" + field : kind);
 }
@@ -29,17 +30,70 @@ function queryError(errors) {
 const manifests = new Map([...catalog.products, "/reflex/version.json"]
   .map(path => [path, path.split("/")[1]]));
 
-const query = `query UpdateRequests($zone: string!, $filter: ZoneHttpRequestsAdaptiveGroupsFilter_InputObject!) {
+const groups = fields => `query UpdateRequests($zone: string!, $filter: ZoneHttpRequestsAdaptiveGroupsFilter_InputObject!) {
   viewer {
     zones(filter: {zoneTag: $zone}) {
       httpRequestsAdaptiveGroups(filter: $filter, limit: ${LIMIT}) {
-        count
         avg { sampleInterval }
-        dimensions { datetimeHour clientRequestPath edgeResponseStatus }
+        ${fields}
       }
     }
   }
 }`;
+const requestsQuery = groups("count dimensions { datetimeHour clientRequestPath edgeResponseStatus }");
+const visitorsQuery = groups("dimensions { clientIp clientRequestPath }");
+
+async function queryRows(env, request, query, filter, signal) {
+  const response = await request("https://api.cloudflare.com/client/v4/graphql", {
+    method: "POST",
+    headers: {
+      Authorization: "Bearer " + env.STATS_ANALYTICS_TOKEN,
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({ query, variables: { zone: env.STATS_ZONE_ID, filter } }),
+    signal,
+    // workerd accepts "manual" or "follow". Reject redirects via response.ok.
+    redirect: "manual",
+  });
+  if (!response.ok) throw new StatsError("http-" + response.status);
+  const { data, errors } = await response.json();
+  if (errors?.length) throw queryError(errors);
+  const zones = data?.viewer?.zones;
+  const rows = zones?.[0]?.httpRequestsAdaptiveGroups;
+  if (zones?.length !== 1 || !Array.isArray(rows)) throw new StatsError("zone");
+  return rows;
+}
+
+// Only the cardinalities leave this invocation. Never log or persist addresses.
+async function visitors(env, request, filter, start, until) {
+  const signal = AbortSignal.timeout(9500);
+  const all = new Set();
+  const sets = new Map(Array.from(manifests.values(), id => [id, new Set()]));
+  let sampled = false;
+  async function collect(from, to, depth) {
+    const rows = await queryRows(env, request, visitorsQuery, {
+      ...filter, edgeResponseStatus_geq: 200, edgeResponseStatus_lt: 400,
+      datetime_geq: new Date(from).toISOString(), datetime_lt: new Date(to).toISOString(),
+    }, signal);
+    if (rows.length >= LIMIT) {
+      const mid = Math.floor((from + to) / 2000) * 1000;
+      if (depth === 2 || mid <= from || mid >= to) throw new StatsError("truncated");
+      // Discard incomplete pages. Union disjoint time windows, never sum distinct counts.
+      await Promise.all([collect(from, mid, depth + 1), collect(mid, to, depth + 1)]);
+      return;
+    }
+    for (const row of rows) {
+      const { clientIp, clientRequestPath } = row.dimensions;
+      const product = sets.get(manifests.get(clientRequestPath));
+      if (!product || !isIP(clientIp) || clientIp === "0.0.0.0" || clientIp === "::") throw new StatsError("address");
+      sampled ||= !(row.avg?.sampleInterval === 1);
+      product.add(clientIp);
+      all.add(clientIp);
+    }
+  }
+  await collect(start, until, 0);
+  return { total: all.size, products: Object.fromEntries(Array.from(sets, ([id, set]) => [id, set.size])), sampled };
+}
 
 // Boundaries are instants in UTC. Only calendar arithmetic and labels use UTC+8.
 export function period(range, now) {
@@ -75,23 +129,12 @@ export async function readStats(env, range, now = Date.now(), request = fetch) {
     datetime_geq: new Date(start).toISOString(),
     datetime_lt: new Date(until).toISOString(),
   };
-  const response = await request("https://api.cloudflare.com/client/v4/graphql", {
-    method: "POST",
-    headers: {
-      Authorization: "Bearer " + env.STATS_ANALYTICS_TOKEN,
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify({ query, variables: { zone: env.STATS_ZONE_ID, filter } }),
-    signal: AbortSignal.timeout(12000),
-    // workerd accepts "manual" or "follow". Reject redirects via response.ok.
-    redirect: "manual",
-  });
-  if (!response.ok) throw new StatsError("http-" + response.status);
-  const { data, errors } = await response.json();
-  if (errors?.length) throw queryError(errors);
-  const zones = data?.viewer?.zones;
-  const rows = zones?.[0]?.httpRequestsAdaptiveGroups;
-  if (zones?.length !== 1 || !Array.isArray(rows)) throw new StatsError("zone");
+  const [rows, audience] = await Promise.all([
+    queryRows(env, request, requestsQuery, filter, AbortSignal.timeout(12000)),
+    visitors(env, request, filter, start, until).catch(e => ({
+      reason: e instanceof StatsError ? e.message : e?.name === "TimeoutError" ? "timeout" : "unavailable",
+    })),
+  ]);
   if (rows.length >= LIMIT) throw new StatsError("truncated");
   for (const row of rows) {
     const { datetimeHour, clientRequestPath, edgeResponseStatus } = row.dimensions;
@@ -107,5 +150,9 @@ export async function readStats(env, range, now = Date.now(), request = fetch) {
     product.requests += row.count;
     if (edgeResponseStatus >= 400) product.errors += row.count;
   }
+  if (audience.reason) result.visitorsUnavailable = audience.reason;
+  else if (audience.total === 0 && rows.some(row => row.count > 0 && row.dimensions.edgeResponseStatus < 400)) {
+    result.visitorsUnavailable = "empty";
+  } else result.visitors = audience;
   return result;
 }
