@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.45",
-  "version": "0.4.45.0",
-  "publishedAt": "2026-12-28T05:34:04Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.45/OmniTrigger-0.4.45-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.45/SHA256SUMS.txt",
-  "sha256": "0960d1406478f774a7f502463f94e3babf6e28fa09173c6a287c0c699e04ffde",
-  "size": 15277559,
-  "notes": "# Reflex 0.4.45\n\n## 复制选区收藏\n\n在日常档启用 EaClip 后，选中内容，唤起快速搜索，输入 `fzsc` 并回车。也可以把“复制选区收藏”放进轮盘或绑定快捷键。需要 EaClip 0.34.9 或更新的独立桌面版。\n\n**EaClip 会发送 Ctrl+C，覆盖系统剪贴板。** 根据应用提供的格式，可以生成文字、带文字的 HTML、图片或文件路径草稿。在 EaClip 核对后保存。取消不会恢复剪贴板。只想读取文字时，继续使用“选中收藏”。\n\n提交前会核对原窗口、焦点和按键状态。已识别的终端和密码控件会被拦截。请保持目标窗口在前台，等草稿或提示出现后再切换窗口。\n\n在“我的操作”点“选择布局…”可按应用替换旧外部“选中收藏”。这项替换默认关闭，更新保留原有轮盘和快捷键。\n\n\n源码提交：d611d4501430c0990ca29583499b06bc3c8bfee4\n构建记录：https://github.com/ceastld/reflex/actions/runs/52229996500\n"
+  "release": "0.4.46",
+  "version": "0.4.46.0",
+  "publishedAt": "2026-12-28T06:43:40Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.46/OmniTrigger-0.4.46-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.46/SHA256SUMS.txt",
+  "sha256": "bbef497e2603a6fd60f3e7ea0b5f346c344b0333f53421f49745004ff547c0a1",
+  "size": 15251940,
+  "notes": "# Reflex 0.4.46\n\n## 在 Chrome 轮盘里直接用文件菜单和剪贴板\n\n打开“轨道轮盘”→“Chrome”→“挑选 Chrome 动作…”，在“EaClip 常用”下勾选文件菜单或剪贴板。可以在同一页启用 EaClip，无需浏览器连接器。\n\n如果正在“我的操作”里替换旧的文件菜单和剪贴板，也可以开启“补到 Chrome 空位”。已有 Chrome 布局、呼出组合适用且方位和空位满足要求时，会显示可添加的入口和位置。确认按钮分别显示替换与新增数量。\n\n补位默认关闭。更新保留原有动作、场景与手势。在 Chrome 中打开文件菜单时不会附加资源管理器选区。\n\n\n源码提交：c545c2737a51f00eab17f11d9328a07839a1bd54\n构建记录：https://github.com/ceastld/reflex/actions/runs/52239122488\n"
 }
