@@ -1,6 +1,6 @@
 import { timingSafeEqual } from "node:crypto";
 import { Buffer } from "node:buffer";
-import { period, readStats } from "./analytics.js";
+import { period, readStats, StatsError } from "./analytics.js";
 import { renderPage } from "./ui.js";
 
 const headers = {
@@ -60,8 +60,9 @@ export default {
     }
     try {
       return Response.json(await readStats(env, range), { headers });
-    } catch {
-      return Response.json({ error: "未能获取完整的请求统计，请稍后重试或检查数据源权限。" },
+    } catch (err) {
+      const code = err instanceof StatsError ? err.message : err?.name === "TimeoutError" ? "timeout" : "network";
+      return Response.json({ error: "未能获取完整的请求统计，请稍后重试或检查数据源权限。", code },
         { status: 502, headers });
     }
   },

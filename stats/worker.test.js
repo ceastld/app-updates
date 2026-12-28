@@ -110,3 +110,11 @@ test("invalid, incomplete or unauthorized upstream responses never appear as zer
     await assert.rejects(() => readStats(env, "today", at + hour, async () => reply));
   }
 });
+
+test("diagnostics never relay upstream identities, even for a partial response", async () => {
+  const denied = async () => Response.json({
+    data: { viewer: { zones: [{ httpRequestsAdaptiveGroups: [] }] } },
+    errors: [{ message: "Actor private-id does not have permission for zone private-zone" }],
+  });
+  await assert.rejects(() => readStats(env, "today", at + hour, denied), { message: "permission" });
+});

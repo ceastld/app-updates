@@ -5,6 +5,26 @@ const DAY = 24 * HOUR;
 const BEIJING = 8 * HOUR;
 const LIMIT = 10000;
 
+// Admin-only diagnostics: only expose the category, never upstream messages,
+// request headers, account identifiers or token values.
+export class StatsError extends Error {}
+
+function queryError(errors) {
+  const msg = String(errors?.[0]?.message || "");
+  const kind = /does not have permission|not authorized|access denied|forbidden/i.test(msg) ? "permission"
+    : /authentication|invalid token|invalid access/i.test(msg) ? "auth"
+    : /cannot request|time range|duration|too far|older than|date range/i.test(msg) ? "period"
+    : /query.*limit|page size|row limit|limit of|exceeds.*limit/i.test(msg) ? "limit"
+    : /rate limit|too many requests/i.test(msg) ? "rate"
+    : /unknown|invalid|expected|cannot query|not supported|unavailable|not available|no such/i.test(msg) ? "schema"
+    : "query";
+  const field = ["clientRequestHttpHost", "clientRequestHttpMethodName", "clientRequestPath_in",
+    "clientRequestPath", "datetimeHour", "datetime_geq", "datetime_lt", "requestSource",
+    "sampleInterval", "edgeResponseStatus", "httpRequestsAdaptiveGroups", "zoneTag", "filter"]
+    .find(name => msg.toLowerCase().includes(name.toLowerCase()));
+  return new StatsError(field ? kind + "/" + field : kind);
+}
+
 // Reflex has a public manifest but isn't listed in the legacy catalog.
 const manifests = new Map([...catalog.products, "/reflex/version.json"]
   .map(path => [path, path.split("/")[1]]));
@@ -65,13 +85,13 @@ export async function readStats(env, range, now = Date.now(), request = fetch) {
     signal: AbortSignal.timeout(12000),
     redirect: "error",
   });
-  if (!response.ok) throw new Error("Analytics unavailable");
+  if (!response.ok) throw new StatsError("http-" + response.status);
   const { data, errors } = await response.json();
+  if (errors?.length) throw queryError(errors);
   const zones = data?.viewer?.zones;
   const rows = zones?.[0]?.httpRequestsAdaptiveGroups;
-  if (errors?.length || zones?.length !== 1 || !Array.isArray(rows) || rows.length >= LIMIT) {
-    throw new Error("Incomplete analytics response");
-  }
+  if (zones?.length !== 1 || !Array.isArray(rows)) throw new StatsError("zone");
+  if (rows.length >= LIMIT) throw new StatsError("truncated");
   for (const row of rows) {
     const { datetimeHour, clientRequestPath, edgeResponseStatus } = row.dimensions;
     const time = Date.parse(datetimeHour);
@@ -79,7 +99,7 @@ export async function readStats(env, range, now = Date.now(), request = fetch) {
     const product = bucket?.products[manifests.get(clientRequestPath)];
     if (!product || time >= until || !Number.isSafeInteger(row.count) || row.count < 0 ||
         !Number.isInteger(edgeResponseStatus)) {
-      throw new Error("Invalid analytics group");
+      throw new StatsError("group");
     }
     // GraphQL already scales counts for sampling. Never multiply them again.
     result.estimated ||= row.avg?.sampleInterval > 1;
