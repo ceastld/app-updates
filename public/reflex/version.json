@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.53",
-  "version": "0.4.53.0",
-  "publishedAt": "2026-12-28T13:43:24Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.53/OmniTrigger-0.4.53-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.53/SHA256SUMS.txt",
-  "sha256": "cbaa2fd28985f6116934f3e021bd7f9a1b1eb7019370861cca62f3bfb7159300",
-  "size": 15335800,
-  "notes": "# Reflex 0.4.53\n\n## 文件菜单和剪贴板可分开直连\n\n在「我的操作 → 选择直连布局…」中，每个布局的文件菜单、剪贴板都可以分别勾选。只剩旧文件菜单，或没有剪贴板快捷键，也能看到可替换的入口。不同来源的旧剪贴板参数不会妨碍单独替换菜单。\n\n点「仅文件菜单」或「仅剪贴板」可按同时包含两种候选的普通布局重选。只有一种候选的布局、场景格和 Chrome 空位需要另选。Chrome 可以只补缺少的其中一项。\n\n保存前请核对动作和格数。文件菜单可接收资源管理器或原生桌面选中的路径，剪贴板使用日常 EaClip 的数据。保存不会运行这些动作。\n\n## 撤销刚才的直连\n\n回到「我的操作」点「撤销直连」，即可恢复本次替换的原动作，并移除这次补到 Chrome 的格子。原快捷键保持不变。撤销仅保留最近一次，在再次修改轮盘或退出程序后失效。\n\n\n源码提交：3a638abc0264d0029ddb594439dd4139637572bc\n构建记录：https://github.com/ceastld/reflex/actions/runs/52304182416\n"
+  "release": "0.4.54",
+  "version": "0.4.54.0",
+  "publishedAt": "2026-12-28T14:43:35Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.54/OmniTrigger-0.4.54-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.54/SHA256SUMS.txt",
+  "sha256": "ac5e679f3a19e73c3dcc0e6ee4be1b36b7dcd44dcc42b7cbf6dbd3fa487f4ebe",
+  "size": 15344576,
+  "notes": "# Reflex 0.4.54\n\n## 在原格更换旧文件菜单和剪贴板\n\n在「轨道轮盘」点旧的文件菜单或剪贴板格，点击「改用 EaClip…」即可核对。默认只更换当前格，也可以勾选其他布局中格名、调用和参数相同的位置。确认后保留原有方向和名称。更换沿用格只会新增当前场景的专属格。\n\n即使旧程序或动作包已卸载，也可以在日常档完成更换。旧入口不可用时，轮盘会给出简短提示。保存不会启动原程序或搬动剪贴板数据。\n\n## 区分正在运行和已经安装的 EaClip\n\n只读检查 `--check-eaclip` 新增 `runningHost`，显示核对过的实例类型、实际运行版本和界面运行时。保留原有安装版本与直连数量。\n\n\n源码提交：2a662e8cd4d89c7c46f6557449efb93bbede8ada\n构建记录：https://github.com/ceastld/reflex/actions/runs/52314662939\n"
 }
