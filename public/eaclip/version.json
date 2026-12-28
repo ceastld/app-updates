@@ -1,11 +1,11 @@
 {
   "product": "eaclip",
-  "release": "0.34.11",
-  "version": "0.34.11.0",
-  "publishedAt": "2026-12-28T03:56:16Z",
-  "downloadUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.34.11/eaclip-0.34.11-windows-x64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.34.11/eaclip-0.34.11-windows-x64.SHA256SUMS.txt",
-  "sha256": "604d2194f0d921d42dfd4772bbbcd971670cc7f7018e1b78b8a87a7b9cf44b35",
-  "size": 29254918,
-  "notes": "<table>\n<thead><tr><th>下载</th><th>Windows x64</th></tr></thead>\n<tbody>\n<tr><td>安装版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.34.11/eaclip-0.34.11-windows-x64-setup.exe\">eaclip-0.34.11-windows-x64-setup.exe</a></td></tr>\n<tr><td>便携版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.34.11/eaclip-0.34.11-windows-x64.zip\">eaclip-0.34.11-windows-x64.zip</a></td></tr>\n</tbody>\n</table>\n<p>(2026-12-28)</p>\n\n### 改进\n\n- 视频转 GIF 时，宽窗口在画面右侧显示导出选项，窄窗口改在下方显示。标记起点和终点后，可在时间轴查看选中范围，导出面板会显示片段时长。\n- 图片处理、分割、拼接、批量导出、转 PDF、对照、取色测量和条码识别工具重新安排了预览与操作区。窗口较窄时可单独滚动参数，保存按钮保持可见。\n- 批量导出和转 PDF 时可查看进度。拼接图片时可在预览下方拖动缩略图排序，转 PDF 时可查看 A4 纸张扣除页边距后的可用区域。\n- 放大预览小尺寸二维码时边缘更清晰，复制和保存仍使用所选尺寸。\n\n### 修复\n\n- 修复录屏时松开鼠标后标注消失的问题。按一次 Esc 即可退出绘制并继续操作下方软件，录制不中断。正在画的这一笔会取消，已完成的标注仍会保留。\n"
+  "release": "0.34.12",
+  "version": "0.34.12.0",
+  "publishedAt": "2026-12-28T15:33:56Z",
+  "downloadUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.34.12/eaclip-0.34.12-windows-x64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.34.12/eaclip-0.34.12-windows-x64.SHA256SUMS.txt",
+  "sha256": "39cc49125ac961660bad97e66d4fa026e79bc457b987f60c55b6e59184837dd7",
+  "size": 29278524,
+  "notes": "<table>\n<thead><tr><th>下载</th><th>Windows x64</th></tr></thead>\n<tbody>\n<tr><td>安装版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.34.12/eaclip-0.34.12-windows-x64-setup.exe\">eaclip-0.34.12-windows-x64-setup.exe</a></td></tr>\n<tr><td>便携版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.34.12/eaclip-0.34.12-windows-x64.zip\">eaclip-0.34.12-windows-x64.zip</a></td></tr>\n</tbody>\n</table>\n<p>(2026-12-28)</p>\n\n### 新增\n\n- 预览剪贴板历史或收藏中的图片时，点图片旁的图钉就能贴到屏幕。鼠标移到图片或图钉上，还能直接复制或标注这张图。\n- 区域截图支持多边形选区。按一次 `Ctrl+Tab` 切换，依次单击顶点，闭合后可继续标注。保存为 PNG 时，轮廓外保持透明。\n- 多孔截图可以把分散的内容自动拼成一张图。例如框住表头，点选区尺寸栏的 **＋**，再框住需要的几行，按 `Enter` 查看拼接结果。按住 `Alt` 拖动可以减选。\n\n### 改进\n\n- 双栏显示时，历史预览优先在窗口左侧打开，收藏预览优先在右侧打开。屏幕边缘空间不足时自动换边。\n- 快速移向预览时，经过其他条目不会立刻换图。图片保留细边框，图标与图片之间的空隙透明，鼠标经过时预览保持打开。\n"
 }
