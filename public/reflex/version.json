@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.49",
-  "version": "0.4.49.0",
-  "publishedAt": "2026-12-28T09:56:02Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.49/OmniTrigger-0.4.49-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.49/SHA256SUMS.txt",
-  "sha256": "17857f9c319b0de5cd115ddebc8f746b8473d2615297dc710e0b4507d502b6c4",
-  "size": 15306843,
-  "notes": "# Reflex 0.4.49\n\n## 一页整理 Chrome 轮盘\n\n已有 Chrome 专属布局时，在「我的操作」点「Chrome 直连…」。逐格核对位置和用途，可把空白页、复制链接、网页收藏和选区操作改用内置动作或日常 EaClip。文件菜单和剪贴板也能一起补到空位。\n\n「设置菜单 → 文件菜单」需要单独开启。它沿用原格位置，开启后不会在空位再放一个文件菜单。搜索选中和复制选区收藏也默认关闭。前者会把文字发送到所选站点，后者使用时会覆盖剪贴板。\n\n核对页分别显示替换和新增的数量。点保存才改动轮盘，其他应用、场景格和呼出组合保留。核对过程中轮盘、绑定或全局黑名单变化时，整组停止保存。\n\n首页直接替换文件菜单和剪贴板时，如果同一普通布局内还有重名的自定义格，会先要求按布局核对。\n\n\n源码提交：0fb1e1be5c17cf7aa14b2b74c21473463e2ffae0\n构建记录：https://github.com/ceastld/reflex/actions/runs/52268713433\n"
+  "release": "0.4.50",
+  "version": "0.4.50.0",
+  "publishedAt": "2026-12-28T10:47:57Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.50/OmniTrigger-0.4.50-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.50/SHA256SUMS.txt",
+  "sha256": "46a67d386d0c20078d98a020270606d8e5c3aa155d0028e798296dc7af116ac9",
+  "size": 15324168,
+  "notes": "# Reflex 0.4.50\n\n## 逐格清理旧轮盘入口\n\n在「我的操作」点「清理旧入口…」，按布局和方位选出不再需要的设置菜单、网页收藏、云笔记或已停用的贴边隐藏入口。默认全部保留，点「清空 N 格」才保存。不会删除笔记，也不会清空 Chrome 使用的网页收藏。\n\n清空后其余格子的鼠标方位保持不变。数字键 1–8 按列表顺序选择，对应动作可能前移。想恢复时，在下次改动轮盘或退出程序之前点「撤销清空 N 格」。\n\n保存时会检查正在执行的动作，包括列表末尾的格子。仅因前面的格子被移除而改变序号的动作，可在原方位继续执行。\n\n\n源码提交：d92a89de8d47bcf0f128a51930424333543b64ca\n构建记录：https://github.com/ceastld/reflex/actions/runs/52276996901\n"
 }
