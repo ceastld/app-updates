@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.48",
-  "version": "0.4.48.0",
-  "publishedAt": "2026-12-28T08:55:07Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.48/OmniTrigger-0.4.48-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.48/SHA256SUMS.txt",
-  "sha256": "e0a380a3960f89289741f9a47238ab7e3d272f1e38fbdb5606d24e8986cc49ce",
-  "size": 15283033,
-  "notes": "# Reflex 0.4.48\n\n## 在首页确认轮盘直连\n\n已有启用的 EaClip 剪贴板快捷键时，打开「我的操作」，核对原轮盘名称、布局和格数。点「原位替换」可把所列布局里的文件菜单和剪贴板一起改成直连日常 EaClip，保留原来的方位与呼出组合。\n\n首页只列出每种动作各有一格的成对普通布局。想逐个选择、替换场景格或补到 Chrome 空位，可以点「选择直连布局…」。\n\n## 打开文件菜单前再次核对选区\n\n从资源管理器或 Windows 原生桌面打开文件菜单时，Reflex 会在连接 EaClip 前后各读取一次选区。如果目录、文件或排列顺序发生变化，会取消本次请求并提示重新选择，避免把后来选中的文件传给先前的菜单。\n\n无法确定活动标签页、读取超时或路径无法完整传递时，整批取消。没有选中文件或从其他应用触发时仍可打开普通菜单。\n\n在触发面板或快速搜索里打开文件菜单、切换剪贴板时，调用失败会显示简短提示，隐藏路径和宿主返回的原始信息。\n\n\n源码提交：2621d7a769ee011710d968cedc7c817e03e1e392\n构建记录：https://github.com/ceastld/reflex/actions/runs/52258050854\n"
+  "release": "0.4.49",
+  "version": "0.4.49.0",
+  "publishedAt": "2026-12-28T09:56:02Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.49/OmniTrigger-0.4.49-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.49/SHA256SUMS.txt",
+  "sha256": "17857f9c319b0de5cd115ddebc8f746b8473d2615297dc710e0b4507d502b6c4",
+  "size": 15306843,
+  "notes": "# Reflex 0.4.49\n\n## 一页整理 Chrome 轮盘\n\n已有 Chrome 专属布局时，在「我的操作」点「Chrome 直连…」。逐格核对位置和用途，可把空白页、复制链接、网页收藏和选区操作改用内置动作或日常 EaClip。文件菜单和剪贴板也能一起补到空位。\n\n「设置菜单 → 文件菜单」需要单独开启。它沿用原格位置，开启后不会在空位再放一个文件菜单。搜索选中和复制选区收藏也默认关闭。前者会把文字发送到所选站点，后者使用时会覆盖剪贴板。\n\n核对页分别显示替换和新增的数量。点保存才改动轮盘，其他应用、场景格和呼出组合保留。核对过程中轮盘、绑定或全局黑名单变化时，整组停止保存。\n\n首页直接替换文件菜单和剪贴板时，如果同一普通布局内还有重名的自定义格，会先要求按布局核对。\n\n\n源码提交：0fb1e1be5c17cf7aa14b2b74c21473463e2ffae0\n构建记录：https://github.com/ceastld/reflex/actions/runs/52268713433\n"
 }
