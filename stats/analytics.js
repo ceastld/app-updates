@@ -83,7 +83,8 @@ export async function readStats(env, range, now = Date.now(), request = fetch) {
     },
     body: JSON.stringify({ query, variables: { zone: env.STATS_ZONE_ID, filter } }),
     signal: AbortSignal.timeout(12000),
-    redirect: "error",
+    // workerd accepts "manual" or "follow". Reject redirects via response.ok.
+    redirect: "manual",
   });
   if (!response.ok) throw new StatsError("http-" + response.status);
   const { data, errors } = await response.json();

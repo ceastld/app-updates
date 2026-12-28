@@ -69,6 +69,7 @@ test("Asia/Shanghai midnight has a new partial hour and exactly 24 previous hour
 test("query includes only public GET manifests and counts 304 as normal without reweighting", async () => {
   const result = await readStats(env, "today", at + 2.5 * hour, async (url, opts) => {
     assert.equal(url, "https://api.cloudflare.com/client/v4/graphql");
+    assert.equal(opts.redirect, "manual");
     const { variables: { zone, filter } } = JSON.parse(opts.body);
     assert.equal(zone, env.STATS_ZONE_ID);
     assert.equal(filter.requestSource, "eyeball");
@@ -105,6 +106,7 @@ test("invalid, incomplete or unauthorized upstream responses never appear as zer
     Response.json({ data: { viewer: { zones: [] } } }),
     response([row(at, "unlisted", 200, 1)]),
     response(Array(10000).fill(null)),
+    Response.redirect("https://example.invalid/", 302),
     new Response(null, { status: 403 }),
   ]) {
     await assert.rejects(() => readStats(env, "today", at + hour, async () => reply));
