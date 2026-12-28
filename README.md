@@ -1,6 +1,6 @@
 # app-updates
 
-多产品**版本检查 API**（Cloudflare Workers 静态资源 → `https://update.alinko.cc`）。
+多产品**版本检查 API** 和受保护的请求统计页。公开清单继续由 Cloudflare Workers 静态资源直接响应。
 
 客户端当普通 HTTP API 用：`GET` 对应产品的 `version.json` 即可。本仓只放小体积清单；安装包 URL 指向 GitHub Releases、缤纷云或自有服务器。
 
@@ -20,6 +20,20 @@
 响应带 `Access-Control-Allow-Origin: *`，短缓存（约 60s）。检查频率由各客户端自己控制。
 
 EA Clip 和 Reflex 由发布通知触发同步。仅 RaiShot 另有定时检查，用于在未收到发布通知时补同步。
+
+## 请求统计
+
+启用后，访问 [统计页](https://update.alinko.cc/stats/) 并用用户名 `admin` 和独立密码登录。根路径也会跳转到该页面。按北京时间查看今天、昨天的每小时趋势，或包含今天在内的近 7 个自然日。点击产品行可筛选，再次点击恢复全部产品。
+
+页面按需查询 [Cloudflare 按域名汇总的 HTTP 请求](https://developers.cloudflare.com/analytics/graphql-api/tutorials/end-customer-analytics/)。统计仅包含到达 `update.alinko.cc` 的各产品 `version.json` 的外部 GET 请求，包含自动检查、手动检查和发版验证。HTTP 304 算正常响应，400 及以上算错误。采样时显示“抽样估算”。数据不代表独立用户、安装次数、GitHub 回退或 CNB 下载量。无需修改客户端。
+
+### 启用和验证
+
+1. 在仓库 Actions Secrets 设置独立随机长密码 `STATS_PASSWORD`。另建只授予 `alinko.cc` 区域 [Analytics Read 权限的令牌](https://developers.cloudflare.com/fundamentals/api/reference/template/)，保存为 `STATS_ANALYTICS_TOKEN`。部署令牌只用于发布和确认域名。
+2. 运行现有发布流程。CI 从现有 Worker 自定义域名读取 `STATS_ZONE_ID`，将其与密码和只读令牌一起部署到 Worker Secrets。省略某个 Secret 会保留线上已有值。未配置密码时统计入口返回 404。缺少数据源时，登录后的统计 API 返回 503。上游报错或数据不完整时显示失败提示，避免误报为零。
+3. 确认未登录请求 `/stats/` 和 `/stats/api?range=today` 均返回 401。登录后检查趋势图、刷新和产品筛选。确认 `/eaclip/version.json` 仍公开可读。
+
+本地执行 `npm test` 验证时间边界、统计口径和访问控制。使用 `npx wrangler deploy --dry-run` 验证打包。测试不需要线上凭据，勿在源码或浏览器中存放分析令牌。
 
 ## EA Clip 自动同步
 

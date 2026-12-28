@@ -1,6 +1,7 @@
 {
   "name": "app-updates",
   "private": true,
-  "scripts": { "deploy": "wrangler deploy" },
+  "type": "module",
+  "scripts": { "deploy": "wrangler deploy", "test": "node --test stats/*.test.js" },
   "devDependencies": { "wrangler": "4.156.0" }
 }

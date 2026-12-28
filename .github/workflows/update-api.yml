@@ -12,7 +12,7 @@ on:
     types: [release-published]
   push:
     branches: [main]
-    paths: ['public/**', 'scripts/**', 'wrangler.toml', 'package*.json', '.github/workflows/update-api.yml']
+    paths: ['public/**', 'scripts/**', 'stats/**', 'wrangler.toml', 'package*.json', '.github/workflows/update-api.yml']
 
 permissions:
   contents: write
@@ -71,15 +71,29 @@ jobs:
       - name: Install pinned deployment tooling
         if: steps.plan.outputs.deploy == 'true'
         run: npm ci
-      - name: Deploy static update API
+      - name: Test protected request statistics
+        if: steps.plan.outputs.deploy == 'true'
+        run: npm test
+      - name: Deploy update API and statistics
         if: steps.plan.outputs.deploy == 'true'
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          STATS_PASSWORD: ${{ secrets.STATS_PASSWORD }}
+          STATS_ANALYTICS_TOKEN: ${{ secrets.STATS_ANALYTICS_TOKEN }}
         run: |
+          set -euo pipefail
           if [[ -z "$CLOUDFLARE_API_TOKEN" ]]; then
             echo 'Configure the CLOUDFLARE_API_TOKEN Actions secret with Workers deployment permission.' >&2
             exit 1
           fi
-          npm run deploy
+          if [[ -n "$STATS_PASSWORD" ]]; then
+            stats_file="$(mktemp "$RUNNER_TEMP/update-stats.XXXXXXXX")"
+            trap 'rm -f "$stats_file"' EXIT
+            python scripts/stats_bindings.py > "$stats_file"
+            unset STATS_PASSWORD STATS_ANALYTICS_TOKEN
+            npm run deploy -- --secrets-file "$stats_file"
+          else
+            npm run deploy
+          fi
       - name: Verify the public API serves the synchronized version
         run: python scripts/sync_updates.py --product "$SYNC_PRODUCT" --verify-api --attempts 40
