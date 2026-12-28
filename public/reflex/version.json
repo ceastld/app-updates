@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.50",
-  "version": "0.4.50.0",
-  "publishedAt": "2026-12-28T10:47:57Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.50/OmniTrigger-0.4.50-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.50/SHA256SUMS.txt",
-  "sha256": "46a67d386d0c20078d98a020270606d8e5c3aa155d0028e798296dc7af116ac9",
-  "size": 15324168,
-  "notes": "# Reflex 0.4.50\n\n## 逐格清理旧轮盘入口\n\n在「我的操作」点「清理旧入口…」，按布局和方位选出不再需要的设置菜单、网页收藏、云笔记或已停用的贴边隐藏入口。默认全部保留，点「清空 N 格」才保存。不会删除笔记，也不会清空 Chrome 使用的网页收藏。\n\n清空后其余格子的鼠标方位保持不变。数字键 1–8 按列表顺序选择，对应动作可能前移。想恢复时，在下次改动轮盘或退出程序之前点「撤销清空 N 格」。\n\n保存时会检查正在执行的动作，包括列表末尾的格子。仅因前面的格子被移除而改变序号的动作，可在原方位继续执行。\n\n\n源码提交：d92a89de8d47bcf0f128a51930424333543b64ca\n构建记录：https://github.com/ceastld/reflex/actions/runs/52276996901\n"
+  "release": "0.4.51",
+  "version": "0.4.51.0",
+  "publishedAt": "2026-12-28T11:38:08Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.51/OmniTrigger-0.4.51-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.51/SHA256SUMS.txt",
+  "sha256": "3a02d5ce02125f958321fc9ef7e628f6c05647115def564aac785f36a25706b8",
+  "size": 15327161,
+  "notes": "# Reflex 0.4.51\n\n## 保留笔记入口的原有位置\n\n打开「我的操作 → 清理旧入口…」，在「云笔记」下选择「新建笔记」「搜索收藏」「打开收藏」或「清空」。默认没有勾选格子。选中后，蓝色格将原位换成日常 EaClip 动作，红色格会清空。请核对右下角显示的数量和用途，再点击保存。\n\n保存轮盘不会搬动笔记，也不会接管旧账号和同步。仍需原服务时请保留相应格子。如需恢复，可在退出程序或再次改动轮盘前点「撤销调整」。\n\n## 从快速搜索直达笔记和收藏\n\n在日常档启用 EaClip 后，输入以下缩写，核对首项并回车。\n\n- `xjbj` 打开空白笔记草稿，填写并手动保存。\n- `sssc` 在 EaClip 搜索窗口查找本机收藏。\n- `dksc` 打开 EaClip 收藏页。\n\n\n源码提交：eb649fc31f530733945d481be12a50a5f592305e\n构建记录：https://github.com/ceastld/reflex/actions/runs/52285034096\n"
 }
