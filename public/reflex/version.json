@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.54",
-  "version": "0.4.54.0",
-  "publishedAt": "2026-12-28T14:43:35Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.54/OmniTrigger-0.4.54-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.54/SHA256SUMS.txt",
-  "sha256": "ac5e679f3a19e73c3dcc0e6ee4be1b36b7dcd44dcc42b7cbf6dbd3fa487f4ebe",
-  "size": 15344576,
-  "notes": "# Reflex 0.4.54\n\n## 在原格更换旧文件菜单和剪贴板\n\n在「轨道轮盘」点旧的文件菜单或剪贴板格，点击「改用 EaClip…」即可核对。默认只更换当前格，也可以勾选其他布局中格名、调用和参数相同的位置。确认后保留原有方向和名称。更换沿用格只会新增当前场景的专属格。\n\n即使旧程序或动作包已卸载，也可以在日常档完成更换。旧入口不可用时，轮盘会给出简短提示。保存不会启动原程序或搬动剪贴板数据。\n\n## 区分正在运行和已经安装的 EaClip\n\n只读检查 `--check-eaclip` 新增 `runningHost`，显示核对过的实例类型、实际运行版本和界面运行时。保留原有安装版本与直连数量。\n\n\n源码提交：2a662e8cd4d89c7c46f6557449efb93bbede8ada\n构建记录：https://github.com/ceastld/reflex/actions/runs/52314662939\n"
+  "release": "0.4.55",
+  "version": "0.4.55.0",
+  "publishedAt": "2026-12-28T15:43:38Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.55/OmniTrigger-0.4.55-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.55/SHA256SUMS.txt",
+  "sha256": "c4e2e02ab03c3c457ebe3cda1749e2865786e869bf96521edd064b0204f62679",
+  "size": 15347852,
+  "notes": "# Reflex 0.4.55\n\n## 把选中的网址直接收藏到 EaClip\n\n在编辑器或文档中只选中一条完整的 HTTP(S) 网址，在快速搜索中输入 `xzlj`。核对网址、标题和目标文件夹，点击「保存链接」后写入 EaClip。默认标题取自网址的主机名。完整查询参数和片段会随链接保存。\n\n新动作需要日常 EaClip 和支持只读选区的应用。不会模拟复制、读取剪贴板或打开目标网页。无法读取完整选区、选区变化或选中多条网址时会停止。也可在动作库搜索「收藏选中网址」设置触发器，或将它添加到轮盘。\n\n## 替换原来的网页收藏格\n\n打开「我的操作 → 选择布局…」，勾选「网页收藏 → 收藏选中网址」。默认关闭。只想换这一种动作时，请取消其他动作的勾选。核对布局和格数后保存，原格名、方向和呼出组合保持不变。\n\nChrome 专属布局继续用「Chrome 直连」收藏当前网页。桌面等系统布局和场景格不参与本次替换。\n\n\n源码提交：6cb3083ebab403e450b32303b84bd3d76e500790\n构建记录：https://github.com/ceastld/reflex/actions/runs/52326440447\n"
 }
