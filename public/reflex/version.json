@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.55",
-  "version": "0.4.55.0",
-  "publishedAt": "2026-12-28T15:43:38Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.55/OmniTrigger-0.4.55-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.55/SHA256SUMS.txt",
-  "sha256": "c4e2e02ab03c3c457ebe3cda1749e2865786e869bf96521edd064b0204f62679",
-  "size": 15347852,
-  "notes": "# Reflex 0.4.55\n\n## 把选中的网址直接收藏到 EaClip\n\n在编辑器或文档中只选中一条完整的 HTTP(S) 网址，在快速搜索中输入 `xzlj`。核对网址、标题和目标文件夹，点击「保存链接」后写入 EaClip。默认标题取自网址的主机名。完整查询参数和片段会随链接保存。\n\n新动作需要日常 EaClip 和支持只读选区的应用。不会模拟复制、读取剪贴板或打开目标网页。无法读取完整选区、选区变化或选中多条网址时会停止。也可在动作库搜索「收藏选中网址」设置触发器，或将它添加到轮盘。\n\n## 替换原来的网页收藏格\n\n打开「我的操作 → 选择布局…」，勾选「网页收藏 → 收藏选中网址」。默认关闭。只想换这一种动作时，请取消其他动作的勾选。核对布局和格数后保存，原格名、方向和呼出组合保持不变。\n\nChrome 专属布局继续用「Chrome 直连」收藏当前网页。桌面等系统布局和场景格不参与本次替换。\n\n\n源码提交：6cb3083ebab403e450b32303b84bd3d76e500790\n构建记录：https://github.com/ceastld/reflex/actions/runs/52326440447\n"
+  "release": "0.4.56",
+  "version": "0.4.56.0",
+  "publishedAt": "2026-12-28T16:49:06Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.56/OmniTrigger-0.4.56-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.56/SHA256SUMS.txt",
+  "sha256": "7e88cff38502da7d9d52b63d30052fdb450ad3703d88e3d41328bb600b5acfe8",
+  "size": 15360154,
+  "notes": "# Reflex 0.4.56\n\n## 从轮盘打开当前布局\n\n点普通弹出轮盘顶部的齿轮，直接打开当前应用使用的布局。在 Chrome 中呼出时，已有 Chrome 专属布局就打开它，否则打开通用布局。\n\n用快拖也能进入编辑器。在空格上添加「编辑轮盘」，以后拖向这个格子即可定位到原轮盘、应用和方位。场景格会定位到当时生效的场景。已有未完成的轮盘编辑时，先保留当前编辑。\n\n## 将旧设置入口改为编辑轮盘\n\n在「我的操作 → 清理旧入口…」选「设置菜单 → 编辑轮盘」，再点选需要更换的格子。蓝色表示原位替换，红色表示清空。默认不选中任何格子。改用「编辑轮盘」后，这些位置只打开 Reflex 的轮盘编辑器。仍需要旧设置或想用该位置放文件菜单时，请保留对应格子。\n\n本次运行中，下次修改轮盘前可点「撤销调整」恢复原格子。首次保存「编辑轮盘」时，轮盘文件升级至版本 7，升级前备份旧文件。撤销后文件仍为版本 7。\n\n\n源码提交：80f11da2502e4ebf85ec116158b58e695181d3c7\n构建记录：https://github.com/ceastld/reflex/actions/runs/52337375064\n"
 }
