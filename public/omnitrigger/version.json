@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.41",
-  "version": "0.4.41.0",
-  "publishedAt": "2026-12-28T02:14:35Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.41/OmniTrigger-0.4.41-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.41/SHA256SUMS.txt",
-  "sha256": "7e9be3c448f67986503e95f40affe7ae94952dd759177ad9ff6889206906a5a9",
-  "size": 15129744,
-  "notes": "# Reflex v0.4.41 · Windows 预览版\n\n## 从快速搜索直达 EaClip 文件菜单和剪贴板\n\n启用日常档 EaClip 后，在目标应用中唤起快速搜索，输入 `文件菜单` 或 `wjcd`，核对首项后按回车。剪贴板窗口可用 `剪贴板` 或 `jtb` 切换。要查看 Reflex 文本历史，使用 `剪贴板:`。\n\n只有直连动作可用且已捕获原窗口时才会将它排在首位。其他搜索结果保留。此更新不会更改已有快捷键或轮盘格。\n\n“切换剪贴板历史”会明确请求显示剪贴板页，避免因 EaClip 记住上次的收藏页而打开收藏。再次触发仍由 EaClip 按原偏好收起。\n\n从触发组合或轮盘执行 EaClip 和 Chrome 前台网页动作时，提交失败或结果不确定会显示短提示。提示不回显路径、网址或选区。结果不明时不会自动重试。\n\n\n源码提交：1ee0baddced5235b33fcd151eaa62b67bf0c3184\n构建记录：https://github.com/ceastld/reflex/actions/runs/52206081078\n"
+  "release": "0.4.42",
+  "version": "0.4.42.0",
+  "publishedAt": "2026-12-28T02:49:25Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.42/OmniTrigger-0.4.42-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.42/SHA256SUMS.txt",
+  "sha256": "04bb8b57af59c05c569a420d2af1fa4a6c59be515351f5d6033c110a7c1a6673",
+  "size": 15130458,
+  "notes": "# Reflex v0.4.42 · Windows 预览版\n\n## 文件菜单支持 Windows 桌面选区\n\n启用 EaClip 后，在 Windows 原生桌面选中文件或文件夹，再用快捷键、轮盘或快速搜索中的 `wjcd` 打开 EaClip 文件菜单。选中路径会作为临时条目显示。未选中内容时打开普通菜单。\n\n最多传递 32 项。选区变化、包含回收站等虚拟图标或无法确认原桌面时，整次请求都会取消。Reflex 不模拟复制。第三方桌面工具、脚本和“搜索选中”保留原有行为。\n\n本次更新不会更改已有轮盘或快捷键。\n\n\n源码提交：fe2626a0bed45609ca6ea2e2538bb56c67c8a04d\n构建记录：https://github.com/ceastld/reflex/actions/runs/52210009532\n"
 }
