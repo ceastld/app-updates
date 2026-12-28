@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.51",
-  "version": "0.4.51.0",
-  "publishedAt": "2026-12-28T11:38:08Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.51/OmniTrigger-0.4.51-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.51/SHA256SUMS.txt",
-  "sha256": "3a02d5ce02125f958321fc9ef7e628f6c05647115def564aac785f36a25706b8",
-  "size": 15327161,
-  "notes": "# Reflex 0.4.51\n\n## 保留笔记入口的原有位置\n\n打开「我的操作 → 清理旧入口…」，在「云笔记」下选择「新建笔记」「搜索收藏」「打开收藏」或「清空」。默认没有勾选格子。选中后，蓝色格将原位换成日常 EaClip 动作，红色格会清空。请核对右下角显示的数量和用途，再点击保存。\n\n保存轮盘不会搬动笔记，也不会接管旧账号和同步。仍需原服务时请保留相应格子。如需恢复，可在退出程序或再次改动轮盘前点「撤销调整」。\n\n## 从快速搜索直达笔记和收藏\n\n在日常档启用 EaClip 后，输入以下缩写，核对首项并回车。\n\n- `xjbj` 打开空白笔记草稿，填写并手动保存。\n- `sssc` 在 EaClip 搜索窗口查找本机收藏。\n- `dksc` 打开 EaClip 收藏页。\n\n\n源码提交：eb649fc31f530733945d481be12a50a5f592305e\n构建记录：https://github.com/ceastld/reflex/actions/runs/52285034096\n"
+  "release": "0.4.52",
+  "version": "0.4.52.0",
+  "publishedAt": "2026-12-28T12:39:03Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.52/OmniTrigger-0.4.52-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.52/SHA256SUMS.txt",
+  "sha256": "26dee728d15ee7ccef30a7b04df65ffdd7dc0840f52409b938bd614d5bf25fd7",
+  "size": 15336662,
+  "notes": "# Reflex 0.4.52\n\n## 文件菜单的默认快捷键被占用时可以直接选其他键\n\n在「动作库」搜索「文件菜单」，点击「设置触发」。如果 `CapsLock + E` 已用作其他操作的前缀，新增页会列出最多两个通过本档冲突检查的备选。点击备选只更换草稿的末键，原有快捷键和本次填写的范围、条件、名称都会保留。确认后点击「添加触发器」才会保存。\n\n剪贴板历史等 EaClip 动作使用同样的检查。若没有合适的备选，可点击「重新录制」。已有触发器和轮盘布局保持原样。\n\n\n源码提交：408ea6e26d3d3561919269e5ece038e96a8f8837\n构建记录：https://github.com/ceastld/reflex/actions/runs/52294197583\n"
 }
