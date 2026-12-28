@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.52",
-  "version": "0.4.52.0",
-  "publishedAt": "2026-12-28T12:39:03Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.52/OmniTrigger-0.4.52-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.52/SHA256SUMS.txt",
-  "sha256": "26dee728d15ee7ccef30a7b04df65ffdd7dc0840f52409b938bd614d5bf25fd7",
-  "size": 15336662,
-  "notes": "# Reflex 0.4.52\n\n## 文件菜单的默认快捷键被占用时可以直接选其他键\n\n在「动作库」搜索「文件菜单」，点击「设置触发」。如果 `CapsLock + E` 已用作其他操作的前缀，新增页会列出最多两个通过本档冲突检查的备选。点击备选只更换草稿的末键，原有快捷键和本次填写的范围、条件、名称都会保留。确认后点击「添加触发器」才会保存。\n\n剪贴板历史等 EaClip 动作使用同样的检查。若没有合适的备选，可点击「重新录制」。已有触发器和轮盘布局保持原样。\n\n\n源码提交：408ea6e26d3d3561919269e5ece038e96a8f8837\n构建记录：https://github.com/ceastld/reflex/actions/runs/52294197583\n"
+  "release": "0.4.53",
+  "version": "0.4.53.0",
+  "publishedAt": "2026-12-28T13:43:24Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.53/OmniTrigger-0.4.53-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.53/SHA256SUMS.txt",
+  "sha256": "cbaa2fd28985f6116934f3e021bd7f9a1b1eb7019370861cca62f3bfb7159300",
+  "size": 15335800,
+  "notes": "# Reflex 0.4.53\n\n## 文件菜单和剪贴板可分开直连\n\n在「我的操作 → 选择直连布局…」中，每个布局的文件菜单、剪贴板都可以分别勾选。只剩旧文件菜单，或没有剪贴板快捷键，也能看到可替换的入口。不同来源的旧剪贴板参数不会妨碍单独替换菜单。\n\n点「仅文件菜单」或「仅剪贴板」可按同时包含两种候选的普通布局重选。只有一种候选的布局、场景格和 Chrome 空位需要另选。Chrome 可以只补缺少的其中一项。\n\n保存前请核对动作和格数。文件菜单可接收资源管理器或原生桌面选中的路径，剪贴板使用日常 EaClip 的数据。保存不会运行这些动作。\n\n## 撤销刚才的直连\n\n回到「我的操作」点「撤销直连」，即可恢复本次替换的原动作，并移除这次补到 Chrome 的格子。原快捷键保持不变。撤销仅保留最近一次，在再次修改轮盘或退出程序后失效。\n\n\n源码提交：3a638abc0264d0029ddb594439dd4139637572bc\n构建记录：https://github.com/ceastld/reflex/actions/runs/52304182416\n"
 }
