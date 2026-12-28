@@ -1,18 +1,22 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
 import worker from "./worker.js";
 import { period, readStats } from "./analytics.js";
 
+const token = "ab12".repeat(16);
+const bearer = "Bearer " + token;
+const digest = value => createHash("sha256").update(value, "utf8").digest("hex");
 const env = {
-  STATS_PASSWORD: "fixture-only",
+  STATS_SERVICE_SHA256: digest(token),
   STATS_ZONE_ID: "zone-for-test",
   STATS_ANALYTICS_TOKEN: "token-for-test",
 };
 const at = Date.parse("2026-12-27T16:00:00Z");
 const hour = 3600_000;
 const day = 24 * hour;
-const request = (path, password = env.STATS_PASSWORD) => new Request("https://update.alinko.cc" + path, {
-  headers: password ? { Authorization: "Basic " + btoa("admin:" + password) } : {},
+const request = (path, authorization) => new Request("https://update.alinko.cc" + path, {
+  headers: authorization ? { Authorization: authorization } : {},
 });
 const row = (time, product, status, count, sampleInterval = 1) => ({
   count, avg: { sampleInterval },
@@ -27,33 +31,59 @@ const response = rows => Response.json({ data: { viewer: { zones: [{ httpRequest
 test("public JSON retains the asset response, including CORS and cache policy", async () => {
   const file = new Response("{}", { headers: { "Access-Control-Allow-Origin": "*", "Cache-Control": "public" } });
   for (const path of ["/eaclip/version.json", "/index.json", "/omnitrigger/version.json"]) {
-    const req = request(path, null);
+    const req = request(path);
     const result = await worker.fetch(req, { ASSETS: { fetch(r) { assert.equal(r, req); return file; } } });
     assert.equal(result, file);
   }
 });
 
-test("disabled by default and both dashboard and API require authentication", async () => {
-  for (const path of ["/stats/", "/stats/api"]) {
-    assert.equal((await worker.fetch(request(path), {})).status, 404);
-    for (const pwd of [null, "wrong-secret"]) {
-      const res = await worker.fetch(request(path, pwd), env);
-      assert.equal(res.status, 401);
-      assert.match(res.headers.get("www-authenticate"), /^Basic /);
-      assert.match(res.headers.get("cache-control"), /no-store/);
-      assert.equal(res.headers.get("access-control-allow-origin"), null);
-    }
+test("all dashboard links redirect to the fixed Alinko admin panel without forwarding parameters", async () => {
+  for (const path of ["/", "/stats", "/stats/"]) {
+    const res = await worker.fetch(request(path + "?next=https://example.invalid&range=today"), {});
+    assert.equal(res.status, 302);
+    assert.equal(res.headers.get("location"), "https://alinko.cc/admin?panel=updates");
+    assert.match(res.headers.get("cache-control"), /no-store/);
+    assert.equal(res.headers.get("www-authenticate"), null);
+    assert.equal(await res.text(), "");
   }
-  const page = await worker.fetch(request("/stats/"), env);
-  assert.equal(page.status, 200);
-  const html = await page.text();
-  assert.match(html, /更新请求统计/);
-  const nonce = /<script nonce="([^"]+)"/.exec(html)[1];
-  assert.ok(page.headers.get("content-security-policy").includes("nonce-" + nonce));
-  for (const secret of Object.values(env)) assert.ok(!html.includes(secret));
-  assert.equal((await worker.fetch(request("/"), env)).headers.get("location"), "/stats/");
-  assert.equal((await worker.fetch(request("/stats/api?range=all"), env)).status, 400);
-  assert.equal((await worker.fetch(request("/stats/api"), { STATS_PASSWORD: env.STATS_PASSWORD })).status, 503);
+});
+
+test("stats has no browser credential fallback and always checks the service token first", async () => {
+  const legacy = { ...env, STATS_PASSWORD: "fixture-only" };
+  for (const value of [undefined, "Basic " + btoa("admin:fixture-only"), "Bearer " + digest(token),
+    "Bearer " + "c".repeat(64), token, "Bearer  " + token]) {
+    const res = await worker.fetch(request("/stats/api?range=bad", value), legacy);
+    assert.equal(res.status, 401);
+    assert.equal(res.headers.get("www-authenticate"), null);
+    assert.equal(res.headers.get("access-control-allow-origin"), null);
+    assert.match(res.headers.get("cache-control"), /no-store/);
+  }
+  for (const malformed of [token.toUpperCase(), token.slice(1), "g".repeat(64)]) {
+    const req = request("/stats/api", "Bearer " + malformed);
+    assert.equal((await worker.fetch(req, { ...env, STATS_SERVICE_SHA256: digest(malformed) })).status, 401);
+  }
+  for (const missing of [undefined, "", digest(token).toUpperCase(), "bad"]) {
+    const req = request("/stats/api", bearer);
+    assert.equal((await worker.fetch(req, { ...env, STATS_SERVICE_SHA256: missing })).status, 401);
+  }
+});
+
+test("only trusted GET requests can read stats, with separate credentials for analytics", async t => {
+  const req = request("/stats/api", bearer);
+  assert.equal((await worker.fetch(new Request(req, { method: "POST" }), env)).status, 405);
+  assert.equal((await worker.fetch(request("/stats/api?range=all", bearer), env)).status, 400);
+  assert.equal((await worker.fetch(req, { STATS_SERVICE_SHA256: digest(token) })).status, 503);
+  t.mock.method(Date, "now", () => at + hour);
+  const upstream = t.mock.method(globalThis, "fetch", async (_, options) => {
+    assert.equal(options.headers.Authorization, "Bearer " + env.STATS_ANALYTICS_TOKEN);
+    return response([row(at, "eaclip", 200, 42)]);
+  });
+  const res = await worker.fetch(req, env);
+  assert.equal(res.status, 200);
+  assert.match(res.headers.get("cache-control"), /no-store/);
+  assert.equal(res.headers.get("access-control-allow-origin"), null);
+  assert.equal((await res.json()).buckets[0].products.eaclip.requests, 42);
+  assert.equal(upstream.mock.callCount(), 1);
 });
 
 test("Asia/Shanghai midnight has a new partial hour and exactly 24 previous hours", async () => {

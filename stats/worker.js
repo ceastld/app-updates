@@ -1,7 +1,6 @@
-import { timingSafeEqual } from "node:crypto";
+import { createHash, timingSafeEqual } from "node:crypto";
 import { Buffer } from "node:buffer";
 import { period, readStats, StatsError } from "./analytics.js";
-import { renderPage } from "./ui.js";
 
 const headers = {
   "Cache-Control": "private, no-store",
@@ -11,10 +10,13 @@ const headers = {
   "X-Robots-Tag": "noindex, nofollow",
 };
 
-function authenticated(request, password) {
-  const expected = Buffer.from("Basic " + Buffer.from("admin:" + password).toString("base64"));
-  const actual = Buffer.from(request.headers.get("Authorization") || "");
-  return actual.length === expected.length && timingSafeEqual(actual, expected);
+function authenticated(request, digest) {
+  if (typeof digest !== "string" || !/^[a-f0-9]{64}$/.test(digest)) return false;
+  const match = /^Bearer ([a-f0-9]{64})$/.exec(request.headers.get("Authorization") || "");
+  if (!match) return false;
+  // Alinko authenticates administrators. Only its backend holds the raw token.
+  const actual = createHash("sha256").update(match[1], "utf8").digest();
+  return timingSafeEqual(actual, Buffer.from(digest, "hex"));
 }
 
 export default {
@@ -24,32 +26,20 @@ export default {
     if (!["/", "/stats", "/stats/", "/stats/api"].includes(path)) {
       return env.ASSETS.fetch(request);
     }
-    if (!env.STATS_PASSWORD) return new Response("Not found", { status: 404, headers });
     if (url.protocol !== "https:" && !["localhost", "127.0.0.1", "[::1]"].includes(url.hostname)) {
       return new Response("HTTPS required", { status: 403, headers });
     }
     if (request.method !== "GET") {
       return new Response(null, { status: 405, headers: { ...headers, Allow: "GET" } });
     }
-    // Challenge only below /stats/ so browsers scope credentials to this directory.
-    if (path === "/" || path === "/stats") {
-      return new Response(null, { status: 302, headers: { ...headers, Location: "/stats/" } });
-    }
-    if (!authenticated(request, env.STATS_PASSWORD)) {
-      return new Response("Authentication required", {
-        status: 401,
-        headers: { ...headers, "WWW-Authenticate": 'Basic realm="Alinko Stats", charset="UTF-8"' },
+    if (path !== "/stats/api") {
+      return new Response(null, {
+        status: 302,
+        headers: { ...headers, Location: "https://alinko.cc/admin?panel=updates" },
       });
     }
-    if (path === "/stats/") {
-      const nonce = crypto.randomUUID().replaceAll("-", "");
-      return new Response(renderPage(nonce), {
-        headers: {
-          ...headers,
-          "Content-Type": "text/html; charset=utf-8",
-          "Content-Security-Policy": `default-src 'none'; script-src 'nonce-${nonce}'; style-src 'nonce-${nonce}'; connect-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'`,
-        },
-      });
+    if (!authenticated(request, env.STATS_SERVICE_SHA256)) {
+      return Response.json({ error: "服务认证失败" }, { status: 401, headers });
     }
     const range = url.searchParams.get("range") ?? "today";
     if (!period(range, Date.now())) {

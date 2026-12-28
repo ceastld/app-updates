@@ -13,12 +13,11 @@ def bindings(config, domains, env):
                if domain["hostname"] == "update.alinko.cc" and domain["service"] == config["name"]]
     if len(matches) != 1 or not re.fullmatch(r"[a-f0-9]{32}", matches[0]["zone_id"]):
         raise ValueError("Expected the existing update.alinko.cc Worker domain")
-    result = {"STATS_ZONE_ID": matches[0]["zone_id"], "STATS_PASSWORD": env["STATS_PASSWORD"]}
-    if env.get("STATS_ANALYTICS_TOKEN"):
-        if env["STATS_ANALYTICS_TOKEN"] == env["CLOUDFLARE_API_TOKEN"]:
-            raise ValueError("Use a separate, read-only zone analytics token")
-        result["STATS_ANALYTICS_TOKEN"] = env["STATS_ANALYTICS_TOKEN"]
-    return result
+    digest = env.get("STATS_SERVICE_SHA256", "")
+    if not re.fullmatch(r"[a-f0-9]{64}", digest):
+        raise ValueError("Configure STATS_SERVICE_SHA256 with a lowercase SHA-256 digest")
+    # Keep the existing read-only analytics token in Cloudflare, outside CI.
+    return {"STATS_ZONE_ID": matches[0]["zone_id"], "STATS_SERVICE_SHA256": digest}
 
 
 if __name__ == "__main__":
