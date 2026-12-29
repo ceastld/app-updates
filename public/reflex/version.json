@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.67",
-  "version": "0.4.67.0",
-  "publishedAt": "2026-12-29T03:56:09Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.67/OmniTrigger-0.4.67-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.67/SHA256SUMS.txt",
-  "sha256": "c80fd03c18d8771f98c371082c3b7bec15e5e7d1efa97c5851648eecc89bbb72",
-  "size": 15455624,
-  "notes": "# Reflex 0.4.67\n\n## 从收藏页打开剪贴板历史\n\n- 在日常档快搜或触发面板的「全部」分组输入 `dkjtb`、`打开剪贴板` 或 `打开剪贴板历史`，按回车请求显示 EaClip 历史页。历史已打开时不会收起。原来的 `jtb` 和「剪贴板」按钮仍可切换显示和收起。\n- 动作库和轮盘编辑器新增「打开剪贴板历史」。已有快捷键和轮盘格保持原样。\n- 新动作需要正在运行的 EaClip 为 0.34.13 或更新的 GPUI 版。若正在编辑收藏或短语，请先处理草稿再切页。切页会结束队列粘贴模式。\n\n\n源码提交：6e5a831158e36a5611ef03aa89f3c85211f210a3\n构建记录：https://github.com/ceastld/reflex/actions/runs/52442509197\n"
+  "release": "0.4.68",
+  "version": "0.4.68.0",
+  "publishedAt": "2026-12-29T04:59:46Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.68/OmniTrigger-0.4.68-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.68/SHA256SUMS.txt",
+  "sha256": "0ce03e9acc87e97b0a791046fbfe90aef42b5e483d9aa1ac2595159d621abcc7",
+  "size": 15447087,
+  "notes": "# Reflex 0.4.68\n\n## 选中收藏可以只读文字\n\n- 在「我的操作」核对轮盘直连方案时，点击「改为只读」即可保留「选中收藏」格名和方位。可以分别设置不同应用，也可以一次调整已勾选且适用的格子。点击保存前不会修改轮盘。\n- 只读方式只取完整文字，无法读取就取消，不发送 Ctrl+C。需要文件、图片或富文本时请保留「复制选区收藏」，触发时会覆盖剪贴板。桌面和资源管理器专属布局保留复制方式。\n- 启用日常 EaClip 后，选中文字并在快搜输入 `xzsc` 即可打开文字收藏草稿。需要复制时输入 `fzsc`。精确搜索这两个动作时若直连不可用，回车不会运行同名旧动作。\n\n\n源码提交：e5eb121a5cb37472ac40277463ff9fce48321848\n构建记录：https://github.com/ceastld/reflex/actions/runs/52450527336\n"
 }
