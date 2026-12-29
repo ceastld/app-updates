@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.68",
-  "version": "0.4.68.0",
-  "publishedAt": "2026-12-29T04:59:46Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.68/OmniTrigger-0.4.68-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.68/SHA256SUMS.txt",
-  "sha256": "0ce03e9acc87e97b0a791046fbfe90aef42b5e483d9aa1ac2595159d621abcc7",
-  "size": 15447087,
-  "notes": "# Reflex 0.4.68\n\n## 选中收藏可以只读文字\n\n- 在「我的操作」核对轮盘直连方案时，点击「改为只读」即可保留「选中收藏」格名和方位。可以分别设置不同应用，也可以一次调整已勾选且适用的格子。点击保存前不会修改轮盘。\n- 只读方式只取完整文字，无法读取就取消，不发送 Ctrl+C。需要文件、图片或富文本时请保留「复制选区收藏」，触发时会覆盖剪贴板。桌面和资源管理器专属布局保留复制方式。\n- 启用日常 EaClip 后，选中文字并在快搜输入 `xzsc` 即可打开文字收藏草稿。需要复制时输入 `fzsc`。精确搜索这两个动作时若直连不可用，回车不会运行同名旧动作。\n\n\n源码提交：e5eb121a5cb37472ac40277463ff9fce48321848\n构建记录：https://github.com/ceastld/reflex/actions/runs/52450527336\n"
+  "release": "0.4.69",
+  "version": "0.4.69.0",
+  "publishedAt": "2026-12-29T05:59:39Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.69/OmniTrigger-0.4.69-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.69/SHA256SUMS.txt",
+  "sha256": "08e1bb52538b45a351f1cb75de602d57047f6a00dd68eb424e4cb63f0c0b53c5",
+  "size": 15482910,
+  "notes": "# Reflex 0.4.69\n\n## 不改写剪贴板，直接收藏文件路径\n\n- 在 Windows 原生桌面或资源管理器中选中文件或文件夹，打开快搜输入 `wjsc`，回车后核对路径和 EaClip 收藏位置。点击「收藏 N 项」才会写入，每个选中项各保存一条路径。\n- 动作库和轮盘编辑器新增「收藏选中文件」。核对「选中收藏」的轮盘直连方案时，桌面和资源管理器专属布局可以单独点「改存路径」。已有格子和快捷键不会自动改变。\n- 一次最多 32 项，仅支持本机固定盘的普通文件和文件夹。不会发送 Ctrl+C 或复制文件内容。文件移动、改名或删除后，原收藏路径可能失效。\n- 若回执不完整，请先到 EaClip 核对条目，避免重复保存。已使用临时文件和隔离收藏库验证根目录、子目录和回执核对，未在日常收藏库试写。\n\n\n源码提交：aa85c23a2e6f990e9582add80ea7b3ce1fbbddbf\n构建记录：https://github.com/ceastld/reflex/actions/runs/52458164441\n"
 }
