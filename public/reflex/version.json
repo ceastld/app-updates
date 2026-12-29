@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.83",
-  "version": "0.4.83.0",
-  "publishedAt": "2026-12-29T19:33:39Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.83/OmniTrigger-0.4.83-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.83/SHA256SUMS.txt",
-  "sha256": "11c76b0e1ccccca150a099a3a4decca133f308e6c46876f3c4b32cc1c5b767cd",
-  "size": 15678045,
-  "notes": "# Reflex 0.4.83\n\n## 筛选文件菜单和剪贴板时避免误开旧入口\n\n- 在触发面板输入「文件菜」或「剪贴」时，如果第一张可运行卡片是同名 Quicker 旧入口，面板会标出来源，等待选择。直接回车不会运行旧卡，也不会跳到后面的卡片。测试档输入完整关键词也有这项保护。\n- 日常档输入 `wjcd`、`jtb` 或 `dkjtb` 后按回车，分别直连文件菜单、切换剪贴板或打开剪贴板历史。需要原卡片时，可以点击、按卡片数字键，或用方向键选中后按回车。\n- 触发记录和轮盘也能识别使用绝对路径和单个标准动作编号的 Quicker 启动命令。原有绑定和参数保持不变。\n\n\n源码提交：d8143f54d1fdb78ac58666ec1ef747c9067f19e8\n构建记录：https://github.com/ceastld/reflex/actions/runs/52594002295\n"
+  "release": "0.4.84",
+  "version": "0.4.84.0",
+  "publishedAt": "2026-12-29T20:37:50Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.84/OmniTrigger-0.4.84-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.84/SHA256SUMS.txt",
+  "sha256": "2ce9dc8c29c0a32be1e0b7b759829b268041ca5b0e1b672a6ea867cd4c6e37ca",
+  "size": 15701086,
+  "notes": "# Reflex 0.4.84\n\n## 一次整理轮盘里的旧入口\n\n- 在「我的操作」的直连预选页点「精简旧入口…」。可以在常用布局把旧设置菜单改为「编辑轮盘」，在其他布局留空。云笔记和非 Chrome 的网页收藏也能按布局或整组清空，原笔记不受影响。\n- 精简页默认保留原动作。勾选「同时替换剩余 N 格」后，可一并保存其余已选的直连动作。确认前显示清空和替换数量，保存后可一起撤销。\n- 在待确认方案中点「查看其余 N 个旧入口」，可为同一批布局补选标准的 Quicker 文件菜单与剪贴板，原位改用 EaClip。\n- 剩余数量现在也计入可识别的手填 Quicker 程序命令。这些命令仍需逐格核对。\n\n\n源码提交：e15bd23428dff30dbc0277b8b310e3f530726493\n构建记录：https://github.com/ceastld/reflex/actions/runs/52606139291\n"
 }
