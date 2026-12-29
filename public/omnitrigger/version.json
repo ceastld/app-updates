@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.74",
-  "version": "0.4.74.0",
-  "publishedAt": "2026-12-29T10:49:53Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.74/OmniTrigger-0.4.74-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.74/SHA256SUMS.txt",
-  "sha256": "8653d092ae6d7a1a43a07ae271913aed092b6eb06c7461eee011db84f7a6398e",
-  "size": 15533743,
-  "notes": "# Reflex 0.4.74\n\n## 分批把轮盘动作改为直连\n\n- 只保存 Chrome 等部分布局后，回到「我的操作」点「继续核对 N 格」，可接着处理上次预选中仍匹配的格子。\n- 没有待确认方案时，可以直接点「核对直连 N 格」。按轮盘列出可替换的 Quicker 普通格，每批最多 32 格。可以只选一个应用，也可以逐格调整。\n- 应用布局会核对呼出组合的前台范围。同一布局已有直连的文件菜单、剪贴板或书签菜单时，即使改过名字，也会跳过对应的重复入口。\n- 只有确认替换才写入轮盘。核对期间收到新方案时会停止保存并保留新方案。快捷键不变，轮盘仅能撤销最近保存的一批。\n\n\n源码提交：ece99db7b91eb808df49d589b72e43f714392451\n构建记录：https://github.com/ceastld/reflex/actions/runs/52501481505\n"
+  "release": "0.4.75",
+  "version": "0.4.75.0",
+  "publishedAt": "2026-12-29T11:36:01Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.75/OmniTrigger-0.4.75-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.75/SHA256SUMS.txt",
+  "sha256": "363a99b00e8ffb10ce9bf73488ad008e0441536320df5443930aa9a9bef64701",
+  "size": 15530700,
+  "notes": "# Reflex 0.4.75\n\n## 切换面板分组后，回车仍直连 EaClip\n\n- 在日常触发面板的「全部」「场景」「全局」中，精确输入「文件菜单」「剪贴板」「打开剪贴板历史」或 `wjcd`、`jtb`、`dkjtb`，按回车即可使用顶部的 EaClip 入口。\n- 切换分组时，下方卡片按组筛选，并显示同名外部动作或旧动作包的来源。EaClip 忙碌或不可用时，回车不会自动执行同名旧卡片。\n- 要运行原卡片，可按方向键选中后回车，也可以点击卡片或按它的数字键。普通筛选和测试配置的行为不变。\n\n\n源码提交：f72b78baace6532bb17ca8a2bad8471766267a59\n构建记录：https://github.com/ceastld/reflex/actions/runs/52509424841\n"
 }
