@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.84",
-  "version": "0.4.84.0",
-  "publishedAt": "2026-12-29T20:37:50Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.84/OmniTrigger-0.4.84-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.84/SHA256SUMS.txt",
-  "sha256": "2ce9dc8c29c0a32be1e0b7b759829b268041ca5b0e1b672a6ea867cd4c6e37ca",
-  "size": 15701086,
-  "notes": "# Reflex 0.4.84\n\n## 一次整理轮盘里的旧入口\n\n- 在「我的操作」的直连预选页点「精简旧入口…」。可以在常用布局把旧设置菜单改为「编辑轮盘」，在其他布局留空。云笔记和非 Chrome 的网页收藏也能按布局或整组清空，原笔记不受影响。\n- 精简页默认保留原动作。勾选「同时替换剩余 N 格」后，可一并保存其余已选的直连动作。确认前显示清空和替换数量，保存后可一起撤销。\n- 在待确认方案中点「查看其余 N 个旧入口」，可为同一批布局补选标准的 Quicker 文件菜单与剪贴板，原位改用 EaClip。\n- 剩余数量现在也计入可识别的手填 Quicker 程序命令。这些命令仍需逐格核对。\n\n\n源码提交：e15bd23428dff30dbc0277b8b310e3f530726493\n构建记录：https://github.com/ceastld/reflex/actions/runs/52606139291\n"
+  "release": "0.4.85",
+  "version": "0.4.85.0",
+  "publishedAt": "2026-12-29T21:45:03Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.85/OmniTrigger-0.4.85-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.85/SHA256SUMS.txt",
+  "sha256": "5a21d06166554ce62c2d3ef5f4bb0d5ff5eff447d9b4ac853c8c71405c126abb",
+  "size": 15678867,
+  "notes": "# Reflex 0.4.85\n\n## 专属动作暂时不可用时避免误开旧入口\n\n- 如果 Chrome 专属 EaClip 动作与全局 Quicker 入口使用同一组合或同形手势，EaClip 更新或缺失时，Chrome 内不会自动改用旧入口。专属绑定恢复可用后会重新生效。其他应用里的原有全局绑定保留。\n- 触发面板会标出识别到的 Quicker 卡片。同输入已有启用的 EaClip 专属绑定时，即使筛选后只显示旧卡，也要明确选中后才能运行。\n- 此次更新不改写绑定。手动停用专属绑定后，全局动作仍按原范围生效。\n\n\n源码提交：75a275db092267e368c3e7b51cb5d68ca8e98e8a\n构建记录：https://github.com/ceastld/reflex/actions/runs/52617252922\n"
 }
