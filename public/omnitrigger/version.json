@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.64",
-  "version": "0.4.64.0",
-  "publishedAt": "2026-12-29T01:00:48Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.64/OmniTrigger-0.4.64-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.64/SHA256SUMS.txt",
-  "sha256": "c6e98650f2703db840ce8b07d7d9d7e0edc7f84a77960516460d04079b1e22ee",
-  "size": 15434776,
-  "notes": "# Reflex 0.4.64\n\n## 轮盘直连可以只保存需要的动作\n\n在「我的操作」中打开待确认的轮盘方案。可以按动作批量勾选，也能单独选择某一格。例如，点「全不选」后勾选 Chrome 行的文件菜单和剪贴板，就能只调整这两格。\n\n确认按钮按已选格子统计替换、新增和清空。取消勾选需要额外扩展的动作后，可以先保存其余可用的动作。未选格保持原样，保存后本次方案结束。本次运行期间，下次修改轮盘前可以撤销。\n\n## 修复首次调用 EaClip 偶尔失败\n\n已登记的 EaClip 开发宿主刚启动时，文件菜单、剪贴板等动作会等待它的本机接口就绪，并核对宿主身份和数据目录。由 Reflex 启动 EaClip 或检查新安装时，仍只连接标准发行版。\n\n\n源码提交：81cb4a8577d1ce12664260b4f9758d0a079aa1ed\n构建记录：https://github.com/ceastld/reflex/actions/runs/52418904421\n"
+  "release": "0.4.65",
+  "version": "0.4.65.0",
+  "publishedAt": "2026-12-29T01:54:43Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.65/OmniTrigger-0.4.65-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.65/SHA256SUMS.txt",
+  "sha256": "286390bd00d3379ff51b9855c97d16ab0689bd8014dea5779542e7892ef1e26d",
+  "size": 15478669,
+  "notes": "# Reflex 0.4.65\n\n## 在 Chrome 直连页处理剩余的设置入口\n\nChrome 轮盘已有日常 EaClip 文件菜单时，可以在「我的操作 → Chrome 直连…」中勾选「设置菜单 → 编辑轮盘」。即使只剩设置菜单一格，也能进入核对页。新动作会在原位打开 Chrome 对应的轮盘编辑页，不再显示旧设置列表。已有的文件菜单和剪贴板保留原位。\n\n一份待确认方案涉及多个布局时，可点应用名旁的「只选」，一次选中该布局在方案中的所有格子，取消其他布局的勾选。还可以逐格调整，点右下角的确认按钮才保存。\n\n## 保存前看清收藏方式，保存后可撤销\n\n本页新替换的两种收藏格会显示「收藏网页链接」或「复制选区收藏」。后者使用时会发送 Ctrl+C，改写剪贴板，默认不勾选。原来已经直连的格子不改名。\n\n在本次运行期间，下次修改轮盘前，可以在「我的操作」撤销刚保存的 Chrome 直连方案。原格会恢复，补入空位的动作也会一并移除。\n\n\n源码提交：1d27f68e004c4d4f9b1c2162f569e68227f0e21c\n构建记录：https://github.com/ceastld/reflex/actions/runs/52426859367\n"
 }
