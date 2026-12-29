@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.79",
-  "version": "0.4.79.0",
-  "publishedAt": "2026-12-29T15:21:31Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.79/OmniTrigger-0.4.79-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.79/SHA256SUMS.txt",
-  "sha256": "242a3550a08a7dea0849b2e26f1e7880bd3b7c550fead9d608c75f3fbf445669",
-  "size": 15622391,
-  "notes": "# Reflex 0.4.79\n\n## 按应用选择云笔记入口\n\n- 在「我的操作」的直连核对页，可把「云笔记」改成 EaClip 的「打开收藏」「搜索收藏」或「新建笔记」。切到单个应用即可单独选择。要保留旧入口，取消勾选即可。\n- 每次只改本行已勾选的格子。「逐格调整」、清空设置菜单时的替换明细和分批保存后的「继续核对」都会显示所选用途。确认后只改轮盘，不读取或迁移旧笔记。\n- 新建笔记会打开空白文字草稿，需核对收藏夹后手动保存。为保护未保存的输入，触发时若无法确认运行中的 EaClip 为 GPUI 0.34.13 或更新版，Reflex 会提示并停止新建。\n\n\n源码提交：96ad83a77ca37fbd250aed87570ef1ce805715fc\n构建记录：https://github.com/ceastld/reflex/actions/runs/52548797480\n"
+  "release": "0.4.80",
+  "version": "0.4.80.0",
+  "publishedAt": "2026-12-29T16:34:58Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.80/OmniTrigger-0.4.80-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.80/SHA256SUMS.txt",
+  "sha256": "d81f233d5c71c01f33715de3f5261f3e6680120da852e8bd44b0c461d28d98c2",
+  "size": 15656774,
+  "notes": "# Reflex 0.4.80\n\n## 从触发记录定位旧轮盘入口\n\n- 在「触发记录」中查看文件菜单和剪贴板的来源。轮盘、面板和快搜的无按键记录不再显示为「界面测试」。EaClip 的「已接收」表示收到请求，外部启动器的状态只反映进程启动情况。\n- 近期有可识别的 Quicker 外部调用时，可以在记录里单独筛选。点旧轮盘格旁的「核对本格」，只预选对应布局里刚触发的格子。返回或切换布局不会自动选中其他格子，确认后才保存。\n- 修复首次启用 EaClip 或插件配置加载失败时，在快搜精确输入文件菜单、剪贴板等关键词可能误运行同名旧动作的问题。确认时若发现可用状态变化，会先刷新结果。\n\n\n源码提交：7c6cda7212ffd4322b49b70e0d42ba4e9df2cfc3\n构建记录：https://github.com/ceastld/reflex/actions/runs/52561420486\n"
 }
