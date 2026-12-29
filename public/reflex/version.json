@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.78",
-  "version": "0.4.78.0",
-  "publishedAt": "2026-12-29T14:26:34Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.78/OmniTrigger-0.4.78-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.78/SHA256SUMS.txt",
-  "sha256": "88fd6422d57e70c092e1835f7a12c1c3db14881adb421cddd39b715d2d573d33",
-  "size": 15584412,
-  "notes": "# Reflex 0.4.78\n\n## 让旧设置菜单的位置留空\n\n- 在「我的操作」的直连预选页点「清空设置菜单…」，可以按布局和方位逐格勾选。也可以只选 Chrome，或一次选中当前范围内全部可清空的设置菜单。\n- 默认不清空、不替换。只清空所选的设置格时，无需 EaClip 或浏览器连接器。若要同时替换其他已勾选的格子，可以在确认前查看明细。\n- 未勾选的设置格保留原动作。清空后其余格子的方位不变，数字编号可能前移。本批清空和替换可一起撤销。\n\n\n源码提交：3a25ebce55a2ccead5cf06a72346a5bc2bf70b4d\n构建记录：https://github.com/ceastld/reflex/actions/runs/52537619457\n"
+  "release": "0.4.79",
+  "version": "0.4.79.0",
+  "publishedAt": "2026-12-29T15:21:31Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.79/OmniTrigger-0.4.79-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.79/SHA256SUMS.txt",
+  "sha256": "242a3550a08a7dea0849b2e26f1e7880bd3b7c550fead9d608c75f3fbf445669",
+  "size": 15622391,
+  "notes": "# Reflex 0.4.79\n\n## 按应用选择云笔记入口\n\n- 在「我的操作」的直连核对页，可把「云笔记」改成 EaClip 的「打开收藏」「搜索收藏」或「新建笔记」。切到单个应用即可单独选择。要保留旧入口，取消勾选即可。\n- 每次只改本行已勾选的格子。「逐格调整」、清空设置菜单时的替换明细和分批保存后的「继续核对」都会显示所选用途。确认后只改轮盘，不读取或迁移旧笔记。\n- 新建笔记会打开空白文字草稿，需核对收藏夹后手动保存。为保护未保存的输入，触发时若无法确认运行中的 EaClip 为 GPUI 0.34.13 或更新版，Reflex 会提示并停止新建。\n\n\n源码提交：96ad83a77ca37fbd250aed87570ef1ce805715fc\n构建记录：https://github.com/ceastld/reflex/actions/runs/52548797480\n"
 }
