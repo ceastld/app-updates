@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.76",
-  "version": "0.4.76.0",
-  "publishedAt": "2026-12-29T12:28:01Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.76/OmniTrigger-0.4.76-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.76/SHA256SUMS.txt",
-  "sha256": "43e2234816163f1e62e380f941b0cc3140a4cb7d99a606fd26e4e6faccc1edbe",
-  "size": 15543973,
-  "notes": "# Reflex 0.4.76\n\n## 防止快搜和轮盘快拖误执行旧动作\n\n- 在快速搜索中改为输入文件菜单或剪贴板关键词并立即回车，会按最新输入处理。之前结果上的延迟点击也不会再提交。\n- 使用 `wjcd`、`jtb`、`dkjtb` 等直连词时，同名动作包会标出来源和有效的包、动作标识。即使包名也叫 EaClip，仍能看出区别。\n- 快拖呼出带应用专属布局的轮盘时，若无法识别前台应用，会提示并取消这次快拖。已识别但未单独配置的应用仍使用通用布局。\n\n\n源码提交：15d9c87b41763aae1a0431bf35f731c848ecf54c\n构建记录：https://github.com/ceastld/reflex/actions/runs/52518334936\n"
+  "release": "0.4.77",
+  "version": "0.4.77.0",
+  "publishedAt": "2026-12-29T13:15:55Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.77/OmniTrigger-0.4.77-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.77/SHA256SUMS.txt",
+  "sha256": "19ee6e33f8d76ff127f5169d13588c28a385436d3b9bdd4dc1676bc6b3f43dc7",
+  "size": 15565258,
+  "notes": "# Reflex 0.4.77\n\n## 按用途选择要替换的轮盘入口\n\n- 在「我的操作」的直连核对页，点击一行即可整组取消或恢复勾选。例如，保留「设置菜单」和「云笔记」，先替换收藏相关动作。\n- 先选 Chrome 等应用时，勾选只影响这个布局。切回「全部」会保留先前的选择。部分勾选的行显示短横线，点一次可勾选整组。\n- 同名格子若要换成不同用途，会分开显示。可以只替换文字收藏，保留文件路径收藏。\n- 确认时只替换当前范围内勾选的格子。未选的旧入口保持原样，之后可继续核对。\n\n\n源码提交：daec52a9e0b5823d6fac4898e478a4de25b2aaad\n构建记录：https://github.com/ceastld/reflex/actions/runs/52526310958\n"
 }
