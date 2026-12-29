@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.80",
-  "version": "0.4.80.0",
-  "publishedAt": "2026-12-29T16:34:58Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.80/OmniTrigger-0.4.80-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.80/SHA256SUMS.txt",
-  "sha256": "d81f233d5c71c01f33715de3f5261f3e6680120da852e8bd44b0c461d28d98c2",
-  "size": 15656774,
-  "notes": "# Reflex 0.4.80\n\n## 从触发记录定位旧轮盘入口\n\n- 在「触发记录」中查看文件菜单和剪贴板的来源。轮盘、面板和快搜的无按键记录不再显示为「界面测试」。EaClip 的「已接收」表示收到请求，外部启动器的状态只反映进程启动情况。\n- 近期有可识别的 Quicker 外部调用时，可以在记录里单独筛选。点旧轮盘格旁的「核对本格」，只预选对应布局里刚触发的格子。返回或切换布局不会自动选中其他格子，确认后才保存。\n- 修复首次启用 EaClip 或插件配置加载失败时，在快搜精确输入文件菜单、剪贴板等关键词可能误运行同名旧动作的问题。确认时若发现可用状态变化，会先刷新结果。\n\n\n源码提交：7c6cda7212ffd4322b49b70e0d42ba4e9df2cfc3\n构建记录：https://github.com/ceastld/reflex/actions/runs/52561420486\n"
+  "release": "0.4.81",
+  "version": "0.4.81.0",
+  "publishedAt": "2026-12-29T17:28:59Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.81/OmniTrigger-0.4.81-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.81/SHA256SUMS.txt",
+  "sha256": "f06690a70e0103b52cf12fe7393fa336851d9d8c37bc2e2af9451e107a3c06bd",
+  "size": 15668527,
+  "notes": "# Reflex 0.4.81\n\n## 在原应用试用轮盘直连\n\n- 在「我的操作」的直连核对页勾选 EaClip 格，点「试用直连」。切回目标应用，用原组合或鼠标快拖呼出同一轮盘。可先试用文件菜单、剪贴板或收藏入口，再决定是否保存。\n- 快拖松手只保留指向的格子。点击试用格会真实执行。未勾选的格子、场景格、非 EaClip 动作和缺少依赖的格子不可用。\n- 操作一次或关闭轮盘后恢复原配置。切换 Reflex 页面、刷新、暂停监听和关闭到托盘也会取消试用。试用不修改日常轮盘和待确认方案。\n\n\n源码提交：1e94984dcb7f9274fc5c0efc5bd3ce2c874fb2ce\n构建记录：https://github.com/ceastld/reflex/actions/runs/52572789646\n"
 }
