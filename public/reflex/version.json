@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.62",
-  "version": "0.4.62.0",
-  "publishedAt": "2026-12-28T23:12:49Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.62/OmniTrigger-0.4.62-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.62/SHA256SUMS.txt",
-  "sha256": "a26ee0163164f188f3f7584d76276e370bd1d2390caf5d81a7cca3a2edb5811d",
-  "size": 15424799,
-  "notes": "# Reflex 0.4.62\n\n## 面板回车直连文件菜单和剪贴板\n\n在日常档呼出触发面板，保持「全部」分组，点击筛选框。输入 `wjcd` 或「文件菜单」，按回车打开 EaClip 文件菜单。输入 `jtb` 或「剪贴板」，按回车切换剪贴板历史。无需另设快捷键。\n\n精确匹配时顶部按钮高亮。EaClip 正忙或未就绪时，回车不会启动同名旧动作。用方向键、数字键或鼠标仍能选择原卡片。\n\n## 防止运行已变化的卡片\n\n按下后改了动作，或者在请求送达前重新呼出面板，旧请求不会运行新动作，也不会收起新面板。输入法组字和长按回车不会重复提交。\n\n\n源码提交：42d6471049ac1312a8077b02ba8d4e6fecf3646f\n构建记录：https://github.com/ceastld/reflex/actions/runs/52403758580\n"
+  "release": "0.4.63",
+  "version": "0.4.63.0",
+  "publishedAt": "2026-12-29T00:08:48Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.63/OmniTrigger-0.4.63-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.63/SHA256SUMS.txt",
+  "sha256": "f0887c2ec4562cb92b66613da5bc57ec47b9e2448aaeb1c61c75dd4e864eb79e",
+  "size": 15436291,
+  "notes": "# Reflex 0.4.63\n\n## 聚合搜索可以直连日常 EaClip\n\n在快速搜索中输入 `jhss`、「聚合搜索」或「切换聚合搜索」。日常 EaClip 就绪时，直连入口排在同名动作前，按回车即可使用。\n\n如果快捷键还在使用旧独立副本，请在「我的操作」里点「核对直连…」。确认后仅切换所选动作，保留组合、名称和应用范围。自定义命令和停用项保持原样。原程序和数据不会被删除。\n\n## 提前检查动作\n\n通过命令行核对和提交方案时，会先检查本次启用的 EaClip 快捷键。通过 `--check-eaclip` 可查看仍在使用独立副本的聚合搜索绑定数量。\n\n\n源码提交：3273cf82fa07093fae1992d57fc2c3c07aeaf7de\n构建记录：https://github.com/ceastld/reflex/actions/runs/52412085016\n"
 }
