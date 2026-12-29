@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.81",
-  "version": "0.4.81.0",
-  "publishedAt": "2026-12-29T17:28:59Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.81/OmniTrigger-0.4.81-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.81/SHA256SUMS.txt",
-  "sha256": "f06690a70e0103b52cf12fe7393fa336851d9d8c37bc2e2af9451e107a3c06bd",
-  "size": 15668527,
-  "notes": "# Reflex 0.4.81\n\n## 在原应用试用轮盘直连\n\n- 在「我的操作」的直连核对页勾选 EaClip 格，点「试用直连」。切回目标应用，用原组合或鼠标快拖呼出同一轮盘。可先试用文件菜单、剪贴板或收藏入口，再决定是否保存。\n- 快拖松手只保留指向的格子。点击试用格会真实执行。未勾选的格子、场景格、非 EaClip 动作和缺少依赖的格子不可用。\n- 操作一次或关闭轮盘后恢复原配置。切换 Reflex 页面、刷新、暂停监听和关闭到托盘也会取消试用。试用不修改日常轮盘和待确认方案。\n\n\n源码提交：1e94984dcb7f9274fc5c0efc5bd3ce2c874fb2ce\n构建记录：https://github.com/ceastld/reflex/actions/runs/52572789646\n"
+  "release": "0.4.82",
+  "version": "0.4.82.0",
+  "publishedAt": "2026-12-29T18:43:25Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.82/OmniTrigger-0.4.82-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.82/SHA256SUMS.txt",
+  "sha256": "4ec2242e4514fd484a6df9f60d9bf7ed0e2cd3d0fb6d0cc2495222f26cab5a56",
+  "size": 15676229,
+  "notes": "# Reflex 0.4.82\n\n## 文件菜单和剪贴板跟随本次呼出快搜的窗口\n\n- 快搜载入或保存文件时，从另一个窗口再次呼出，保留输入和文件操作，重新核对动作目标。旧窗口排队中的点击不会再打开文件菜单或剪贴板。\n- 无法确认目标时，直连项会提示原因。可以回到目标窗口重新呼出。\n\n## 试用直连时避免误触旧动作\n\n- 快拖落在空位时，试用轮盘保留在屏幕上，可继续点选。拖回起点松手或按 Esc 取消。\n- 在盘外按下鼠标取消试用后，继续拖动也不会用同一次按压打开日常轮盘。下次独立快拖仍可正常使用。\n- 修复修改应用预设后，复制轮盘布局可能误报绑定已变化的问题。保存前仍核对组合、动作和顺序。\n\n\n源码提交：8bc2b29bbc7699f0bb9caec7f0fd78115333e497\n构建记录：https://github.com/ceastld/reflex/actions/runs/52585134878\n"
 }
