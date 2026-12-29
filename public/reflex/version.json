@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.77",
-  "version": "0.4.77.0",
-  "publishedAt": "2026-12-29T13:15:55Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.77/OmniTrigger-0.4.77-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.77/SHA256SUMS.txt",
-  "sha256": "19ee6e33f8d76ff127f5169d13588c28a385436d3b9bdd4dc1676bc6b3f43dc7",
-  "size": 15565258,
-  "notes": "# Reflex 0.4.77\n\n## 按用途选择要替换的轮盘入口\n\n- 在「我的操作」的直连核对页，点击一行即可整组取消或恢复勾选。例如，保留「设置菜单」和「云笔记」，先替换收藏相关动作。\n- 先选 Chrome 等应用时，勾选只影响这个布局。切回「全部」会保留先前的选择。部分勾选的行显示短横线，点一次可勾选整组。\n- 同名格子若要换成不同用途，会分开显示。可以只替换文字收藏，保留文件路径收藏。\n- 确认时只替换当前范围内勾选的格子。未选的旧入口保持原样，之后可继续核对。\n\n\n源码提交：daec52a9e0b5823d6fac4898e478a4de25b2aaad\n构建记录：https://github.com/ceastld/reflex/actions/runs/52526310958\n"
+  "release": "0.4.78",
+  "version": "0.4.78.0",
+  "publishedAt": "2026-12-29T14:26:34Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.78/OmniTrigger-0.4.78-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.78/SHA256SUMS.txt",
+  "sha256": "88fd6422d57e70c092e1835f7a12c1c3db14881adb421cddd39b715d2d573d33",
+  "size": 15584412,
+  "notes": "# Reflex 0.4.78\n\n## 让旧设置菜单的位置留空\n\n- 在「我的操作」的直连预选页点「清空设置菜单…」，可以按布局和方位逐格勾选。也可以只选 Chrome，或一次选中当前范围内全部可清空的设置菜单。\n- 默认不清空、不替换。只清空所选的设置格时，无需 EaClip 或浏览器连接器。若要同时替换其他已勾选的格子，可以在确认前查看明细。\n- 未勾选的设置格保留原动作。清空后其余格子的方位不变，数字编号可能前移。本批清空和替换可一起撤销。\n\n\n源码提交：3a25ebce55a2ccead5cf06a72346a5bc2bf70b4d\n构建记录：https://github.com/ceastld/reflex/actions/runs/52537619457\n"
 }
