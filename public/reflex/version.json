@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.75",
-  "version": "0.4.75.0",
-  "publishedAt": "2026-12-29T11:36:01Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.75/OmniTrigger-0.4.75-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.75/SHA256SUMS.txt",
-  "sha256": "363a99b00e8ffb10ce9bf73488ad008e0441536320df5443930aa9a9bef64701",
-  "size": 15530700,
-  "notes": "# Reflex 0.4.75\n\n## 切换面板分组后，回车仍直连 EaClip\n\n- 在日常触发面板的「全部」「场景」「全局」中，精确输入「文件菜单」「剪贴板」「打开剪贴板历史」或 `wjcd`、`jtb`、`dkjtb`，按回车即可使用顶部的 EaClip 入口。\n- 切换分组时，下方卡片按组筛选，并显示同名外部动作或旧动作包的来源。EaClip 忙碌或不可用时，回车不会自动执行同名旧卡片。\n- 要运行原卡片，可按方向键选中后回车，也可以点击卡片或按它的数字键。普通筛选和测试配置的行为不变。\n\n\n源码提交：f72b78baace6532bb17ca8a2bad8471766267a59\n构建记录：https://github.com/ceastld/reflex/actions/runs/52509424841\n"
+  "release": "0.4.76",
+  "version": "0.4.76.0",
+  "publishedAt": "2026-12-29T12:28:01Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.76/OmniTrigger-0.4.76-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.76/SHA256SUMS.txt",
+  "sha256": "43e2234816163f1e62e380f941b0cc3140a4cb7d99a606fd26e4e6faccc1edbe",
+  "size": 15543973,
+  "notes": "# Reflex 0.4.76\n\n## 防止快搜和轮盘快拖误执行旧动作\n\n- 在快速搜索中改为输入文件菜单或剪贴板关键词并立即回车，会按最新输入处理。之前结果上的延迟点击也不会再提交。\n- 使用 `wjcd`、`jtb`、`dkjtb` 等直连词时，同名动作包会标出来源和有效的包、动作标识。即使包名也叫 EaClip，仍能看出区别。\n- 快拖呼出带应用专属布局的轮盘时，若无法识别前台应用，会提示并取消这次快拖。已识别但未单独配置的应用仍使用通用布局。\n\n\n源码提交：15d9c87b41763aae1a0431bf35f731c848ecf54c\n构建记录：https://github.com/ceastld/reflex/actions/runs/52518334936\n"
 }
