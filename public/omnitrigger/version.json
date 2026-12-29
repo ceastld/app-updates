@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.65",
-  "version": "0.4.65.0",
-  "publishedAt": "2026-12-29T01:54:43Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.65/OmniTrigger-0.4.65-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.65/SHA256SUMS.txt",
-  "sha256": "286390bd00d3379ff51b9855c97d16ab0689bd8014dea5779542e7892ef1e26d",
-  "size": 15478669,
-  "notes": "# Reflex 0.4.65\n\n## 在 Chrome 直连页处理剩余的设置入口\n\nChrome 轮盘已有日常 EaClip 文件菜单时，可以在「我的操作 → Chrome 直连…」中勾选「设置菜单 → 编辑轮盘」。即使只剩设置菜单一格，也能进入核对页。新动作会在原位打开 Chrome 对应的轮盘编辑页，不再显示旧设置列表。已有的文件菜单和剪贴板保留原位。\n\n一份待确认方案涉及多个布局时，可点应用名旁的「只选」，一次选中该布局在方案中的所有格子，取消其他布局的勾选。还可以逐格调整，点右下角的确认按钮才保存。\n\n## 保存前看清收藏方式，保存后可撤销\n\n本页新替换的两种收藏格会显示「收藏网页链接」或「复制选区收藏」。后者使用时会发送 Ctrl+C，改写剪贴板，默认不勾选。原来已经直连的格子不改名。\n\n在本次运行期间，下次修改轮盘前，可以在「我的操作」撤销刚保存的 Chrome 直连方案。原格会恢复，补入空位的动作也会一并移除。\n\n\n源码提交：1d27f68e004c4d4f9b1c2162f569e68227f0e21c\n构建记录：https://github.com/ceastld/reflex/actions/runs/52426859367\n"
+  "release": "0.4.66",
+  "version": "0.4.66.0",
+  "publishedAt": "2026-12-29T02:58:36Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.66/OmniTrigger-0.4.66-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.66/SHA256SUMS.txt",
+  "sha256": "a5a638762a871a9c62adf9b5cf3075c38efd8972329abc5adb87959206763fe3",
+  "size": 15491699,
+  "notes": "# Reflex 0.4.66\n\n## 文件菜单和剪贴板\n\n- 在 Reflex 主窗口按 `Ctrl+K`，输入 `wjcd`，可以直接打开日常 EaClip 的普通文件菜单。要带上所选文件，请从资源管理器或 Windows 原生桌面呼出快搜。\n- 启用日常 EaClip 后，精确搜索文件菜单或剪贴板时，如果直连不可用，快搜首项会说明原因。直接按回车不会误跑同名旧动作。触发面板也会在同名外部动作和动作包卡片上标明来源。\n- 修复 EaClip 短暂忙碌时被误判为其他服务的问题。Reflex 只重查就绪状态，不重复发送动作。\n- 等待期间如果切到了其他前台窗口，剪贴板切换请求会取消。回到目标窗口后可重新触发。\n\n\n源码提交：6dd89b3bf5389a1dd62e11a7132aa13cf73f99fc\n构建记录：https://github.com/ceastld/reflex/actions/runs/52435050707\n"
 }
