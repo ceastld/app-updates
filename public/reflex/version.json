@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.72",
-  "version": "0.4.72.0",
-  "publishedAt": "2026-12-29T08:55:15Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.72/OmniTrigger-0.4.72-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.72/SHA256SUMS.txt",
-  "sha256": "1f3f9702e3e939aee79617f5efa9b521831bfd3cc6b8ddd8128c64cc3232dd6c",
-  "size": 15520715,
-  "notes": "# Reflex 0.4.72\n\n## 在桌面手动收藏网址\n\n- 打开快搜，输入 `sdscwz` 或「手动收藏网址」，回车后输入或粘贴一个完整的 HTTP(S) 网址。也可以在动作库或轮盘里选择这个动作。需要启用日常 EaClip，无需连接浏览器。\n- 标题留空时使用网址的主机名。可以在「收藏预览」核对最终标题、完整网址和查询参数，按需选择文件夹，点「保存链接」才写入。不会自动读取剪贴板、选区或后台网页。\n- 在「我的操作」核对旧入口时，桌面「网页收藏」可以原位改成「手动收藏网址」。若同时提供清空选项，切换处理方式后需要重新勾选，未选中的格子保持原样。\n- 已在隔离的 EaClip 收藏库验证保存到根目录和自选文件夹。升级不会自动改动轮盘或注册新快捷键。\n\n\n源码提交：decd03ed12ce9fc6576162b047427ee0532c542b\n构建记录：https://github.com/ceastld/reflex/actions/runs/52483031388\n"
+  "release": "0.4.73",
+  "version": "0.4.73.0",
+  "publishedAt": "2026-12-29T09:50:23Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.73/OmniTrigger-0.4.73-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.73/SHA256SUMS.txt",
+  "sha256": "e3f9150f0d239997475d6545484c9262043b8b172ebbccbee7762a53f91ed863",
+  "size": 15549364,
+  "notes": "# Reflex 0.4.73\n\n## 一次核对轮盘直连，也可只选 Chrome\n\n- 「我的操作」的待确认轮盘方案新增「预选直连 N 格」。点一次，集中核对原方案及可补选的 Quicker 普通格。只选已启用、可原位替换的标准调用，不新增或清空格子。\n- 核对页按旧格名和新用途汇总。可以只选一个布局，直接看方位。悬停可查看各格位置。\n- 预选时，「选中收藏」使用只读文字，桌面和资源管理器专属布局改为收藏文件路径。需要原来的复制方式时可点「逐格调整」。\n- 「返回原选择」恢复之前的勾选。只有确认替换才保存，未选的格子和快捷键保持原样。保存后本次方案结束。\n\n\n源码提交：d063d1cdd258c915b9b1d49724d1d6ddd280c1b8\n构建记录：https://github.com/ceastld/reflex/actions/runs/52491759789\n"
 }
