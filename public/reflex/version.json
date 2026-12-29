@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.73",
-  "version": "0.4.73.0",
-  "publishedAt": "2026-12-29T09:50:23Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.73/OmniTrigger-0.4.73-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.73/SHA256SUMS.txt",
-  "sha256": "e3f9150f0d239997475d6545484c9262043b8b172ebbccbee7762a53f91ed863",
-  "size": 15549364,
-  "notes": "# Reflex 0.4.73\n\n## 一次核对轮盘直连，也可只选 Chrome\n\n- 「我的操作」的待确认轮盘方案新增「预选直连 N 格」。点一次，集中核对原方案及可补选的 Quicker 普通格。只选已启用、可原位替换的标准调用，不新增或清空格子。\n- 核对页按旧格名和新用途汇总。可以只选一个布局，直接看方位。悬停可查看各格位置。\n- 预选时，「选中收藏」使用只读文字，桌面和资源管理器专属布局改为收藏文件路径。需要原来的复制方式时可点「逐格调整」。\n- 「返回原选择」恢复之前的勾选。只有确认替换才保存，未选的格子和快捷键保持原样。保存后本次方案结束。\n\n\n源码提交：d063d1cdd258c915b9b1d49724d1d6ddd280c1b8\n构建记录：https://github.com/ceastld/reflex/actions/runs/52491759789\n"
+  "release": "0.4.74",
+  "version": "0.4.74.0",
+  "publishedAt": "2026-12-29T10:49:53Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.74/OmniTrigger-0.4.74-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.74/SHA256SUMS.txt",
+  "sha256": "8653d092ae6d7a1a43a07ae271913aed092b6eb06c7461eee011db84f7a6398e",
+  "size": 15533743,
+  "notes": "# Reflex 0.4.74\n\n## 分批把轮盘动作改为直连\n\n- 只保存 Chrome 等部分布局后，回到「我的操作」点「继续核对 N 格」，可接着处理上次预选中仍匹配的格子。\n- 没有待确认方案时，可以直接点「核对直连 N 格」。按轮盘列出可替换的 Quicker 普通格，每批最多 32 格。可以只选一个应用，也可以逐格调整。\n- 应用布局会核对呼出组合的前台范围。同一布局已有直连的文件菜单、剪贴板或书签菜单时，即使改过名字，也会跳过对应的重复入口。\n- 只有确认替换才写入轮盘。核对期间收到新方案时会停止保存并保留新方案。快捷键不变，轮盘仅能撤销最近保存的一批。\n\n\n源码提交：ece99db7b91eb808df49d589b72e43f714392451\n构建记录：https://github.com/ceastld/reflex/actions/runs/52501481505\n"
 }
