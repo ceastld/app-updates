@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.63",
-  "version": "0.4.63.0",
-  "publishedAt": "2026-12-29T00:08:48Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.63/OmniTrigger-0.4.63-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.63/SHA256SUMS.txt",
-  "sha256": "f0887c2ec4562cb92b66613da5bc57ec47b9e2448aaeb1c61c75dd4e864eb79e",
-  "size": 15436291,
-  "notes": "# Reflex 0.4.63\n\n## 聚合搜索可以直连日常 EaClip\n\n在快速搜索中输入 `jhss`、「聚合搜索」或「切换聚合搜索」。日常 EaClip 就绪时，直连入口排在同名动作前，按回车即可使用。\n\n如果快捷键还在使用旧独立副本，请在「我的操作」里点「核对直连…」。确认后仅切换所选动作，保留组合、名称和应用范围。自定义命令和停用项保持原样。原程序和数据不会被删除。\n\n## 提前检查动作\n\n通过命令行核对和提交方案时，会先检查本次启用的 EaClip 快捷键。通过 `--check-eaclip` 可查看仍在使用独立副本的聚合搜索绑定数量。\n\n\n源码提交：3273cf82fa07093fae1992d57fc2c3c07aeaf7de\n构建记录：https://github.com/ceastld/reflex/actions/runs/52412085016\n"
+  "release": "0.4.64",
+  "version": "0.4.64.0",
+  "publishedAt": "2026-12-29T01:00:48Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.64/OmniTrigger-0.4.64-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.64/SHA256SUMS.txt",
+  "sha256": "c6e98650f2703db840ce8b07d7d9d7e0edc7f84a77960516460d04079b1e22ee",
+  "size": 15434776,
+  "notes": "# Reflex 0.4.64\n\n## 轮盘直连可以只保存需要的动作\n\n在「我的操作」中打开待确认的轮盘方案。可以按动作批量勾选，也能单独选择某一格。例如，点「全不选」后勾选 Chrome 行的文件菜单和剪贴板，就能只调整这两格。\n\n确认按钮按已选格子统计替换、新增和清空。取消勾选需要额外扩展的动作后，可以先保存其余可用的动作。未选格保持原样，保存后本次方案结束。本次运行期间，下次修改轮盘前可以撤销。\n\n## 修复首次调用 EaClip 偶尔失败\n\n已登记的 EaClip 开发宿主刚启动时，文件菜单、剪贴板等动作会等待它的本机接口就绪，并核对宿主身份和数据目录。由 Reflex 启动 EaClip 或检查新安装时，仍只连接标准发行版。\n\n\n源码提交：81cb4a8577d1ce12664260b4f9758d0a079aa1ed\n构建记录：https://github.com/ceastld/reflex/actions/runs/52418904421\n"
 }
