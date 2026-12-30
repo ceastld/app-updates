@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.88",
-  "version": "0.4.88.0",
-  "publishedAt": "2026-12-30T00:35:35Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.88/OmniTrigger-0.4.88-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.88/SHA256SUMS.txt",
-  "sha256": "f6c175ad3b70fdac5286a3a29e866e60f05889bb25983e8d94fe12ca9d9d8bf2",
-  "size": 15709222,
-  "notes": "# Reflex 0.4.88\n\n## 在原轮盘里停用 Quicker\n\n打开「扩展 → EaClip → 轮盘停用 Quicker…」，查看能直连的动作和会被阻止的格数。确认后，日常轮盘上的文件菜单、剪贴板和收藏等已识别的普通格可以在原位直连 EaClip。点击和快拖都生效。\n\n「云笔记」打开 EaClip 收藏，原笔记不会迁移。「设置菜单」打开当前轮盘布局。选中文字只读，保存网址和文件路径前会请你核对。\n\n开关默认关闭，开启后也适用于新增的轮盘格。无法替换的直接调用会被阻止，插件不可用时不会回退。脚本内部和其他快捷键不受影响。保存的格子不变，随时可点「恢复原调用…」。如需回到旧版，请先恢复原调用。详见[轮盘说明](https://github.com/ceastld/reflex/blob/v0.4.88/docs/RADIAL_WHEELS.md#在轮盘停用-quicker)。\n\n\n源码提交：e3340a43f6090572fbcfff55eb55f833a28d8a13\n构建记录：https://github.com/ceastld/reflex/actions/runs/52644296041\n"
+  "release": "0.4.89",
+  "version": "0.4.89.0",
+  "publishedAt": "2026-12-30T01:42:52Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.89/OmniTrigger-0.4.89-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.89/SHA256SUMS.txt",
+  "sha256": "85c51f0acd6339beaccb96febe8f56ec7551a6fcc4a6d5e0e7cd8563b2b7d120",
+  "size": 15724495,
+  "notes": "# Reflex 0.4.89\n\n## 直接打开 EaClip 文件菜单和剪贴板历史\n\n在「扩展 → EaClip 剪贴板与收藏」启用后，可直接点「打开文件菜单」或「打开历史」。在动作库搜索这两项也能直接使用。带「绑定」字样的按钮只准备快捷键草稿。\n\n- 从 Reflex 主窗口打开文件菜单时不读取选区。需要带上选中文件时，在资源管理器或桌面用轮盘、快捷键或触发面板。提交前切走窗口会取消本次请求。\n- 日常档的「打开历史」会请求显示历史，已经打开时不会收起。需要 EaClip 0.34.13 或更新的 GPUI 版。原有「切换剪贴板历史」快捷键的行为不变。\n- 有新版时，可在检查更新的位置选择「更新并重启」。打开历史不会触发更新。\n\n\n源码提交：1dbd318baaa3924922d35a15cb9f3042850e93ec\n构建记录：https://github.com/ceastld/reflex/actions/runs/52654554184\n"
 }
