@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.92",
-  "version": "0.4.92.0",
-  "publishedAt": "2026-12-30T06:27:24Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.92/OmniTrigger-0.4.92-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.92/SHA256SUMS.txt",
-  "sha256": "d69230436e6eb702101ee24308307bd859ee508bb6ee2f92e289c22fee1bbccf",
-  "size": 15755406,
-  "notes": "# Reflex 0.4.92\n\n## 只搜剪贴板历史，打开文本菜单\n\n启用 EaClip 后，在目标窗口呼出快搜或点击触发面板的筛选框，输入简写并按回车。\n\n- `ssjtb` 或 `jtbss` 打开剪贴板搜索，只查历史记录。想同时查收藏时还可以用 `jhss` 打开聚合搜索。\n- `wbcd` 打开文本菜单，选好规则后再处理。仅打开菜单不会复制或改写选中文字。自定义规则是否使用外部工具取决于规则本身。\n\n这两项可以在快搜的 `ea:` 列表里找到，也可以加入轮盘或绑定快捷键。现有轮盘和快捷键保持不变。\n\n\n源码提交：fa78717bd8221bda98ad26caee0a085e2091819b\n构建记录：https://github.com/ceastld/reflex/actions/runs/52692523554\n"
+  "release": "0.4.93",
+  "version": "0.4.93.0",
+  "publishedAt": "2026-12-30T07:33:24Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.93/OmniTrigger-0.4.93-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.93/SHA256SUMS.txt",
+  "sha256": "b97e3f11e04ba490c556376957f03aa104be1fa2d50f0d1ea4aa2e7d6e4b7e36",
+  "size": 15737838,
+  "notes": "# Reflex 0.4.93\n\n## 在触发面板直达文件菜单和剪贴板\n\n启用 EaClip 后，在触发面板的筛选框输入下列任一关键词并按回车，和快搜一样直达常用功能。\n\n| 功能 | 中文 | 拼音 | 简写 |\n| --- | --- | --- | --- |\n| 打开文件菜单 | 文件菜单、打开文件菜单 | `wenjiancaidan` | `wjcd` |\n| 切换剪贴板历史 | 剪贴板、独立剪贴板 | `jiantieban` | `jtb` |\n\n即使有同名的 Quicker 旧动作，回车也不会自动运行它。想使用旧动作时仍可手动点选。现有快捷键和轮盘配置保持不变。\n\n\n源码提交：f307a7e0be73df2a53d672da5e48b72e2720abdb\n构建记录：https://github.com/ceastld/reflex/actions/runs/52701170778\n"
 }
