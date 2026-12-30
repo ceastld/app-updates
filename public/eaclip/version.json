@@ -1,11 +1,11 @@
 {
   "product": "eaclip",
-  "release": "0.34.17",
-  "version": "0.34.17.0",
-  "publishedAt": "2026-12-29T23:37:50Z",
-  "downloadUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.34.17/eaclip-0.34.17-windows-x64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.34.17/eaclip-0.34.17-windows-x64.SHA256SUMS.txt",
-  "sha256": "d085ed570d1848359e2f20912b48f0ed027e5cef3453cc3c3d5dfb9fd07047d3",
-  "size": 29859560,
-  "notes": "<table>\n<thead><tr><th>下载</th><th>Windows x64</th></tr></thead>\n<tbody>\n<tr><td>安装版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.34.17/eaclip-0.34.17-windows-x64-setup.exe\">eaclip-0.34.17-windows-x64-setup.exe</a></td></tr>\n<tr><td>便携版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.34.17/eaclip-0.34.17-windows-x64.zip\">eaclip-0.34.17-windows-x64.zip</a></td></tr>\n</tbody>\n</table>\n<p>(2026-12-30)</p>\n\n### 新增\n\n- 在「设置 → 数据管理 → 本地收藏迁移」中，可以导出收藏夹里的文字和本机图片。导入前可预览内容和跳过的项目，确认后会新建收藏夹。导出文件未加密，请妥善保管。\n- 在超级菜单里右键单条书签，核对来源并确认后，可以从对应的浏览器中删除这条书签。浏览器开启同步时，其他设备上的这条书签也可能被删除。\n\n### 改进\n\n- 打开超级菜单的「书签」，可以按提示安装本机连接器。EaClip 会在后台启动连接器，自动检测已连接的 Edge 或 Chrome。\n- 设置使用 `Shift+Insert` 粘贴的进程和剪贴板黑名单时，可以按进程名或窗口标题搜索，一次勾选多个应用。\n\n### 修复\n\n- 在贴图上直接选字后，单击取消选择就能重新使用右上角悬浮按钮，按一次 `Esc` 或双击空白处即可关闭贴图。双击文字仍选词，三击仍选整行。有选区时按 `Esc` 只取消选择，保留贴图。\n"
+  "release": "0.34.18",
+  "version": "0.34.18.0",
+  "publishedAt": "2026-12-30T09:33:08Z",
+  "downloadUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.34.18/eaclip-0.34.18-windows-x64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.34.18/eaclip-0.34.18-windows-x64.SHA256SUMS.txt",
+  "sha256": "6cb26aefe65b696d0984e77f6a873f5206ef4572efe4bbd06b338b98fd679601",
+  "size": 30002621,
+  "notes": "<table>\n<thead><tr><th>下载</th><th>Windows x64</th></tr></thead>\n<tbody>\n<tr><td>安装版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.34.18/eaclip-0.34.18-windows-x64-setup.exe\">eaclip-0.34.18-windows-x64-setup.exe</a></td></tr>\n<tr><td>便携版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.34.18/eaclip-0.34.18-windows-x64.zip\">eaclip-0.34.18-windows-x64.zip</a></td></tr>\n</tbody>\n</table>\n<p>(2026-12-30)</p>\n\n### 新增\n\n- 只用剪贴板时，可以在工作台顶部或首次使用引导里关闭「截图与录屏」。截图、录屏、贴图和图库入口会一起隐藏，相关快捷键也会释放。重新开启后，原有图库和快捷键设置仍会保留。\n- 在「设置 → 数据管理 → 剪贴板历史备份与导入」中，可以把历史记录备份到本机。导入前可预览，确认后只追加新记录，跳过重复项。备份未加密，文件类记录只保存路径，请妥善保管备份和原文件。\n\n### 改进\n\n- 剪贴板顶部移除了截图按钮，给分类标签留出更多空间。点底部的齿轮打开工作台，或右键单击托盘图标，仍可选择「区域截图」。已开启截图的老用户升级后首次打开剪贴板历史时会看到一次提示。\n- 可以从剪贴板历史向 Excel 工作表拖入或粘贴单张静态图片。拖入时，图片会插在鼠标松开的位置。\n\n### 修复\n\n- 修复了从剪贴板历史拖出单张图片到 QQ、微信聊天输入框时，图片可能没有插入的问题。\n"
 }
