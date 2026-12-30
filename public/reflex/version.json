@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.91",
-  "version": "0.4.91.0",
-  "publishedAt": "2026-12-30T05:35:19Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.91/OmniTrigger-0.4.91-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.91/SHA256SUMS.txt",
-  "sha256": "e515170671dc913ce3ebe7e8881004ef189bd38e07d19087b5ec2990242856f0",
-  "size": 15720036,
-  "notes": "# Reflex 0.4.91\n\n## 从快搜直连 EaClip\n\n启用 EaClip 后，在目标窗口打开快速搜索，输入 `ea:`。第一页有文件菜单、剪贴板历史、剪贴板菜单和聚合搜索。按方向键选择后回车，或直接点击。输入 `ea:文件` 或 `ea:剪贴板` 可以缩小范围。\n\n这份列表只显示 EaClip 的 19 个内置动作。插件不可用时会提示原因，回车不会误触其他来源的同名动作。\n\n普通快搜也支持 `打开文件菜单`、`独立剪贴板`、`sqcd`（书签菜单）和 `cklb`（重开列表）。原有快捷键和轮盘保持不变。\n\n\n源码提交：469e322f11b0875bbd22ddb5c2d6dfac31e47ae1\n构建记录：https://github.com/ceastld/reflex/actions/runs/52685200490\n"
+  "release": "0.4.92",
+  "version": "0.4.92.0",
+  "publishedAt": "2026-12-30T06:27:24Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.92/OmniTrigger-0.4.92-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.92/SHA256SUMS.txt",
+  "sha256": "d69230436e6eb702101ee24308307bd859ee508bb6ee2f92e289c22fee1bbccf",
+  "size": 15755406,
+  "notes": "# Reflex 0.4.92\n\n## 只搜剪贴板历史，打开文本菜单\n\n启用 EaClip 后，在目标窗口呼出快搜或点击触发面板的筛选框，输入简写并按回车。\n\n- `ssjtb` 或 `jtbss` 打开剪贴板搜索，只查历史记录。想同时查收藏时还可以用 `jhss` 打开聚合搜索。\n- `wbcd` 打开文本菜单，选好规则后再处理。仅打开菜单不会复制或改写选中文字。自定义规则是否使用外部工具取决于规则本身。\n\n这两项可以在快搜的 `ea:` 列表里找到，也可以加入轮盘或绑定快捷键。现有轮盘和快捷键保持不变。\n\n\n源码提交：fa78717bd8221bda98ad26caee0a085e2091819b\n构建记录：https://github.com/ceastld/reflex/actions/runs/52692523554\n"
 }
