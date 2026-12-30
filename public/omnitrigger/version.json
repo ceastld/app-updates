@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.105",
-  "version": "0.4.105.0",
-  "publishedAt": "2026-12-30T19:02:34Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.105/OmniTrigger-0.4.105-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.105/SHA256SUMS.txt",
-  "sha256": "8e035eb096e926da8f3b0de54137fdcdb4d1d17910572d2a6a71300a93b973cf",
-  "size": 15769749,
-  "notes": "# Reflex 0.4.105\n\n## 切换窗口后的鼠标手势\n\n切换窗口后，如果 Windows 暂时没有返回进程名，Reflex 会在同一窗口重试。配置了排除应用时，确认身份前仍放行输入，已放行的按压不会在稍后触发动作。\n\n对于已经接管的单键全局手势，如果同一窗口在起划前才补全进程信息，轻点仍会按原规则补发点击，继续画则保留按下时的起点和等待时间。实际切换窗口仍会取消上一窗口的手势。\n\n\n源码提交：8b930f0a775f4a0ff6718f382929cac482eb5374\n构建记录：https://github.com/ceastld/reflex/actions/runs/52816432777\n"
+  "release": "0.4.106",
+  "version": "0.4.106.0",
+  "publishedAt": "2026-12-30T19:58:01Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.106/OmniTrigger-0.4.106-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.106/SHA256SUMS.txt",
+  "sha256": "d1e80daf7847abc874601e35349dcf9ee2ffa01fa3871951de05c85447800ec0",
+  "size": 15770554,
+  "notes": "# Reflex 0.4.106\n\n## 用试画的轨迹调整手势\n\n在「我的操作」打开「试画手势」，按住左键画出平时习惯的轨迹。即使没有匹配到，也可以在想调整的操作旁点「改用这笔」。核对新旧轨迹后点「确认保存」，需要时可用「撤销上次更改」恢复。\n\n只替换选中手势的轨迹，原来的鼠标键、前缀、应用范围和动作保持不变。试画不会执行动作。若与现有手势冲突，可以留在画板上重画。已有待确认方案时，试画只用于比较。\n\n\n源码提交：317505eaab502f161c27cfef29d9527b6fb2c192\n构建记录：https://github.com/ceastld/reflex/actions/runs/52825897469\n"
 }
