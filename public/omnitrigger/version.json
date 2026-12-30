@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.109",
-  "version": "0.4.109.0",
-  "publishedAt": "2026-12-30T22:43:33Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.109/OmniTrigger-0.4.109-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.109/SHA256SUMS.txt",
-  "sha256": "f0e762a695b7d24941043cf2e9b4286a71359019e5825bbf309c508e19c0db85",
-  "size": 15796749,
-  "notes": "# Reflex 0.4.109\n\n## 先在预览中摆好 Chrome 新动作\n\n在「挑选 Chrome 动作」里点带「＋」的新增动作，再点空格即可移动。点另一个新增动作会互换位置，再点原格可取消。点「恢复自动排位」会重新安排当前布局的新增动作，不改变勾选。\n\n预览会保留场景格的方向和半格偏移，场景独占的位置显示「场景」。已有动作、通用布局带入的格子和场景位置均不能被新动作替换。保存前的移动只影响预览，不运行动作。\n\n\n源码提交：c5fceea6ae4b0fa5c4f7e68c26749fb3f5f22fbb\n构建记录：https://github.com/ceastld/reflex/actions/runs/52852813653\n"
+  "release": "0.4.110",
+  "version": "0.4.110.0",
+  "publishedAt": "2026-12-30T23:32:20Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.110/OmniTrigger-0.4.110-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.110/SHA256SUMS.txt",
+  "sha256": "45a64c97ffba8210851d404bf3673221d88a5ca6b63f6f77bc6faccde0b64e73",
+  "size": 15787913,
+  "notes": "# Reflex 0.4.110\n\n## 给常用操作增加一种手势画法\n\n在「我的操作」打开「试画手势」，按住左键画一笔，选择「保留两种」，然后在目标操作旁点「添加这笔」。核对原画法和新增轨迹后确认保存。与原轨迹过于接近或与其他组合冲突时，可以在画板上重画。\n\n原手势继续生效。新手势沿用原来的鼠标键、前缀、应用范围和动作，另存为可单独编辑的绑定。撤销本次新增只移除新绑定。如果只想更新原手势，仍可选「替换原画法」。\n\n\n源码提交：df7edc37b2df953584776d3e638177240daa2eef\n构建记录：https://github.com/ceastld/reflex/actions/runs/52860583862\n"
 }
