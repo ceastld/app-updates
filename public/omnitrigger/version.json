@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.103",
-  "version": "0.4.103.0",
-  "publishedAt": "2026-12-30T17:17:17Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.103/OmniTrigger-0.4.103-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.103/SHA256SUMS.txt",
-  "sha256": "70760107ef5ecc720bcaab077ab32538cb2a73783beb84ff715f4be0fc186752",
-  "size": 15771368,
-  "notes": "# Reflex 0.4.103\n\n## 鼠标手势更容易画中\n\n画 C、V 或向左再向上的折线时，宽窄、两段长短和拐弯位置可以有些变化。已有手势自动使用新算法，无需重录。方向仍然重要，难以区分的候选会交给你选择。\n\n如果两个或三个相近的手势都发送完全相同的快捷键，确认目标窗口后只执行一次，不用再从相同的动作里选一个。各条手势仍分别保留。\n\n「我的操作」里的「试画手势」也使用同一套形状评分。可以按住左键在试画区反复练习，不会执行动作。实际触发仍按保存的鼠标键、前缀和应用范围判断。\n\n修复了同一窗口刚获得焦点时，部分已经开始的全局手势因进程信息稍晚到达而中断的问题。真正切换窗口仍会取消绘制。\n\n\n源码提交：84e07777a05b0b8428de29ee1470fafee1b43776\n构建记录：https://github.com/ceastld/reflex/actions/runs/52797049055\n"
+  "release": "0.4.104",
+  "version": "0.4.104.0",
+  "publishedAt": "2026-12-30T18:19:37Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.104/OmniTrigger-0.4.104-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.104/SHA256SUMS.txt",
+  "sha256": "33cffc26d2382328a8fa9c88f5a86ac38d2c3bc33c7d2db4bf3221d2d8ec0944",
+  "size": 15766682,
+  "notes": "# Reflex 0.4.104\n\n## 短手势保留拐角和松手位置\n\n快速向左再向上划时，采样会保留转弯前的短距离，减少长度刚够的手势因拐角被削平而漏掉的情况。手势仍需划满 32 个物理像素，普通点击的判定不变。\n\n「试画手势」和手势编辑器现在都计入画板内松开左键的位置。快速画 V 或折线时，即使最后一段只收到松手事件，也能画完这一笔。试画仍只显示结果，不执行动作。\n\n\n源码提交：38c23a77e6779dfff784314bb9f7479813d0e26b\n构建记录：https://github.com/ceastld/reflex/actions/runs/52806569558\n"
 }
