@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.97",
-  "version": "0.4.97.0",
-  "publishedAt": "2026-12-30T10:59:45Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.97/OmniTrigger-0.4.97-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.97/SHA256SUMS.txt",
-  "sha256": "7b493846c3fccb8583155bcd550052cc958a2dd710801f61b38229b34614acd8",
-  "size": 15760703,
-  "notes": "# Reflex 0.4.97\n\n## 避免专属动作失效时误开 Quicker\n\n如果你为 Chrome 配置了 EaClip 文件菜单或剪贴板，并让同一组合在其他应用运行 Quicker，EaClip 暂时不可用时，Chrome 内会阻止旧调用。现在也能识别带参数的启动器命令、直接打开 Quicker 的程序和同形鼠标手势。\n\n触发面板会标记被拦下的旧卡。即使只筛选出这张卡，直接回车也不会启动它。仍可用方向键明确选中后按回车，或点卡片手动运行。\n\n其他应用沿用原来的绑定。主动停用专属绑定后，全局动作仍按原范围生效。不会改写你的快捷键、轮盘或命令参数。\n\n\n源码提交：c42f339ee98cfbf22d1e68194dd6cd0ef8e8a8de\n构建记录：https://github.com/ceastld/reflex/actions/runs/52733271486\n"
+  "release": "0.4.98",
+  "version": "0.4.98.0",
+  "publishedAt": "2026-12-30T11:53:48Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.98/OmniTrigger-0.4.98-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.98/SHA256SUMS.txt",
+  "sha256": "ad25806a26057642f0ff584af49ce039f3e6a344252f1872df4d246a7bc89beb",
+  "size": 15766544,
+  "notes": "# Reflex 0.4.98\n\n## 快搜显示 EaClip 快捷键，可直接填入常用组合\n\n在日常配置启用 EaClip 后，打开快搜输入 `ea:`。已绑定的动作会显示组合，有多个绑定时显示总数，也会标出条件或停用状态。\n\n输入 `wjcd` 查文件菜单，或输入 `jtb` 查剪贴板。动作还没绑定时，快搜会检查文件菜单的 `CapsLock+M`、剪贴板的 `Ctrl+Shift+Q`。可用时点对应的「绑定」按钮，核对范围并点「添加触发器」后生效。\n\n想用自己的组合，仍可点「录制触发」或按 `Alt+Enter`。单按回车仍然运行动作。\n\n\n源码提交：c2620dd1f3b640424eb678c643a4d647886d3f7b\n构建记录：https://github.com/ceastld/reflex/actions/runs/52741453282\n"
 }
