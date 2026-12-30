@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.107",
-  "version": "0.4.107.0",
-  "publishedAt": "2026-12-30T20:53:46Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.107/OmniTrigger-0.4.107-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.107/SHA256SUMS.txt",
-  "sha256": "24766d9dd3084adaaff02794e3e0d0b1474031a5a032515b4da1304c66792ffe",
-  "size": 15786542,
-  "notes": "# Reflex 0.4.107\n\n## 整理只显示提示的组合\n\n如果有已启用的纯提示组合，在「我的操作」的已保存列表旁点「整理提示」，即可看到它们的快捷键、提示内容和作用范围。只有保留原设置的内置示例会预先勾选，自定义提示由你选择。\n\n点击「核对停用」查看选中的项目，确认保存后才会停用。规则和提示内容仍然保留，可以在「触发器」中重新启用，也可以通过「撤销上次更改」恢复这一批操作。\n\n\n源码提交：b58c6306f744a86e8fcfd0bf6be848aa25d7b478\n构建记录：https://github.com/ceastld/reflex/actions/runs/52835250319\n"
+  "release": "0.4.108",
+  "version": "0.4.108.0",
+  "publishedAt": "2026-12-30T21:48:04Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.108/OmniTrigger-0.4.108-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.108/SHA256SUMS.txt",
+  "sha256": "b6eb4e82ed347309a02f2f3eec1222958a09425f034a24c2d2e2cf379f6ea54a",
+  "size": 15771791,
+  "notes": "# Reflex 0.4.108\n\n## 首次配置 Chrome 轮盘时沿用通用格\n\n在「挑选 Chrome 动作」中，首次添加 Chrome 布局时可以选择「沿用通用格」。例如从快搜选了文件菜单和剪贴板后，选这一项即可保留通用布局中的原动作和场景格，再将新增动作放到空位。已有相同动作的普通格会跳过，空位不够时可以减少勾选后再保存。\n\n默认的「仅用所选」会让 Chrome 只显示所选动作。两种方式都不修改通用布局或其他应用，保存后可单独编辑 Chrome。已经配置过 Chrome 的轮盘仍只补空位。\n\n\n源码提交：48a4a4880cd5692882f0c3b82a0c52c4e46eaa95\n构建记录：https://github.com/ceastld/reflex/actions/runs/52844513463\n"
 }
