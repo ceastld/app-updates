@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.108",
-  "version": "0.4.108.0",
-  "publishedAt": "2026-12-30T21:48:04Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.108/OmniTrigger-0.4.108-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.108/SHA256SUMS.txt",
-  "sha256": "b6eb4e82ed347309a02f2f3eec1222958a09425f034a24c2d2e2cf379f6ea54a",
-  "size": 15771791,
-  "notes": "# Reflex 0.4.108\n\n## 首次配置 Chrome 轮盘时沿用通用格\n\n在「挑选 Chrome 动作」中，首次添加 Chrome 布局时可以选择「沿用通用格」。例如从快搜选了文件菜单和剪贴板后，选这一项即可保留通用布局中的原动作和场景格，再将新增动作放到空位。已有相同动作的普通格会跳过，空位不够时可以减少勾选后再保存。\n\n默认的「仅用所选」会让 Chrome 只显示所选动作。两种方式都不修改通用布局或其他应用，保存后可单独编辑 Chrome。已经配置过 Chrome 的轮盘仍只补空位。\n\n\n源码提交：48a4a4880cd5692882f0c3b82a0c52c4e46eaa95\n构建记录：https://github.com/ceastld/reflex/actions/runs/52844513463\n"
+  "release": "0.4.109",
+  "version": "0.4.109.0",
+  "publishedAt": "2026-12-30T22:43:33Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.109/OmniTrigger-0.4.109-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.109/SHA256SUMS.txt",
+  "sha256": "f0e762a695b7d24941043cf2e9b4286a71359019e5825bbf309c508e19c0db85",
+  "size": 15796749,
+  "notes": "# Reflex 0.4.109\n\n## 先在预览中摆好 Chrome 新动作\n\n在「挑选 Chrome 动作」里点带「＋」的新增动作，再点空格即可移动。点另一个新增动作会互换位置，再点原格可取消。点「恢复自动排位」会重新安排当前布局的新增动作，不改变勾选。\n\n预览会保留场景格的方向和半格偏移，场景独占的位置显示「场景」。已有动作、通用布局带入的格子和场景位置均不能被新动作替换。保存前的移动只影响预览，不运行动作。\n\n\n源码提交：c5fceea6ae4b0fa5c4f7e68c26749fb3f5f22fbb\n构建记录：https://github.com/ceastld/reflex/actions/runs/52852813653\n"
 }
