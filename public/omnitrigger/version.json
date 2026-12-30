@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.100",
-  "version": "0.4.100.0",
-  "publishedAt": "2026-12-30T13:58:36Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.100/OmniTrigger-0.4.100-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.100/SHA256SUMS.txt",
-  "sha256": "038583d70fdc1fc5beb8c81573bb0695605244018a6b6007862b3e06a77ad34a",
-  "size": 15765201,
-  "notes": "# Reflex 0.4.100\n\n## 从快搜给 Chrome 轮盘添加 EaClip 动作\n\n在快搜输入 `ea:`，用方向键选中文件菜单、剪贴板等支持的动作，点击顶部的「配 Chrome 轮盘」。选一个轮盘，预览位置后再保存。直接输入 `wjcd` 或 `jtb` 也能看到这个按钮。\n\n一次添加多项可以输入 `Chrome轮盘: wjcd jtb sqcd sssc xjbj`，预选文件菜单、剪贴板、书签菜单、搜索收藏和新建笔记。第一个动作所在的分组会排到最前。进入预览不会运行动作或更改快捷键。\n\n选择器还增加了打开收藏、收藏选中网址和手动收藏网址。书签菜单需要浏览器连接器和书签权限。新布局可以一次选齐 26 项。已有布局仅使用空位，保留原动作、场景和分区。放不下时可减少勾选或选择独立新轮盘。\n\n\n源码提交：f40d9b99f728afa63736d4943f2120cfd6f2668d\n构建记录：https://github.com/ceastld/reflex/actions/runs/52761591274\n"
+  "release": "0.4.101",
+  "version": "0.4.101.0",
+  "publishedAt": "2026-12-30T15:09:20Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.101/OmniTrigger-0.4.101-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.101/SHA256SUMS.txt",
+  "sha256": "99fea1219f843aa0ac6a54426e5d7af5663894abf096a1f944c8520b64656ba1",
+  "size": 15771222,
+  "notes": "# Reflex 0.4.101\n\n## 在面板的 EaClip 页直接打开文件菜单和剪贴板\n\n打开触发面板，点「EaClip」即可浏览 18 个直连动作。未筛选时，原有 1–9 号工具的位置和按键不变。下方新增文件菜单、剪贴板历史开关、打开剪贴板历史、剪贴板菜单、搜索剪贴板、窗口菜单、文本菜单、收藏选中网址和手动收藏网址。\n\n点击筛选框，输入 `wjcd` 后回车打开文件菜单。输入 `jtb` 开关剪贴板历史，`dkjtb` 保持历史打开，`jtbcd` 打开双栏菜单，`ssjtb` 只搜索剪贴板。也可以先输入完整简写再点「EaClip」，面板会保留匹配的查询。\n\n在 EaClip 页输入完整名称或简写时，匹配的动作排在首位。输入部分名称时，用方向键或点击选择。工具不可用时不会转去执行普通页的同名动作。两个网址收藏入口都需要核对后再保存。\n\n在普通页输入完整的 EaClip 动作名或简写时，指向 Quicker 启动器的同名旧卡即使带有多个参数，也需要明确选中才能运行。\n\n\n源码提交：364d6a0975268aade461fcc205d125fe6a4de0b6\n构建记录：https://github.com/ceastld/reflex/actions/runs/52774050170\n"
 }
