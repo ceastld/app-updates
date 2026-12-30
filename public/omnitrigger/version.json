@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.104",
-  "version": "0.4.104.0",
-  "publishedAt": "2026-12-30T18:19:37Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.104/OmniTrigger-0.4.104-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.104/SHA256SUMS.txt",
-  "sha256": "33cffc26d2382328a8fa9c88f5a86ac38d2c3bc33c7d2db4bf3221d2d8ec0944",
-  "size": 15766682,
-  "notes": "# Reflex 0.4.104\n\n## 短手势保留拐角和松手位置\n\n快速向左再向上划时，采样会保留转弯前的短距离，减少长度刚够的手势因拐角被削平而漏掉的情况。手势仍需划满 32 个物理像素，普通点击的判定不变。\n\n「试画手势」和手势编辑器现在都计入画板内松开左键的位置。快速画 V 或折线时，即使最后一段只收到松手事件，也能画完这一笔。试画仍只显示结果，不执行动作。\n\n\n源码提交：38c23a77e6779dfff784314bb9f7479813d0e26b\n构建记录：https://github.com/ceastld/reflex/actions/runs/52806569558\n"
+  "release": "0.4.105",
+  "version": "0.4.105.0",
+  "publishedAt": "2026-12-30T19:02:34Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.105/OmniTrigger-0.4.105-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.105/SHA256SUMS.txt",
+  "sha256": "8e035eb096e926da8f3b0de54137fdcdb4d1d17910572d2a6a71300a93b973cf",
+  "size": 15769749,
+  "notes": "# Reflex 0.4.105\n\n## 切换窗口后的鼠标手势\n\n切换窗口后，如果 Windows 暂时没有返回进程名，Reflex 会在同一窗口重试。配置了排除应用时，确认身份前仍放行输入，已放行的按压不会在稍后触发动作。\n\n对于已经接管的单键全局手势，如果同一窗口在起划前才补全进程信息，轻点仍会按原规则补发点击，继续画则保留按下时的起点和等待时间。实际切换窗口仍会取消上一窗口的手势。\n\n\n源码提交：8b930f0a775f4a0ff6718f382929cac482eb5374\n构建记录：https://github.com/ceastld/reflex/actions/runs/52816432777\n"
 }
