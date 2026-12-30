@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.89",
-  "version": "0.4.89.0",
-  "publishedAt": "2026-12-30T01:42:52Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.89/OmniTrigger-0.4.89-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.89/SHA256SUMS.txt",
-  "sha256": "85c51f0acd6339beaccb96febe8f56ec7551a6fcc4a6d5e0e7cd8563b2b7d120",
-  "size": 15724495,
-  "notes": "# Reflex 0.4.89\n\n## 直接打开 EaClip 文件菜单和剪贴板历史\n\n在「扩展 → EaClip 剪贴板与收藏」启用后，可直接点「打开文件菜单」或「打开历史」。在动作库搜索这两项也能直接使用。带「绑定」字样的按钮只准备快捷键草稿。\n\n- 从 Reflex 主窗口打开文件菜单时不读取选区。需要带上选中文件时，在资源管理器或桌面用轮盘、快捷键或触发面板。提交前切走窗口会取消本次请求。\n- 日常档的「打开历史」会请求显示历史，已经打开时不会收起。需要 EaClip 0.34.13 或更新的 GPUI 版。原有「切换剪贴板历史」快捷键的行为不变。\n- 有新版时，可在检查更新的位置选择「更新并重启」。打开历史不会触发更新。\n\n\n源码提交：1dbd318baaa3924922d35a15cb9f3042850e93ec\n构建记录：https://github.com/ceastld/reflex/actions/runs/52654554184\n"
+  "release": "0.4.90",
+  "version": "0.4.90.0",
+  "publishedAt": "2026-12-30T02:36:46Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.90/OmniTrigger-0.4.90-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.90/SHA256SUMS.txt",
+  "sha256": "ccd7e8b28e35fdd617214aa25b1ee36d3a7c8b5b99571e6551035bcbfe11374c",
+  "size": 15722674,
+  "notes": "# Reflex 0.4.90\n\n## 直接打开剪贴板菜单和窗口菜单\n\n在日常配置中启用 EaClip。打开快速搜索，或在触发面板的普通动作页点筛选框，输入下面的缩写或完整名称后按回车。\n\n- `jtbcd` 打开「剪贴板菜单」，左侧浏览历史，右侧看预览。\n- `ckcd` 打开「窗口菜单」，从列表选择要切换或管理的窗口。\n\n两个动作直接请求指定分类，不需要浏览器连接器。在动作库可以点「打开菜单」或设置自己的快捷键，也可以把动作加到轮盘。现有绑定和轮盘保持不变。\n\n提交前会再次检查原窗口。Reflex 不读取剪贴板记录或选区。从 Reflex 主窗口打开剪贴板历史时，也会把已核对的窗口传给 EaClip。\n\n\n源码提交：28cd582c17db51df6d0c64f5b5b612b2a91f1a8f\n构建记录：https://github.com/ceastld/reflex/actions/runs/52662157689\n"
 }
