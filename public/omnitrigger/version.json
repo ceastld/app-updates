@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.106",
-  "version": "0.4.106.0",
-  "publishedAt": "2026-12-30T19:58:01Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.106/OmniTrigger-0.4.106-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.106/SHA256SUMS.txt",
-  "sha256": "d1e80daf7847abc874601e35349dcf9ee2ffa01fa3871951de05c85447800ec0",
-  "size": 15770554,
-  "notes": "# Reflex 0.4.106\n\n## 用试画的轨迹调整手势\n\n在「我的操作」打开「试画手势」，按住左键画出平时习惯的轨迹。即使没有匹配到，也可以在想调整的操作旁点「改用这笔」。核对新旧轨迹后点「确认保存」，需要时可用「撤销上次更改」恢复。\n\n只替换选中手势的轨迹，原来的鼠标键、前缀、应用范围和动作保持不变。试画不会执行动作。若与现有手势冲突，可以留在画板上重画。已有待确认方案时，试画只用于比较。\n\n\n源码提交：317505eaab502f161c27cfef29d9527b6fb2c192\n构建记录：https://github.com/ceastld/reflex/actions/runs/52825897469\n"
+  "release": "0.4.107",
+  "version": "0.4.107.0",
+  "publishedAt": "2026-12-30T20:53:46Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.107/OmniTrigger-0.4.107-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.107/SHA256SUMS.txt",
+  "sha256": "24766d9dd3084adaaff02794e3e0d0b1474031a5a032515b4da1304c66792ffe",
+  "size": 15786542,
+  "notes": "# Reflex 0.4.107\n\n## 整理只显示提示的组合\n\n如果有已启用的纯提示组合，在「我的操作」的已保存列表旁点「整理提示」，即可看到它们的快捷键、提示内容和作用范围。只有保留原设置的内置示例会预先勾选，自定义提示由你选择。\n\n点击「核对停用」查看选中的项目，确认保存后才会停用。规则和提示内容仍然保留，可以在「触发器」中重新启用，也可以通过「撤销上次更改」恢复这一批操作。\n\n\n源码提交：b58c6306f744a86e8fcfd0bf6be848aa25d7b478\n构建记录：https://github.com/ceastld/reflex/actions/runs/52835250319\n"
 }
