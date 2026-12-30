@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.94",
-  "version": "0.4.94.0",
-  "publishedAt": "2026-12-30T08:34:52Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.94/OmniTrigger-0.4.94-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.94/SHA256SUMS.txt",
-  "sha256": "b39c7793d03512319c0b375291188689b107d645174ecc8418147321bf4d2680",
-  "size": 15728800,
-  "notes": "# Reflex 0.4.94\n\n## 从快搜给 EaClip 动作录制快捷键\n\n在日常配置中启用 EaClip 后，打开快搜，输入 `wjcd` 找到文件菜单，或输入 `ea:` 浏览直连动作。\n\n1. 点动作旁的「录制触发」，也可以选中后按 `Alt+Enter`。直接回车仍是运行动作。\n2. 在主窗口按下想用的键盘或鼠标组合，全部松开后核对草稿。按 `Esc` 可以取消录制。\n3. 检查冲突和生效范围，确认后点「添加触发器」。\n\n录制不会执行动作，也不会覆盖已有快捷键。若有尚未保存的触发器修改，请先处理完再录制。\n\n\n源码提交：26ea7916b09d661b751da3ea36478a5956f0cf41\n构建记录：https://github.com/ceastld/reflex/actions/runs/52710883447\n"
+  "release": "0.4.95",
+  "version": "0.4.95.0",
+  "publishedAt": "2026-12-30T09:28:42Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.95/OmniTrigger-0.4.95-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.95/SHA256SUMS.txt",
+  "sha256": "246be892d0b52a7c4f44f860cc07609b44407618e290a337e9b38024d4662fa4",
+  "size": 15754763,
+  "notes": "# Reflex 0.4.95\n\n## 从快搜配置 Chrome 轮盘\n\n打开快搜，输入 `Chrome轮盘`，选中要配置的轮盘并按回车。可以预览已有布局、查看呼出组合，再勾选动作。轮盘页的通用布局也能直接点「挑选 Chrome 动作」。\n\n如果只想加文件菜单和剪贴板，可以输入 `Chrome轮盘: 文件菜单 剪贴板` 或 `Chrome轮盘: wjcd jtb`。选择器只预选缺少的动作，保存前可以调整或取消。\n\n在日常配置启用 EaClip 后，「EaClip 常用」可选文件菜单、剪贴板、打开剪贴板、剪贴板菜单、搜索剪贴板、聚合搜索、窗口菜单和文本菜单。这些动作都由 Reflex 直接调用 EaClip。「剪贴板」可切换历史窗口的显示和收起，「打开剪贴板」只负责展开窗口。\n\n已有布局只补空位，原动作和场景格保留。新建独立轮盘后需要另设呼出组合。\n\n\n源码提交：d9789ef936f63bbffcbd65e02f438c651ebcaac3\n构建记录：https://github.com/ceastld/reflex/actions/runs/52719310601\n"
 }
