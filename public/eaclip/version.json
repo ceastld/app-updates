@@ -1,11 +1,11 @@
 {
   "product": "eaclip",
-  "release": "0.34.18",
-  "version": "0.34.18.0",
-  "publishedAt": "2026-12-30T09:33:08Z",
-  "downloadUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.34.18/eaclip-0.34.18-windows-x64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.34.18/eaclip-0.34.18-windows-x64.SHA256SUMS.txt",
-  "sha256": "6cb26aefe65b696d0984e77f6a873f5206ef4572efe4bbd06b338b98fd679601",
-  "size": 30002621,
-  "notes": "<table>\n<thead><tr><th>下载</th><th>Windows x64</th></tr></thead>\n<tbody>\n<tr><td>安装版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.34.18/eaclip-0.34.18-windows-x64-setup.exe\">eaclip-0.34.18-windows-x64-setup.exe</a></td></tr>\n<tr><td>便携版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.34.18/eaclip-0.34.18-windows-x64.zip\">eaclip-0.34.18-windows-x64.zip</a></td></tr>\n</tbody>\n</table>\n<p>(2026-12-30)</p>\n\n### 新增\n\n- 只用剪贴板时，可以在工作台顶部或首次使用引导里关闭「截图与录屏」。截图、录屏、贴图和图库入口会一起隐藏，相关快捷键也会释放。重新开启后，原有图库和快捷键设置仍会保留。\n- 在「设置 → 数据管理 → 剪贴板历史备份与导入」中，可以把历史记录备份到本机。导入前可预览，确认后只追加新记录，跳过重复项。备份未加密，文件类记录只保存路径，请妥善保管备份和原文件。\n\n### 改进\n\n- 剪贴板顶部移除了截图按钮，给分类标签留出更多空间。点底部的齿轮打开工作台，或右键单击托盘图标，仍可选择「区域截图」。已开启截图的老用户升级后首次打开剪贴板历史时会看到一次提示。\n- 可以从剪贴板历史向 Excel 工作表拖入或粘贴单张静态图片。拖入时，图片会插在鼠标松开的位置。\n\n### 修复\n\n- 修复了从剪贴板历史拖出单张图片到 QQ、微信聊天输入框时，图片可能没有插入的问题。\n"
+  "release": "0.34.19",
+  "version": "0.34.19.0",
+  "publishedAt": "2026-12-30T16:47:43Z",
+  "downloadUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.34.19/eaclip-0.34.19-windows-x64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/eaclip/releases/download/rust-v0.34.19/eaclip-0.34.19-windows-x64.SHA256SUMS.txt",
+  "sha256": "9e109a19284953f83a5fd6d522217d02289f6da2cf6a161455f3a0d69911fd98",
+  "size": 30014527,
+  "notes": "<table>\n<thead><tr><th>下载</th><th>Windows x64</th></tr></thead>\n<tbody>\n<tr><td>安装版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.34.19/eaclip-0.34.19-windows-x64-setup.exe\">eaclip-0.34.19-windows-x64-setup.exe</a></td></tr>\n<tr><td>便携版</td><td><a href=\"https://github.com/ceastld/eaclip/releases/download/rust-v0.34.19/eaclip-0.34.19-windows-x64.zip\">eaclip-0.34.19-windows-x64.zip</a></td></tr>\n</tbody>\n</table>\n<p>(2026-12-31)</p>\n\n### 改进\n\n- 首次使用引导把「截图与录屏」和「开机自启」并排放在主题下方，缩短了说明。小窗口下也能看全前两步的选项。\n- 通过 Quicker 全新安装时，EaClip 默认隐藏托盘图标，直接运行 Quicker 动作就能打开剪贴板。需要图标时，可在引导第二步「打开与隐藏」中开启「显示托盘图标」，也可以点剪贴板底部的齿轮，在工作台的「托盘与关闭」中开启。\n- 独立安装版和便携版首次使用时仍默认显示托盘图标。升级会保留原有选择。\n\n### 修复\n\n- 预览 YAML、INI 等配置文件时，不再把 `\"任务 #1\"` 这类带引号的值中的井号及后续文字误标为注释。\n"
 }
