@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.93",
-  "version": "0.4.93.0",
-  "publishedAt": "2026-12-30T07:33:24Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.93/OmniTrigger-0.4.93-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.93/SHA256SUMS.txt",
-  "sha256": "b97e3f11e04ba490c556376957f03aa104be1fa2d50f0d1ea4aa2e7d6e4b7e36",
-  "size": 15737838,
-  "notes": "# Reflex 0.4.93\n\n## 在触发面板直达文件菜单和剪贴板\n\n启用 EaClip 后，在触发面板的筛选框输入下列任一关键词并按回车，和快搜一样直达常用功能。\n\n| 功能 | 中文 | 拼音 | 简写 |\n| --- | --- | --- | --- |\n| 打开文件菜单 | 文件菜单、打开文件菜单 | `wenjiancaidan` | `wjcd` |\n| 切换剪贴板历史 | 剪贴板、独立剪贴板 | `jiantieban` | `jtb` |\n\n即使有同名的 Quicker 旧动作，回车也不会自动运行它。想使用旧动作时仍可手动点选。现有快捷键和轮盘配置保持不变。\n\n\n源码提交：f307a7e0be73df2a53d672da5e48b72e2720abdb\n构建记录：https://github.com/ceastld/reflex/actions/runs/52701170778\n"
+  "release": "0.4.94",
+  "version": "0.4.94.0",
+  "publishedAt": "2026-12-30T08:34:52Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.94/OmniTrigger-0.4.94-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.94/SHA256SUMS.txt",
+  "sha256": "b39c7793d03512319c0b375291188689b107d645174ecc8418147321bf4d2680",
+  "size": 15728800,
+  "notes": "# Reflex 0.4.94\n\n## 从快搜给 EaClip 动作录制快捷键\n\n在日常配置中启用 EaClip 后，打开快搜，输入 `wjcd` 找到文件菜单，或输入 `ea:` 浏览直连动作。\n\n1. 点动作旁的「录制触发」，也可以选中后按 `Alt+Enter`。直接回车仍是运行动作。\n2. 在主窗口按下想用的键盘或鼠标组合，全部松开后核对草稿。按 `Esc` 可以取消录制。\n3. 检查冲突和生效范围，确认后点「添加触发器」。\n\n录制不会执行动作，也不会覆盖已有快捷键。若有尚未保存的触发器修改，请先处理完再录制。\n\n\n源码提交：26ea7916b09d661b751da3ea36478a5956f0cf41\n构建记录：https://github.com/ceastld/reflex/actions/runs/52710883447\n"
 }
