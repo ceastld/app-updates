@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.96",
-  "version": "0.4.96.0",
-  "publishedAt": "2026-12-30T10:08:04Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.96/OmniTrigger-0.4.96-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.96/SHA256SUMS.txt",
-  "sha256": "25c9b5e4c7a9f027800c2dd41fdc46473d670d242f3b5f682c3b2663964285e1",
-  "size": 15757669,
-  "notes": "# Reflex 0.4.96\n\n## 旧轮盘也能直连文件菜单和剪贴板\n\n启用 EaClip 和「轮盘停用 Quicker」后，原来按格数均分的轮盘也能直接打开文件菜单、切换剪贴板历史。通用布局和应用专属布局都保留原格顺序、点击位置和快拖方向，无需重新排格。\n\n只在旧调用的用途明确时才会自动接管。同一编号还用于手填命令、带额外参数的调用或其他用途时，该入口会保持拦截。已保存的轮盘和快捷键不会被改写。\n\n\n源码提交：59b48380a831268421ed2b34aa6387c21544d890\n构建记录：https://github.com/ceastld/reflex/actions/runs/52725034482\n"
+  "release": "0.4.97",
+  "version": "0.4.97.0",
+  "publishedAt": "2026-12-30T10:59:45Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.97/OmniTrigger-0.4.97-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.97/SHA256SUMS.txt",
+  "sha256": "7b493846c3fccb8583155bcd550052cc958a2dd710801f61b38229b34614acd8",
+  "size": 15760703,
+  "notes": "# Reflex 0.4.97\n\n## 避免专属动作失效时误开 Quicker\n\n如果你为 Chrome 配置了 EaClip 文件菜单或剪贴板，并让同一组合在其他应用运行 Quicker，EaClip 暂时不可用时，Chrome 内会阻止旧调用。现在也能识别带参数的启动器命令、直接打开 Quicker 的程序和同形鼠标手势。\n\n触发面板会标记被拦下的旧卡。即使只筛选出这张卡，直接回车也不会启动它。仍可用方向键明确选中后按回车，或点卡片手动运行。\n\n其他应用沿用原来的绑定。主动停用专属绑定后，全局动作仍按原范围生效。不会改写你的快捷键、轮盘或命令参数。\n\n\n源码提交：c42f339ee98cfbf22d1e68194dd6cd0ef8e8a8de\n构建记录：https://github.com/ceastld/reflex/actions/runs/52733271486\n"
 }
