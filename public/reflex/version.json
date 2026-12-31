@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.121",
-  "version": "0.4.121.0",
-  "publishedAt": "2026-12-31T11:30:07Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.121/OmniTrigger-0.4.121-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.121/SHA256SUMS.txt",
-  "sha256": "ab93a3521b49b1f537f5b31165a9709c6ec95c7d68380d6030b8325678c10785",
-  "size": 15839705,
-  "notes": "# Reflex 0.4.121\n\n## V 的尖点偏左或偏右时更容易命中\n\n用 V 触发粘贴时，左右两笔长短不一也能识别。整笔没有命中、也没有起笔或松手偏移需要处理时，Reflex 会再检查两边的斜度、转向和尖点位置。试画中通过这次复核的笔迹会标明「已识别偏斜尖角」。\n\n已经命中的手势和已有的候选选择保持原样。无需重录，已保存的手势、快捷键和应用范围都不会改变。\n\n\n源码提交：2c04932cac1e52685a1bdaf8f05a4d89d0c14d17\n构建记录：https://github.com/ceastld/reflex/actions/runs/52954159757\n"
+  "release": "0.4.122",
+  "version": "0.4.122.0",
+  "publishedAt": "2026-12-31T13:24:19Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.122/OmniTrigger-0.4.122-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.122/SHA256SUMS.txt",
+  "sha256": "88f730cee1b11ff01db4b7a17fc7559aaaa78472b9cb8b4d700ca18734d3ceed",
+  "size": 15838615,
+  "notes": "# Reflex 0.4.122\n\n## 先左后上的退格手势，第一段划短了也能识别\n\n录制时横段较长，快速划动时可能刚往左挪一小段就向上转。整笔没有匹配到任何操作时，Reflex 会复核这种提前转弯的直角手势。两段的方向和顺序都要与已保存的手势一致。试画中通过这次复核的笔迹会显示「已识别较短的第一段」。\n\n已有的命中和候选选择保持不变。无需重新录制，最短轨迹仍为 32 个物理像素。\n\n\n源码提交：ab26a83b9b0bc99a974ca8a52a1f89480746ae48\n构建记录：https://github.com/ceastld/reflex/actions/runs/52962811518\n"
 }
