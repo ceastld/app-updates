@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.118",
-  "version": "0.4.118.0",
-  "publishedAt": "2026-12-31T08:15:05Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.118/OmniTrigger-0.4.118-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.118/SHA256SUMS.txt",
-  "sha256": "81998dbfb79042698ad97c29f3874b93749c3b8d15209be549a318136a382b80",
-  "size": 15807212,
-  "notes": "# Reflex 0.4.118\n\n## 手写 C 的开口可以小一些\n\n画 C 时把两端稍微往里收，或比原来画得宽一些，过去有时会漏判。现在会按轨迹自身的宽高检查开口。方向一致、仍有明显开口的弧线可以匹配原手势。\n\n如果手势接近闭合，起笔和松手纠偏都会保留整笔，避免把小圆误认成 C。圆和 C 仍可分别绑定。试画时若能找到对应的参考图，会提示起点和终点是否靠得太近或开口偏大。\n\n\n源码提交：cbfdfa0fba096227a1758940271f3db647c57657\n构建记录：https://github.com/ceastld/reflex/actions/runs/52927234800\n"
+  "release": "0.4.119",
+  "version": "0.4.119.0",
+  "publishedAt": "2026-12-31T09:15:39Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.119/OmniTrigger-0.4.119-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.119/SHA256SUMS.txt",
+  "sha256": "ecaf3886945d3f419ef7cf02b83b847c40fa76c2711a57a5c60cbce971f97aba",
+  "size": 15833187,
+  "notes": "# Reflex 0.4.119\n\n## 连续练习同一个手势\n\n在「我的操作」打开「试画手势」，点目标操作旁的「练习」。按住左键在画板里连续试画，上方显示参考画法、本轮命中次数和命中率。待确认的方案也可以练习，只比较方案中启用的画法。\n\n同一快捷键的多种画法只要按键和时序完全一致，都可以命中目标，一笔最多计一次。画成其他操作、轨迹太短或仍需选择都计为未命中。移出画板松手取消本次试画。\n\n「重练」和切换目标会清零。回到「自由试画」可保留最后一笔，用来调整已保存的画法。练习只比较形状，不检查应用范围或执行动作，成绩随本轮结束清除。\n\n\n源码提交：df85def55db4406e35c6999e9f7cd97d292c6f1a\n构建记录：https://github.com/ceastld/reflex/actions/runs/52935184373\n"
 }
