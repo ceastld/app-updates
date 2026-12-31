@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.122",
-  "version": "0.4.122.0",
-  "publishedAt": "2026-12-31T13:24:19Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.122/OmniTrigger-0.4.122-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.122/SHA256SUMS.txt",
-  "sha256": "88f730cee1b11ff01db4b7a17fc7559aaaa78472b9cb8b4d700ca18734d3ceed",
-  "size": 15838615,
-  "notes": "# Reflex 0.4.122\n\n## 先左后上的退格手势，第一段划短了也能识别\n\n录制时横段较长，快速划动时可能刚往左挪一小段就向上转。整笔没有匹配到任何操作时，Reflex 会复核这种提前转弯的直角手势。两段的方向和顺序都要与已保存的手势一致。试画中通过这次复核的笔迹会显示「已识别较短的第一段」。\n\n已有的命中和候选选择保持不变。无需重新录制，最短轨迹仍为 32 个物理像素。\n\n\n源码提交：ab26a83b9b0bc99a974ca8a52a1f89480746ae48\n构建记录：https://github.com/ceastld/reflex/actions/runs/52962811518\n"
+  "release": "0.4.123",
+  "version": "0.4.123.0",
+  "publishedAt": "2026-12-31T14:21:49Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.123/OmniTrigger-0.4.123-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.123/SHA256SUMS.txt",
+  "sha256": "c77217cc3304958cc6846b768e3e75a51c69a14fa975230e7b114870a7e2d264",
+  "size": 15838578,
+  "notes": "# Reflex 0.4.123\n\n## 快速划小 V 时更容易保留尖点\n\n用小 V 粘贴时，如果鼠标在转角前连续上报几次小幅移动，原先的采样可能跳过尖点，把足够长的手势判为「轨迹太短」。现在 Reflex 会在这种情况下复核鼠标实际经过的尖点，检查两边的方向和长度。试画和日常触发使用同一规则。\n\n最短轨迹仍为 32 个物理像素。复核时只计算从起点到尖点、再到松手位置的距离，不累计来回抖动。已达标的轨迹沿用原形状，无需重录。\n\n\n源码提交：95c230b9185e960141756dee30fcd2c37fcd93f4\n构建记录：https://github.com/ceastld/reflex/actions/runs/52977938458\n"
 }
