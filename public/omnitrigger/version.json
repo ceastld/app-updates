@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.129",
-  "version": "0.4.129.0",
-  "publishedAt": "2026-12-31T20:51:58Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.129/OmniTrigger-0.4.129-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.129/SHA256SUMS.txt",
-  "sha256": "cd9dd91f54794e860fa988d284fff3414bef3dafaab3e0469bfa3a65a7028247",
-  "size": 15846330,
-  "notes": "# Reflex 0.4.129\n\n## 减少中途折返引起的误触\n\n画 V 或 C 时，中途明显往回划再继续，更容易和普通粘贴、复制手势区分开。小手势里的轻微抖动会结合实际画幅复核，已经绑定的折返画法仍然优先。\n\n试画会提示多了或少了折返。如果同一个快捷键有几种画法，最接近的一种已经指出折返不符，练习不会再因为另一种画法的分数接近就推荐添加这笔。仍可手动添加并确认。\n\n\n源码提交：3e959971a753dbe145e17b009db14fdfecb3ea50\n构建记录：https://github.com/ceastld/reflex/actions/runs/53033957981\n"
+  "release": "0.4.130",
+  "version": "0.4.130.0",
+  "publishedAt": "2026-12-31T21:52:15Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.130/OmniTrigger-0.4.130-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.130/SHA256SUMS.txt",
+  "sha256": "161683d1c73c15ab7a304a1778e78cc106387c54640e7c6fb0c3cbeed91798bb",
+  "size": 15849271,
+  "notes": "# Reflex 0.4.130\n\n## 小手势更能容忍连续抖动\n\n按住中键快速画小幅的 C、V 或退格手势时，如果笔迹中有多处轻微来回抖动，程序会尝试减轻抖动的影响，再与已保存的画法比较。原来已经命中的手势仍然优先。\n\n试画时会提示哪些笔迹经过了降噪。手动添加或修改手势仍使用原始画法。无需重新录制。\n\n\n源码提交：cca9d2777ddffa77932ee60e9a87ad97afce81cf\n构建记录：https://github.com/ceastld/reflex/actions/runs/53042205096\n"
 }
