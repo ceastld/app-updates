@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.123",
-  "version": "0.4.123.0",
-  "publishedAt": "2026-12-31T14:21:49Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.123/OmniTrigger-0.4.123-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.123/SHA256SUMS.txt",
-  "sha256": "c77217cc3304958cc6846b768e3e75a51c69a14fa975230e7b114870a7e2d264",
-  "size": 15838578,
-  "notes": "# Reflex 0.4.123\n\n## 快速划小 V 时更容易保留尖点\n\n用小 V 粘贴时，如果鼠标在转角前连续上报几次小幅移动，原先的采样可能跳过尖点，把足够长的手势判为「轨迹太短」。现在 Reflex 会在这种情况下复核鼠标实际经过的尖点，检查两边的方向和长度。试画和日常触发使用同一规则。\n\n最短轨迹仍为 32 个物理像素。复核时只计算从起点到尖点、再到松手位置的距离，不累计来回抖动。已达标的轨迹沿用原形状，无需重录。\n\n\n源码提交：95c230b9185e960141756dee30fcd2c37fcd93f4\n构建记录：https://github.com/ceastld/reflex/actions/runs/52977938458\n"
+  "release": "0.4.124",
+  "version": "0.4.124.0",
+  "publishedAt": "2026-12-31T15:24:18Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.124/OmniTrigger-0.4.124-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.124/SHA256SUMS.txt",
+  "sha256": "e4e028f3523895b24c1692361c79ce50f3e7d87250b9c0e9410e88ff1eed0c97",
+  "size": 15844560,
+  "notes": "# Reflex 0.4.124\n\n## 快速画 C 时，起点和终点错开也能识别\n\n用 C 复制时，快速划动可能只留下几个采样点，两端也不一定对齐。整笔没有候选且无需处理起笔或松手偏移时，Reflex 会检查开口和转弯方向，再临时对齐弧线两端复核。试画中通过这次复核的笔迹会显示「已对齐弧线两端」。\n\n已经命中的手势和原有候选保持不变。录制、保存和判重仍使用原始画法，无需重录。\n\n\n源码提交：632adf6f218574f86bbde7ab9cf7273500d6a108\n构建记录：https://github.com/ceastld/reflex/actions/runs/52987080571\n"
 }
