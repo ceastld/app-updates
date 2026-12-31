@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.127",
-  "version": "0.4.127.0",
-  "publishedAt": "2026-12-31T18:56:41Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.127/OmniTrigger-0.4.127-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.127/SHA256SUMS.txt",
-  "sha256": "6a01006ff6b3af181276930ca1e4f64a3f2b8805c197f63aec1f016be90b38ef",
-  "size": 15841796,
-  "notes": "# Reflex 0.4.127\n\n## 退格手势支持较短的上挑\n\n按住中键向左划，再向上挑，第二段画得短一些也能识别。比如左划 120 个物理像素后，上挑 16 至 20 个物理像素。只有整笔没有匹配时才会复核这个直角，已经匹配的直线和其他画法仍然优先。无需重新录制。\n\n## 试画会检查起笔\n\n起笔太慢或画得太小时，试画会提示怎样调整。明确命中的小 C 仍算成功。练习时，因起笔失败而漏掉的笔迹计为未命中，也不会用来推荐新画法。试画只在画板里检查起笔和形状，不执行动作。\n\n\n源码提交：46bb81d88e5f5d18a9651cdf02766c1dada71ac3\n构建记录：https://github.com/ceastld/reflex/actions/runs/53018436056\n"
+  "release": "0.4.128",
+  "version": "0.4.128.0",
+  "publishedAt": "2026-12-31T19:53:47Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.128/OmniTrigger-0.4.128-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.128/SHA256SUMS.txt",
+  "sha256": "1b4e9411dd36cc786297a8c18923e59d3ae9a62689d7aa7f733b309354160e46",
+  "size": 15848375,
+  "notes": "# Reflex 0.4.128\n\n## 手写 V 和 C 更容易识别\n\n- 画 V 粘贴时，一边较短、尖点稍偏，或尖点有小圆角，也能识别。两边都要斜着画。\n- 画 C 复制时，开口略微倾斜也能识别。请让开口保持明显，尽量别画成整圈。\n\n只有整笔没有命中时才会复核，已匹配的其他手势照常优先。「试画手势」会标出哪种笔迹经过了复核。原有绑定继续生效，无需重新录制。\n\n\n源码提交：29d629676b2fe334293161d09ac50264302240b2\n构建记录：https://github.com/ceastld/reflex/actions/runs/53026718978\n"
 }
