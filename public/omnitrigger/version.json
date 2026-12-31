@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.114",
-  "version": "0.4.114.0",
-  "publishedAt": "2026-12-31T03:04:36Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.114/OmniTrigger-0.4.114-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.114/SHA256SUMS.txt",
-  "sha256": "3c408bd0368b86a042e5665aff9261ac6e0a6861592cb5db54bf6a77303fec5a",
-  "size": 15800941,
-  "notes": "# Reflex 0.4.114\n\n## 减少多次折返误触粘贴和退格\n\n画 W 时，识别器会检查中间的折返，减少把它当成 V 的情况。先向左再向上后继续明显回折，也更容易和原来的两段手势分开。两种轨迹分别绑定动作后，仍可按各自的画法触发。\n\n短手势松手时，识别器会忽略部分不足采样间距的轻微回拉。仅当去掉回拉后仍达到 32 个物理像素的最低长度时，才会做这项处理。无需重新录制已有手势。\n\n\n源码提交：3ab2bfb454d695a9134447af6d81c8b073232c71\n构建记录：https://github.com/ceastld/reflex/actions/runs/52889066740\n"
+  "release": "0.4.115",
+  "version": "0.4.115.0",
+  "publishedAt": "2026-12-31T05:09:42Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.115/OmniTrigger-0.4.115-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.115/SHA256SUMS.txt",
+  "sha256": "0ac7702ef702f603675bd955a241cf5e0a9e3620604e82844f10f3bb10756caf",
+  "size": 15777182,
+  "notes": "# Reflex 0.4.115\n\n## 短手势松手时允许少量偏移\n\n画小 V 或先左后上的手势时，松手前突然偏移 3～4 个物理像素可能导致漏判。现在会先匹配完整轨迹，未命中时再检查能否忽略最后一小段。主体须有明显转折，且长度在 32～64 个物理像素之间。较长尾笔和连续转向仍按完整轨迹处理。\n\n试画时若采用这项修正，会提示「已忽略松手偏移」。录制和保存仍保留这段笔迹。单独绑定的短尾手势、需要选择的候选和受保护的应用专属操作优先按完整轨迹处理。\n\n\n源码提交：ad03d2bf9d0ec4ee70fb105a7c3317bbef37de59\n构建记录：https://github.com/ceastld/reflex/actions/runs/52896511440\n"
 }
