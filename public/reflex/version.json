@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.111",
-  "version": "0.4.111.0",
-  "publishedAt": "2026-12-31T00:21:37Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.111/OmniTrigger-0.4.111-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.111/SHA256SUMS.txt",
-  "sha256": "544f051da2ccb86e50478ac07398b824ffec12aecea79184688f3ae792fa1832",
-  "size": 15791986,
-  "notes": "# Reflex 0.4.111\n\n## 减少小 V 手势漏判\n\n快速画小 V 时，鼠标在转角前后多报一两个位置，可能让采样后的轨迹丢掉尖角，被当作过短。现在会在这种情况下找回实际经过的拐点，再检查长度。用 V 触发粘贴时可以直接沿用原手势，无需重新录制。\n\n最低长度仍为 32 个物理像素。原本已经足长的轨迹保持原来的采样和匹配结果。\n\n\n源码提交：40e2a1d9223e08aa16e6d03415783b5ff6b1a2fe\n构建记录：https://github.com/ceastld/reflex/actions/runs/52867340314\n"
+  "release": "0.4.112",
+  "version": "0.4.112.0",
+  "publishedAt": "2026-12-31T01:07:28Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.112/OmniTrigger-0.4.112-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.112/SHA256SUMS.txt",
+  "sha256": "a8c816a1439b33f4737108ee14ceeac79375570241cc4442cb7641e47507704c",
+  "size": 15799831,
+  "notes": "# Reflex 0.4.112\n\n## 更容易识别手写的 C 和先左后上的手势\n\n画 C 时两端长短不同、收笔稍微往上勾，或先向左再向上时横段略微倾斜，都可能导致漏判。现在遇到这类未命中的轨迹，会再核对起笔与收笔方向、弯曲程度和整笔走势。\n\n已保存的手势无需重录。复核保留方向和折返检查，单独注册的精确画法仍然优先。试画与实际触发使用相同的评分规则。\n\n\n源码提交：62933539d653d774214960750f5741dc24dc91d7\n构建记录：https://github.com/ceastld/reflex/actions/runs/52873988302\n"
 }
