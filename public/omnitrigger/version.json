@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.112",
-  "version": "0.4.112.0",
-  "publishedAt": "2026-12-31T01:07:28Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.112/OmniTrigger-0.4.112-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.112/SHA256SUMS.txt",
-  "sha256": "a8c816a1439b33f4737108ee14ceeac79375570241cc4442cb7641e47507704c",
-  "size": 15799831,
-  "notes": "# Reflex 0.4.112\n\n## 更容易识别手写的 C 和先左后上的手势\n\n画 C 时两端长短不同、收笔稍微往上勾，或先向左再向上时横段略微倾斜，都可能导致漏判。现在遇到这类未命中的轨迹，会再核对起笔与收笔方向、弯曲程度和整笔走势。\n\n已保存的手势无需重录。复核保留方向和折返检查，单独注册的精确画法仍然优先。试画与实际触发使用相同的评分规则。\n\n\n源码提交：62933539d653d774214960750f5741dc24dc91d7\n构建记录：https://github.com/ceastld/reflex/actions/runs/52873988302\n"
+  "release": "0.4.113",
+  "version": "0.4.113.0",
+  "publishedAt": "2026-12-31T02:02:03Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.113/OmniTrigger-0.4.113-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.113/SHA256SUMS.txt",
+  "sha256": "d44d5b42e058ce59b170c1f6931f7569042fb6be95f1d8023ce929d465e50f51",
+  "size": 15794235,
+  "notes": "# Reflex 0.4.113\n\n## 减少圆底 U 误触 V 手势\n\n识别手势时会检查转弯处是明显的圆弧还是尖角。画 V 时稍微带一点圆角仍能匹配，明显的半椭圆 U 和尖 V 可以分别绑定在同一个鼠标键上。横向的 C 和尖括号也会做同样的检查。\n\n现有手势无需重录。如果习惯用圆底 U 和尖 V 做同一件事，可在「我的操作 → 试画手势」画出另一种轨迹，选择「保留两种」，在原操作旁点「添加这笔」并核对保存。\n\n\n源码提交：6d2610e359663c4da0c035c588f78af87834b35f\n构建记录：https://github.com/ceastld/reflex/actions/runs/52881126479\n"
 }
