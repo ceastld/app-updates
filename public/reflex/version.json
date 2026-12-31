@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.128",
-  "version": "0.4.128.0",
-  "publishedAt": "2026-12-31T19:53:47Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.128/OmniTrigger-0.4.128-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.128/SHA256SUMS.txt",
-  "sha256": "1b4e9411dd36cc786297a8c18923e59d3ae9a62689d7aa7f733b309354160e46",
-  "size": 15848375,
-  "notes": "# Reflex 0.4.128\n\n## 手写 V 和 C 更容易识别\n\n- 画 V 粘贴时，一边较短、尖点稍偏，或尖点有小圆角，也能识别。两边都要斜着画。\n- 画 C 复制时，开口略微倾斜也能识别。请让开口保持明显，尽量别画成整圈。\n\n只有整笔没有命中时才会复核，已匹配的其他手势照常优先。「试画手势」会标出哪种笔迹经过了复核。原有绑定继续生效，无需重新录制。\n\n\n源码提交：29d629676b2fe334293161d09ac50264302240b2\n构建记录：https://github.com/ceastld/reflex/actions/runs/53026718978\n"
+  "release": "0.4.129",
+  "version": "0.4.129.0",
+  "publishedAt": "2026-12-31T20:51:58Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.129/OmniTrigger-0.4.129-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.129/SHA256SUMS.txt",
+  "sha256": "cd9dd91f54794e860fa988d284fff3414bef3dafaab3e0469bfa3a65a7028247",
+  "size": 15846330,
+  "notes": "# Reflex 0.4.129\n\n## 减少中途折返引起的误触\n\n画 V 或 C 时，中途明显往回划再继续，更容易和普通粘贴、复制手势区分开。小手势里的轻微抖动会结合实际画幅复核，已经绑定的折返画法仍然优先。\n\n试画会提示多了或少了折返。如果同一个快捷键有几种画法，最接近的一种已经指出折返不符，练习不会再因为另一种画法的分数接近就推荐添加这笔。仍可手动添加并确认。\n\n\n源码提交：3e959971a753dbe145e17b009db14fdfecb3ea50\n构建记录：https://github.com/ceastld/reflex/actions/runs/53033957981\n"
 }
