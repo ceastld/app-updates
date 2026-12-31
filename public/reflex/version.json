@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.126",
-  "version": "0.4.126.0",
-  "publishedAt": "2026-12-31T17:50:36Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.126/OmniTrigger-0.4.126-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.126/SHA256SUMS.txt",
-  "sha256": "7c606e4bb0654d52c60be6266237a31a4ba5c428138b339cd94e421f9928aa6b",
-  "size": 15846001,
-  "notes": "# Reflex 0.4.126\n\n## 画中键手势时，轻微转动滚轮也能继续\n\n只按住中键画 C、V 或退格手势时，如果已经起笔，不小心带动一点滚轮，松开后仍可触发手势。前台应用照常收到滚动，滚轮包带来的轨迹点也会参与识别。\n\n每一笔单独计算垂直滚动量，上下方向不抵消。累计达到 10 个滚轮单位、横向滚动或命中滚轮操作时，仍会取消手势。尚未起笔、带前缀键或使用其他鼠标键时，原行为保持不变。无需重新录制。\n\n\n源码提交：51fbef8eafd22f703588d6d34179418fc29dfa0f\n构建记录：https://github.com/ceastld/reflex/actions/runs/53009622526\n"
+  "release": "0.4.127",
+  "version": "0.4.127.0",
+  "publishedAt": "2026-12-31T18:56:41Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.127/OmniTrigger-0.4.127-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.127/SHA256SUMS.txt",
+  "sha256": "6a01006ff6b3af181276930ca1e4f64a3f2b8805c197f63aec1f016be90b38ef",
+  "size": 15841796,
+  "notes": "# Reflex 0.4.127\n\n## 退格手势支持较短的上挑\n\n按住中键向左划，再向上挑，第二段画得短一些也能识别。比如左划 120 个物理像素后，上挑 16 至 20 个物理像素。只有整笔没有匹配时才会复核这个直角，已经匹配的直线和其他画法仍然优先。无需重新录制。\n\n## 试画会检查起笔\n\n起笔太慢或画得太小时，试画会提示怎样调整。明确命中的小 C 仍算成功。练习时，因起笔失败而漏掉的笔迹计为未命中，也不会用来推荐新画法。试画只在画板里检查起笔和形状，不执行动作。\n\n\n源码提交：46bb81d88e5f5d18a9651cdf02766c1dada71ac3\n构建记录：https://github.com/ceastld/reflex/actions/runs/53018436056\n"
 }
