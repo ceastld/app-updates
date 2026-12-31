@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.125",
-  "version": "0.4.125.0",
-  "publishedAt": "2026-12-31T16:51:00Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.125/OmniTrigger-0.4.125-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.125/SHA256SUMS.txt",
-  "sha256": "25bcccba45a1cdacdcb574f69c363ab80face7f9d18b395d4ff78da00a864a3e",
-  "size": 15840006,
-  "notes": "# Reflex 0.4.125\n\n## 中键画小 C，松开时也能触发复制\n\n小 C 有时已经画够 32 个物理像素，但鼠标始终离按下点不到 12 像素，原先会当成一次点击。现在按下后不到 500 毫秒就松开时，Reflex 会复核这类小弧线。整笔要有足够跨度、开口方向一致、直接相似度至少 76%，并且只命中一个可用手势。命中时只执行一次，不再补发点击。不确定时保留原点击。\n\n## 轨迹显示补齐起笔和终点\n\n开始绘制时会带上起步前暂存的转折，松手包带来的最后一段也会画出来。松开时才认领的小弧线只在命中后显示。普通点击不显示轨迹，无需重新录制手势。\n\n\n源码提交：c1845423ce3e56a50d46ae202220a83c95de87b2\n构建记录：https://github.com/ceastld/reflex/actions/runs/52997842185\n"
+  "release": "0.4.126",
+  "version": "0.4.126.0",
+  "publishedAt": "2026-12-31T17:50:36Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.126/OmniTrigger-0.4.126-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.126/SHA256SUMS.txt",
+  "sha256": "7c606e4bb0654d52c60be6266237a31a4ba5c428138b339cd94e421f9928aa6b",
+  "size": 15846001,
+  "notes": "# Reflex 0.4.126\n\n## 画中键手势时，轻微转动滚轮也能继续\n\n只按住中键画 C、V 或退格手势时，如果已经起笔，不小心带动一点滚轮，松开后仍可触发手势。前台应用照常收到滚动，滚轮包带来的轨迹点也会参与识别。\n\n每一笔单独计算垂直滚动量，上下方向不抵消。累计达到 10 个滚轮单位、横向滚动或命中滚轮操作时，仍会取消手势。尚未起笔、带前缀键或使用其他鼠标键时，原行为保持不变。无需重新录制。\n\n\n源码提交：51fbef8eafd22f703588d6d34179418fc29dfa0f\n构建记录：https://github.com/ceastld/reflex/actions/runs/53009622526\n"
 }
