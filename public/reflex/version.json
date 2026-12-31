@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.120",
-  "version": "0.4.120.0",
-  "publishedAt": "2026-12-31T10:19:18Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.120/OmniTrigger-0.4.120-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.120/SHA256SUMS.txt",
-  "sha256": "a9aba4be7dcbec422937f40ea43855572bc9d6fb3b198ebe6b5a93ed900452ea",
-  "size": 15827788,
-  "notes": "# Reflex 0.4.120\n\n## 用练习中反复漏判的笔迹增加新画法\n\n在「我的操作 → 试画手势」中，选择一条已保存的快捷键手势并点「练习」。如果有至少两笔相似、接近目标却没有匹配到任何操作的轨迹，画板会尝试用其中一笔作为新画法，显示最近最多 12 笔在添加前后的回放成绩。\n\n只有回放能多命中至少两笔，且保留原有命中、不改变其他操作和候选选择时，才会显示「核对新画法」。回放只比较轨迹，不改变本轮成绩，也不执行快捷键。\n\n点「核对新画法」后可检查新旧轨迹、鼠标键和应用范围。确认后才会新增手势，原有画法保留。重练、切换目标或结束练习时清除本轮回放样本。\n\n\n源码提交：f670ef16914d83544f4be47e0d5eb05e70c05939\n构建记录：https://github.com/ceastld/reflex/actions/runs/52944620722\n"
+  "release": "0.4.121",
+  "version": "0.4.121.0",
+  "publishedAt": "2026-12-31T11:30:07Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.121/OmniTrigger-0.4.121-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.121/SHA256SUMS.txt",
+  "sha256": "ab93a3521b49b1f537f5b31165a9709c6ec95c7d68380d6030b8325678c10785",
+  "size": 15839705,
+  "notes": "# Reflex 0.4.121\n\n## V 的尖点偏左或偏右时更容易命中\n\n用 V 触发粘贴时，左右两笔长短不一也能识别。整笔没有命中、也没有起笔或松手偏移需要处理时，Reflex 会再检查两边的斜度、转向和尖点位置。试画中通过这次复核的笔迹会标明「已识别偏斜尖角」。\n\n已经命中的手势和已有的候选选择保持原样。无需重录，已保存的手势、快捷键和应用范围都不会改变。\n\n\n源码提交：2c04932cac1e52685a1bdaf8f05a4d89d0c14d17\n构建记录：https://github.com/ceastld/reflex/actions/runs/52954159757\n"
 }
