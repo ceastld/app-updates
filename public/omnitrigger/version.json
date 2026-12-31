@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.124",
-  "version": "0.4.124.0",
-  "publishedAt": "2026-12-31T15:24:18Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.124/OmniTrigger-0.4.124-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.124/SHA256SUMS.txt",
-  "sha256": "e4e028f3523895b24c1692361c79ce50f3e7d87250b9c0e9410e88ff1eed0c97",
-  "size": 15844560,
-  "notes": "# Reflex 0.4.124\n\n## 快速画 C 时，起点和终点错开也能识别\n\n用 C 复制时，快速划动可能只留下几个采样点，两端也不一定对齐。整笔没有候选且无需处理起笔或松手偏移时，Reflex 会检查开口和转弯方向，再临时对齐弧线两端复核。试画中通过这次复核的笔迹会显示「已对齐弧线两端」。\n\n已经命中的手势和原有候选保持不变。录制、保存和判重仍使用原始画法，无需重录。\n\n\n源码提交：632adf6f218574f86bbde7ab9cf7273500d6a108\n构建记录：https://github.com/ceastld/reflex/actions/runs/52987080571\n"
+  "release": "0.4.125",
+  "version": "0.4.125.0",
+  "publishedAt": "2026-12-31T16:51:00Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.125/OmniTrigger-0.4.125-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.125/SHA256SUMS.txt",
+  "sha256": "25bcccba45a1cdacdcb574f69c363ab80face7f9d18b395d4ff78da00a864a3e",
+  "size": 15840006,
+  "notes": "# Reflex 0.4.125\n\n## 中键画小 C，松开时也能触发复制\n\n小 C 有时已经画够 32 个物理像素，但鼠标始终离按下点不到 12 像素，原先会当成一次点击。现在按下后不到 500 毫秒就松开时，Reflex 会复核这类小弧线。整笔要有足够跨度、开口方向一致、直接相似度至少 76%，并且只命中一个可用手势。命中时只执行一次，不再补发点击。不确定时保留原点击。\n\n## 轨迹显示补齐起笔和终点\n\n开始绘制时会带上起步前暂存的转折，松手包带来的最后一段也会画出来。松开时才认领的小弧线只在命中后显示。普通点击不显示轨迹，无需重新录制手势。\n\n\n源码提交：c1845423ce3e56a50d46ae202220a83c95de87b2\n构建记录：https://github.com/ceastld/reflex/actions/runs/52997842185\n"
 }
