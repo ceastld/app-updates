@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.113",
-  "version": "0.4.113.0",
-  "publishedAt": "2026-12-31T02:02:03Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.113/OmniTrigger-0.4.113-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.113/SHA256SUMS.txt",
-  "sha256": "d44d5b42e058ce59b170c1f6931f7569042fb6be95f1d8023ce929d465e50f51",
-  "size": 15794235,
-  "notes": "# Reflex 0.4.113\n\n## 减少圆底 U 误触 V 手势\n\n识别手势时会检查转弯处是明显的圆弧还是尖角。画 V 时稍微带一点圆角仍能匹配，明显的半椭圆 U 和尖 V 可以分别绑定在同一个鼠标键上。横向的 C 和尖括号也会做同样的检查。\n\n现有手势无需重录。如果习惯用圆底 U 和尖 V 做同一件事，可在「我的操作 → 试画手势」画出另一种轨迹，选择「保留两种」，在原操作旁点「添加这笔」并核对保存。\n\n\n源码提交：6d2610e359663c4da0c035c588f78af87834b35f\n构建记录：https://github.com/ceastld/reflex/actions/runs/52881126479\n"
+  "release": "0.4.114",
+  "version": "0.4.114.0",
+  "publishedAt": "2026-12-31T03:04:36Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.114/OmniTrigger-0.4.114-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.114/SHA256SUMS.txt",
+  "sha256": "3c408bd0368b86a042e5665aff9261ac6e0a6861592cb5db54bf6a77303fec5a",
+  "size": 15800941,
+  "notes": "# Reflex 0.4.114\n\n## 减少多次折返误触粘贴和退格\n\n画 W 时，识别器会检查中间的折返，减少把它当成 V 的情况。先向左再向上后继续明显回折，也更容易和原来的两段手势分开。两种轨迹分别绑定动作后，仍可按各自的画法触发。\n\n短手势松手时，识别器会忽略部分不足采样间距的轻微回拉。仅当去掉回拉后仍达到 32 个物理像素的最低长度时，才会做这项处理。无需重新录制已有手势。\n\n\n源码提交：3ab2bfb454d695a9134447af6d81c8b073232c71\n构建记录：https://github.com/ceastld/reflex/actions/runs/52889066740\n"
 }
