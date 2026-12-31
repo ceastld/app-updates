@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.110",
-  "version": "0.4.110.0",
-  "publishedAt": "2026-12-30T23:32:20Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.110/OmniTrigger-0.4.110-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.110/SHA256SUMS.txt",
-  "sha256": "45a64c97ffba8210851d404bf3673221d88a5ca6b63f6f77bc6faccde0b64e73",
-  "size": 15787913,
-  "notes": "# Reflex 0.4.110\n\n## 给常用操作增加一种手势画法\n\n在「我的操作」打开「试画手势」，按住左键画一笔，选择「保留两种」，然后在目标操作旁点「添加这笔」。核对原画法和新增轨迹后确认保存。与原轨迹过于接近或与其他组合冲突时，可以在画板上重画。\n\n原手势继续生效。新手势沿用原来的鼠标键、前缀、应用范围和动作，另存为可单独编辑的绑定。撤销本次新增只移除新绑定。如果只想更新原手势，仍可选「替换原画法」。\n\n\n源码提交：df7edc37b2df953584776d3e638177240daa2eef\n构建记录：https://github.com/ceastld/reflex/actions/runs/52860583862\n"
+  "release": "0.4.111",
+  "version": "0.4.111.0",
+  "publishedAt": "2026-12-31T00:21:37Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.111/OmniTrigger-0.4.111-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.111/SHA256SUMS.txt",
+  "sha256": "544f051da2ccb86e50478ac07398b824ffec12aecea79184688f3ae792fa1832",
+  "size": 15791986,
+  "notes": "# Reflex 0.4.111\n\n## 减少小 V 手势漏判\n\n快速画小 V 时，鼠标在转角前后多报一两个位置，可能让采样后的轨迹丢掉尖角，被当作过短。现在会在这种情况下找回实际经过的拐点，再检查长度。用 V 触发粘贴时可以直接沿用原手势，无需重新录制。\n\n最低长度仍为 32 个物理像素。原本已经足长的轨迹保持原来的采样和匹配结果。\n\n\n源码提交：40e2a1d9223e08aa16e6d03415783b5ff6b1a2fe\n构建记录：https://github.com/ceastld/reflex/actions/runs/52867340314\n"
 }
