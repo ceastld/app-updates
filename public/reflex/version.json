@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.130",
-  "version": "0.4.130.0",
-  "publishedAt": "2026-12-31T21:52:15Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.130/OmniTrigger-0.4.130-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.130/SHA256SUMS.txt",
-  "sha256": "161683d1c73c15ab7a304a1778e78cc106387c54640e7c6fb0c3cbeed91798bb",
-  "size": 15849271,
-  "notes": "# Reflex 0.4.130\n\n## 小手势更能容忍连续抖动\n\n按住中键快速画小幅的 C、V 或退格手势时，如果笔迹中有多处轻微来回抖动，程序会尝试减轻抖动的影响，再与已保存的画法比较。原来已经命中的手势仍然优先。\n\n试画时会提示哪些笔迹经过了降噪。手动添加或修改手势仍使用原始画法。无需重新录制。\n\n\n源码提交：cca9d2777ddffa77932ee60e9a87ad97afce81cf\n构建记录：https://github.com/ceastld/reflex/actions/runs/53042205096\n"
+  "release": "0.4.131",
+  "version": "0.4.131.0",
+  "publishedAt": "2026-12-31T23:11:13Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.131/OmniTrigger-0.4.131-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.131/SHA256SUMS.txt",
+  "sha256": "fb47cb7b47295a6fafbc0ee9806db385e9e05da358ee0d518b4307a657b8f4b2",
+  "size": 15851504,
+  "notes": "# Reflex 0.4.131\n\n## 区分小幅手势中的尖角和圆底\n\n用中键画 V 粘贴或向左再向上退格时，即使连续抖动让拐角的位置稍有偏差，程序也能认出更多保留尖角的笔迹。小 U 底部偶尔抖出一个尖点时，更少误触 V。\n\n在「试画手势」里，如果最接近的画法提示转角偏圆或偏尖，同一快捷键的其他画法不会再让程序建议保存这条笔迹。已有手势无需重新录制。\n\n\n源码提交：43db21f450e07ca81e21aa0780a48d353e2049f3\n构建记录：https://github.com/ceastld/reflex/actions/runs/53051766767\n"
 }
