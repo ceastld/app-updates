@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.117",
-  "version": "0.4.117.0",
-  "publishedAt": "2026-12-31T07:10:02Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.117/OmniTrigger-0.4.117-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.117/SHA256SUMS.txt",
-  "sha256": "bfc007ccae6b19151c04093ee3b24f2b57527692485e0de7ac7c2a44e7ff4474",
-  "size": 15811153,
-  "notes": "# Reflex 0.4.117\n\n## 多次小幅移动也能识别短手势的起笔偏移\n\n按住鼠标画短 C、V 或先左后上的手势时，起笔偏移的 3～4 个物理像素可能分几次上报。现在会检查前几次移动的方向，找到实际转向位置，减少同一笔在不同鼠标上偶尔失效的情况。\n\n完整轨迹仍优先匹配。只有主体长 32～64 个物理像素、有明确转折，且起笔符合纠偏条件时，才会尝试忽略偏移。试画时会提示「已忽略起笔偏移」，录制与保存保留原始画法。\n\n\n源码提交：75ec0502cbfc85d7b688982771607fa3dfe5a002\n构建记录：https://github.com/ceastld/reflex/actions/runs/52919662479\n"
+  "release": "0.4.118",
+  "version": "0.4.118.0",
+  "publishedAt": "2026-12-31T08:15:05Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.118/OmniTrigger-0.4.118-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.118/SHA256SUMS.txt",
+  "sha256": "81998dbfb79042698ad97c29f3874b93749c3b8d15209be549a318136a382b80",
+  "size": 15807212,
+  "notes": "# Reflex 0.4.118\n\n## 手写 C 的开口可以小一些\n\n画 C 时把两端稍微往里收，或比原来画得宽一些，过去有时会漏判。现在会按轨迹自身的宽高检查开口。方向一致、仍有明显开口的弧线可以匹配原手势。\n\n如果手势接近闭合，起笔和松手纠偏都会保留整笔，避免把小圆误认成 C。圆和 C 仍可分别绑定。试画时若能找到对应的参考图，会提示起点和终点是否靠得太近或开口偏大。\n\n\n源码提交：cbfdfa0fba096227a1758940271f3db647c57657\n构建记录：https://github.com/ceastld/reflex/actions/runs/52927234800\n"
 }
