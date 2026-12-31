@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.119",
-  "version": "0.4.119.0",
-  "publishedAt": "2026-12-31T09:15:39Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.119/OmniTrigger-0.4.119-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.119/SHA256SUMS.txt",
-  "sha256": "ecaf3886945d3f419ef7cf02b83b847c40fa76c2711a57a5c60cbce971f97aba",
-  "size": 15833187,
-  "notes": "# Reflex 0.4.119\n\n## 连续练习同一个手势\n\n在「我的操作」打开「试画手势」，点目标操作旁的「练习」。按住左键在画板里连续试画，上方显示参考画法、本轮命中次数和命中率。待确认的方案也可以练习，只比较方案中启用的画法。\n\n同一快捷键的多种画法只要按键和时序完全一致，都可以命中目标，一笔最多计一次。画成其他操作、轨迹太短或仍需选择都计为未命中。移出画板松手取消本次试画。\n\n「重练」和切换目标会清零。回到「自由试画」可保留最后一笔，用来调整已保存的画法。练习只比较形状，不检查应用范围或执行动作，成绩随本轮结束清除。\n\n\n源码提交：df85def55db4406e35c6999e9f7cd97d292c6f1a\n构建记录：https://github.com/ceastld/reflex/actions/runs/52935184373\n"
+  "release": "0.4.120",
+  "version": "0.4.120.0",
+  "publishedAt": "2026-12-31T10:19:18Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.120/OmniTrigger-0.4.120-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.120/SHA256SUMS.txt",
+  "sha256": "a9aba4be7dcbec422937f40ea43855572bc9d6fb3b198ebe6b5a93ed900452ea",
+  "size": 15827788,
+  "notes": "# Reflex 0.4.120\n\n## 用练习中反复漏判的笔迹增加新画法\n\n在「我的操作 → 试画手势」中，选择一条已保存的快捷键手势并点「练习」。如果有至少两笔相似、接近目标却没有匹配到任何操作的轨迹，画板会尝试用其中一笔作为新画法，显示最近最多 12 笔在添加前后的回放成绩。\n\n只有回放能多命中至少两笔，且保留原有命中、不改变其他操作和候选选择时，才会显示「核对新画法」。回放只比较轨迹，不改变本轮成绩，也不执行快捷键。\n\n点「核对新画法」后可检查新旧轨迹、鼠标键和应用范围。确认后才会新增手势，原有画法保留。重练、切换目标或结束练习时清除本轮回放样本。\n\n\n源码提交：f670ef16914d83544f4be47e0d5eb05e70c05939\n构建记录：https://github.com/ceastld/reflex/actions/runs/52944620722\n"
 }
