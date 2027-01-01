@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.140",
-  "version": "0.4.140.0",
-  "publishedAt": "2027-01-01T07:55:28Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.140/OmniTrigger-0.4.140-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.140/SHA256SUMS.txt",
-  "sha256": "47f9a89506e3009367117cb04777eea0f6b9c31353c28488a9b8bf269ca9ec3c",
-  "size": 15851390,
-  "notes": "# Reflex 0.4.140\n\n## 用中键练习复制、粘贴和退格\n\n在「我的操作」打开「试画手势」，点一条单独用中键触发的手势旁的「练习」。监听开启且主窗口在前台时，看到「按住中键或左键试画」就可以用平时的手势练习。请在画板内单独按下中键，画完在画板内松开。画板显示这一笔的识别结果和本轮命中率，练习不会发送快捷键。\n\n中键试画使用监听端采集的实际轨迹，能提示起笔过慢、距离太短或收笔带钩。在画板内起笔后到外面松开会取消这一笔。画板外起笔和已有组合键照常使用。\n\n\n源码提交：1a7cee8542389f17f0ea9dc3e73fb38f259cd37c\n构建记录：https://github.com/ceastld/reflex/actions/runs/53107825048\n"
+  "release": "0.4.141",
+  "version": "0.4.141.0",
+  "publishedAt": "2027-01-01T09:25:01Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.141/OmniTrigger-0.4.141-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.141/SHA256SUMS.txt",
+  "sha256": "e0296530ea2609255bcf860911e48b51c6c6ef052a82a1367ad5c41d90e8c591",
+  "size": 15853137,
+  "notes": "# Reflex 0.4.141\n\n## 减少手写 V 的漏判\n\n画 V 粘贴时，两边不等高、尖端略圆也更容易识别。程序只在整笔没有匹配到已有手势时复核，检查转角两侧能否迅速离开底部，减少平底手势误触粘贴的机会。\n\n「试画手势」和日常触发使用同一规则。已保存的手势无需重新录制。\n\n\n源码提交：1da902e7660b15f943faf631cfae3ff209f50191\n构建记录：https://github.com/ceastld/reflex/actions/runs/53112158534\n"
 }
