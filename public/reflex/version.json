@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.143",
-  "version": "0.4.143.0",
-  "publishedAt": "2027-01-01T11:40:49Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.143/OmniTrigger-0.4.143-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.143/SHA256SUMS.txt",
-  "sha256": "6434e612c4636f2193953e6e07675931a7b87b8503e7486dbf70d464c9a18d56",
-  "size": 15877230,
-  "notes": "# Reflex 0.4.143\n\n## 核对刚才未命中的中键手势\n\n单独按住中键画完一笔，轨迹已经足够长却没有匹配到操作时，打开「我的操作」就能看到最近一笔的缩略图。点「核对这笔」可查看原因，只对照起笔时实际参与匹配的手势。\n\n选「练习」可以从零开始试画。选「添加这笔」会先生成待确认方案，确认后才新增画法，原手势保留。\n\n未打开的提示在五分钟后消失，也可点「忽略」。回看只在本次运行的内存中保留归一化形状和必要的匹配信息，不保存屏幕坐标。\n\n\n源码提交：36d62c72f9f6fc5a09f895e8bcdb007f0fbe1502\n构建记录：https://github.com/ceastld/reflex/actions/runs/53131294777\n"
+  "release": "0.4.144",
+  "version": "0.4.144.0",
+  "publishedAt": "2027-01-01T12:49:42Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.144/OmniTrigger-0.4.144-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.144/SHA256SUMS.txt",
+  "sha256": "774d8455824a77536230a7c80535d399026703e127aa5a0262c9b9fd76eec9b2",
+  "size": 15872234,
+  "notes": "# Reflex 0.4.144\n\n## 减少小幅退格和粘贴手势的漏判\n\n按住中键画一个小 V，或向左再向上划时，采样可能略过尖点，让刚好够长的手势被判太短。现在松手时会用鼠标实际经过的转角复核两段长度，练习和日常触发使用同一规则。\n\n仍需画满 32 个物理像素。新复核不会把来回抖动的路程加到两段长度里。已有手势和快捷键无需调整。\n\n\n源码提交：a28edba1bbbc95907b57f9bc3777d33b402c608a\n构建记录：https://github.com/ceastld/reflex/actions/runs/53138742740\n"
 }
