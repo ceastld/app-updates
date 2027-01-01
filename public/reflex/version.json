@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.133",
-  "version": "0.4.133.0",
-  "publishedAt": "2027-01-01T01:30:52Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.133/OmniTrigger-0.4.133-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.133/SHA256SUMS.txt",
-  "sha256": "651a45b3d154d62e68cb2ff82c6ba394ff69c46c636d860db7aedb3ddbc30e6b",
-  "size": 15852838,
-  "notes": "# Reflex 0.4.133\n\n## 减少高频鼠标画短直角时的漏判\n\n按住中键向左划再向上挑时，鼠标有时会在横划中间多报一个上下偏移的点，或把拐角前的最后一小段拆成几步。现在程序会检查这些小步的先后顺序，减少同一笔退格手势偶尔失效的情况。\n\n原来的画法和绑定继续有效，无需重新录制。\n\n\n源码提交：aecb7b636d191524c3a3a72cc1cfe6996e8220af\n构建记录：https://github.com/ceastld/reflex/actions/runs/53067320976\n"
+  "release": "0.4.134",
+  "version": "0.4.134.0",
+  "publishedAt": "2027-01-01T02:30:15Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.134/OmniTrigger-0.4.134-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.134/SHA256SUMS.txt",
+  "sha256": "5cc39ed831e2fcb8d366758f636867beb6503bf945cf56a1ca6f3cb56ac34aa1",
+  "size": 15853431,
+  "notes": "# Reflex 0.4.134\n\n## 松手时的小幅回拉更容易识别\n\n按住中键画 V 粘贴或向左再向上退格时，松手前沿原路回拉 3 到 4 个物理像素，即使中途稍微偏向一侧，也更容易命中。程序会复核收笔前的实际移动顺序，减少把来回折返当成松手抖动的误触。\n\n完整笔迹已匹配的手势仍然优先。试画命中时会提示「已忽略松手偏移」，手动保存时保留原来的画法。\n\n\n源码提交：0a2872b228ac8466a76c549fd5bd4299aecf4baa\n构建记录：https://github.com/ceastld/reflex/actions/runs/53074376747\n"
 }
