@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.148",
-  "version": "0.4.148.0",
-  "publishedAt": "2027-01-01T18:52:02Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.148/OmniTrigger-0.4.148-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.148/SHA256SUMS.txt",
-  "sha256": "b284dfe8d8c093192e40394c5cc060a9dae8239741282a1b7bed9b0144136d41",
-  "size": 15932396,
-  "notes": "# Reflex 0.4.148\n\n## 网页与桌面共用账号配置\n\n在本机网页的「账号与同步」中打开 Reflex 账号设置，登录并开启同步后，可以查看同一账号的主题、全局黑名单和基础触发器开关。保存时会检查账号和云端版本。遇到并发编辑时会保留网页草稿，并提示重新读取。\n\n## 编辑当前电脑的轮盘\n\n网页可以打开当前电脑的日常轮盘，按应用和场景查看多圈布局，拖动交换动作，或者换成快捷键和内置菜单。保存前会检查桌面配置是否已经变化。桌面端有未保存编辑或动作正在运行时，会推迟重载。程序、脚本和轮盘布局仍留在本机。\n\n网页需另行启动本地服务。详见[账号与同步说明](https://github.com/ceastld/reflex/blob/main/docs/ACCOUNT_WORKSPACE.md)。\n\n\n源码提交：88b1697735eefdb827f55d6628b3a79f66fb88c2\n构建记录：https://github.com/ceastld/reflex/actions/runs/53181090329\n"
+  "release": "0.4.149",
+  "version": "0.4.149.0",
+  "publishedAt": "2027-01-01T19:56:06Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.149/OmniTrigger-0.4.149-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.149/SHA256SUMS.txt",
+  "sha256": "62439b484e5e5012025df6ac30aee16469c55e13a8fc4f15b2a8c7e7cc668b8a",
+  "size": 15934441,
+  "notes": "# Reflex 0.4.149\n\n## 在网页调整日常触发器\n\n在桌面端登录并开启同步后，打开[本机网页的触发器页](http://127.0.0.1:5178/?page=triggers)。可按动作、组合、场景或应用搜索，查看真实手势轨迹，切换到键盘或鼠标视图定位绑定。\n\n一次调整多条快捷键、手势、轮盘或内置菜单绑定的开关，点「保存到本机」。桌面端会在空闲时重载。遇到不兼容的开关组合、待确认方案或配置已变化时，网页会保留未保存的修改。程序和脚本等动作只读。\n\n本机列表与日常档共用数据。基础触发器按原有范围随账号同步，手势、场景和轮盘仍留在本机。网页需另行启动本地服务，详见[账号与同步说明](https://github.com/ceastld/reflex/blob/main/docs/ACCOUNT_WORKSPACE.md)。\n\n\n源码提交：4dec7d2b611e29c84fa857b4415a8e1f4a071f76\n构建记录：https://github.com/ceastld/reflex/actions/runs/53188967290\n"
 }
