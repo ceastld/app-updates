@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.138",
-  "version": "0.4.138.0",
-  "publishedAt": "2027-01-01T05:55:24Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.138/OmniTrigger-0.4.138-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.138/SHA256SUMS.txt",
-  "sha256": "a0340987a78665146df7337440d4cc314d6b733579d385cc18a65094f70331d3",
-  "size": 15854039,
-  "notes": "# Reflex 0.4.138\n\n## 同一个鼠标键可以兼顾局部长按和全局手势\n\n如果中键长按只在特定窗口或屏幕边缘生效，同时又绑定了全局手势，过去移动鼠标时可能提前触发普通中键按下，导致整笔手势失效。\n\n现在移出长按范围时，仍能继续画按下时就可用的手势。原地长按、短按点击和手势起步时限保持原有规则。\n\n\n源码提交：ab1d8280c857e5f33df14b62a6c616681f572b2c\n构建记录：https://github.com/ceastld/reflex/actions/runs/53095370214\n"
+  "release": "0.4.139",
+  "version": "0.4.139.0",
+  "publishedAt": "2027-01-01T06:43:43Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.139/OmniTrigger-0.4.139-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.139/SHA256SUMS.txt",
+  "sha256": "cebd68d3e554d63623f430597bb40c0120ea42b4060bc073c7767c577c192d65",
+  "size": 15849072,
+  "notes": "# Reflex 0.4.139\n\n## 手势练习按目标的触发条件评分\n\n在「试画手势」选中一条操作练习时，程序会先排除鼠标键、前缀键或适用范围不相容的画法。例如练习中键 V 粘贴时，右键上的 V 不会再抢走结果，也不会让中键原本画不出的笔迹算作命中。\n\n练习提示和新增画法的回放使用同样的筛选。切回「自由试画」可继续对照列表或方案中的全部启用手势。日常绑定无需调整。\n\n\n源码提交：b56b1a7c94592ab193d79cf40746618a00e61f21\n构建记录：https://github.com/ceastld/reflex/actions/runs/53100653545\n"
 }
