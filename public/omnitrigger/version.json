@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.144",
-  "version": "0.4.144.0",
-  "publishedAt": "2027-01-01T12:49:42Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.144/OmniTrigger-0.4.144-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.144/SHA256SUMS.txt",
-  "sha256": "774d8455824a77536230a7c80535d399026703e127aa5a0262c9b9fd76eec9b2",
-  "size": 15872234,
-  "notes": "# Reflex 0.4.144\n\n## 减少小幅退格和粘贴手势的漏判\n\n按住中键画一个小 V，或向左再向上划时，采样可能略过尖点，让刚好够长的手势被判太短。现在松手时会用鼠标实际经过的转角复核两段长度，练习和日常触发使用同一规则。\n\n仍需画满 32 个物理像素。新复核不会把来回抖动的路程加到两段长度里。已有手势和快捷键无需调整。\n\n\n源码提交：a28edba1bbbc95907b57f9bc3777d33b402c608a\n构建记录：https://github.com/ceastld/reflex/actions/runs/53138742740\n"
+  "release": "0.4.145",
+  "version": "0.4.145.0",
+  "publishedAt": "2027-01-01T13:49:14Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.145/OmniTrigger-0.4.145-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.145/SHA256SUMS.txt",
+  "sha256": "79bc6d5a1a62da637791373606f4cf900384e5a5008eae5b91999c61e8f8b712",
+  "size": 15880685,
+  "notes": "# Reflex 0.4.145\n\n## 减少按下中键时轻微滑动造成的漏判\n\n画 C 复制、画 V 粘贴或向左再向上退格时，按下中键的一瞬间可能先往反方向滑了几像素。现在能识别更多这类起笔偏移，鼠标分几次上报这段移动时也会核对真正的转折点。\n\n已经绑定整笔画法时，仍优先执行原操作。练习中会提示「已忽略起笔偏移」，录制和保存保留完整笔迹。无需重录手势。\n\n\n源码提交：3ea1a2d60e2138bfabeaa04cc0ed3aeebc974ca8\n构建记录：https://github.com/ceastld/reflex/actions/runs/53145361317\n"
 }
