@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.134",
-  "version": "0.4.134.0",
-  "publishedAt": "2027-01-01T02:30:15Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.134/OmniTrigger-0.4.134-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.134/SHA256SUMS.txt",
-  "sha256": "5cc39ed831e2fcb8d366758f636867beb6503bf945cf56a1ca6f3cb56ac34aa1",
-  "size": 15853431,
-  "notes": "# Reflex 0.4.134\n\n## 松手时的小幅回拉更容易识别\n\n按住中键画 V 粘贴或向左再向上退格时，松手前沿原路回拉 3 到 4 个物理像素，即使中途稍微偏向一侧，也更容易命中。程序会复核收笔前的实际移动顺序，减少把来回折返当成松手抖动的误触。\n\n完整笔迹已匹配的手势仍然优先。试画命中时会提示「已忽略松手偏移」，手动保存时保留原来的画法。\n\n\n源码提交：0a2872b228ac8466a76c549fd5bd4299aecf4baa\n构建记录：https://github.com/ceastld/reflex/actions/runs/53074376747\n"
+  "release": "0.4.135",
+  "version": "0.4.135.0",
+  "publishedAt": "2027-01-01T03:29:27Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.135/OmniTrigger-0.4.135-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.135/SHA256SUMS.txt",
+  "sha256": "1656ecbf843527bb6889076f39b455c3d72d0061d5621f7eea8f8d9199c9f2a6",
+  "size": 15848899,
+  "notes": "# Reflex 0.4.135\n\n## 减少收笔回钩误触粘贴\n\n画短 V 时，末尾先往回走、横移、再往回走，过去可能和松手时一次斜移得到相同的评分。现在会检查松手前几步的方向，减少把这种小回钩认成普通 V 的情况。正常的斜向回拉仍可命中。\n\n试画和练习回放也会检查回钩。因回钩漏判时会提示在箭头处停笔。原有绑定可以直接使用，无需重录。\n\n\n源码提交：e376b9ff16b3bcd597bd1f52d95ec07103c90c3c\n构建记录：https://github.com/ceastld/reflex/actions/runs/53080322233\n"
 }
