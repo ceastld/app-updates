@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.149",
-  "version": "0.4.149.0",
-  "publishedAt": "2027-01-01T19:56:06Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.149/OmniTrigger-0.4.149-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.149/SHA256SUMS.txt",
-  "sha256": "62439b484e5e5012025df6ac30aee16469c55e13a8fc4f15b2a8c7e7cc668b8a",
-  "size": 15934441,
-  "notes": "# Reflex 0.4.149\n\n## 在网页调整日常触发器\n\n在桌面端登录并开启同步后，打开[本机网页的触发器页](http://127.0.0.1:5178/?page=triggers)。可按动作、组合、场景或应用搜索，查看真实手势轨迹，切换到键盘或鼠标视图定位绑定。\n\n一次调整多条快捷键、手势、轮盘或内置菜单绑定的开关，点「保存到本机」。桌面端会在空闲时重载。遇到不兼容的开关组合、待确认方案或配置已变化时，网页会保留未保存的修改。程序和脚本等动作只读。\n\n本机列表与日常档共用数据。基础触发器按原有范围随账号同步，手势、场景和轮盘仍留在本机。网页需另行启动本地服务，详见[账号与同步说明](https://github.com/ceastld/reflex/blob/main/docs/ACCOUNT_WORKSPACE.md)。\n\n\n源码提交：4dec7d2b611e29c84fa857b4415a8e1f4a071f76\n构建记录：https://github.com/ceastld/reflex/actions/runs/53188967290\n"
+  "release": "0.4.150",
+  "version": "0.4.150.0",
+  "publishedAt": "2027-01-01T21:04:02Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.150/OmniTrigger-0.4.150-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.150/SHA256SUMS.txt",
+  "sha256": "ea440956df24b58760aaec6b6d8b926099f92402d78e066b4063398b9791e629",
+  "size": 15976841,
+  "notes": "# Reflex 0.4.150\n\n## 可单独开启的手势同步\n\n登录同一账号后，在需要的电脑上依次点「开启同步」和「开启手势同步」。全局复制、粘贴、退格手势以及支持的内置动作可以跨设备使用。一个动作的多条轨迹分别保留。已有设备升级后需手动开启。\n\n在[本机网页](http://127.0.0.1:5178/?page=triggers)点「只看手势」，可以查看每条手势的同步范围并修改开关。应用专属手势、场景和轮盘仍保留在本机。\n\n需要同步服务支持新版手势接口。服务尚未升级时，基础同步仍可使用。详见[支持范围和服务升级说明](https://github.com/ceastld/reflex/blob/main/docs/ACCOUNT_WORKSPACE.md)。\n\n\n源码提交：b524c6b13493d3d31f51e9d41a7d9bb807ef8f9d\n构建记录：https://github.com/ceastld/reflex/actions/runs/53197541617\n"
 }
