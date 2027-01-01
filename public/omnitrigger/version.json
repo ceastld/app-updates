@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.152",
-  "version": "0.4.152.0",
-  "publishedAt": "2027-01-01T22:56:41Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.152/OmniTrigger-0.4.152-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.152/SHA256SUMS.txt",
-  "sha256": "960307d4bfb60b1bbe6a6c034cf6d826cacbf4bdcb19ed72aedeafe3f39dba5b",
-  "size": 16188359,
-  "notes": "# Reflex 0.4.152\n\n## 在网页核对同步进度\n\n打开[账号与同步](http://127.0.0.1:5178/?page=account)，在「本机与云端」分别查看基础配置、鼠标手势和轮盘。可以看到哪边有修改、是否需要处理冲突，以及本机是否已确认云端的最新修订。页面保留未提交的修改。核对不会上传数据或改变同步开关。\n\n已同步过的触发器、手势或主题文件暂时缺失时，如果使用内置默认值会改写原配置，桌面端会暂停同步并提示恢复或重新保存。服务返回的同一修订内容发生变化时，客户端也会停止写入。\n\n网页需要在本机启动，手势和轮盘仍需服务支持并在各设备单独开启。详见[账号与同步](https://github.com/ceastld/reflex/blob/main/docs/ACCOUNT_WORKSPACE.md)。\n\n\n源码提交：49e9ebd1eacb003eeb37527b2222deabe459afe9\n构建记录：https://github.com/ceastld/reflex/actions/runs/53210872956\n"
+  "release": "0.4.153",
+  "version": "0.4.153.0",
+  "publishedAt": "2027-01-01T23:55:22Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.153/OmniTrigger-0.4.153-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.153/SHA256SUMS.txt",
+  "sha256": "812aaa8231a6a6aa2ff2ac59c528d2b0616d6a3dd5f50ce73eaa7f9635826ea6",
+  "size": 16147054,
+  "notes": "# Reflex 0.4.153\n\n## 网页直接打开本机轮盘和黑名单\n\n登录并开启同步后，[本机网页首页](http://127.0.0.1:5178/)直接打开日常轮盘，优先选中已有的 Chrome 布局。可从侧栏切到触发器、黑名单或账号页。未连接时仍可编辑独立的轮盘草稿。\n\n[黑名单](http://127.0.0.1:5178/?page=blacklist)默认显示本机日常配置，支持批量添加进程名、移除和清空。保存前会核对账号和配置版本，桌面端在空闲时重载并随基础配置同步。预览仅使用示例数据。\n\n使用前按[网页说明](https://github.com/ceastld/reflex/blob/main/design/README.md)启动本机服务。跨设备轮盘同步仍需同步服务支持，并在各台电脑上分别开启。\n\n\n源码提交：ec34283f4196e69ad88171c8eeb59e0d8bc59ca8\n构建记录：https://github.com/ceastld/reflex/actions/runs/53217878235\n"
 }
