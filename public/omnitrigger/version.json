@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.151",
-  "version": "0.4.151.0",
-  "publishedAt": "2027-01-01T22:09:31Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.151/OmniTrigger-0.4.151-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.151/SHA256SUMS.txt",
-  "sha256": "b46d92c43c7b64cea96fc02c71807a25cc00f3506fbef8539b5c3b3ee3a13351",
-  "size": 16110122,
-  "notes": "# Reflex 0.4.151\n\n## 跨设备同步轮盘\n\n在需要的电脑上登录同一账号，在「设置 → 账号与同步」分别开启同步和轮盘同步。可同步 Chrome 等应用的独立布局、多圈方位、快捷键、窗口操作和受支持的内置动作。不同位置的修改会自动合并，同一位置发生冲突时可选择保留哪一端。\n\n在[网页账号页](http://127.0.0.1:5178/?page=account)点「编辑本机轮盘」，可以查看当前布局有多少个槽位可同步，以及选中位置的同步范围。没有未保存修改时，网页会定期读取本机新布局。\n\n轮盘同步默认关闭，需要服务支持新版接口。呼出绑定、场景层、程序和脚本等留在本机。详见[同步范围和服务升级说明](https://github.com/ceastld/reflex/blob/main/docs/ACCOUNT_WORKSPACE.md)。\n\n\n源码提交：6b0d92593bad4fc58b9b74c2592eb371a1fb2187\n构建记录：https://github.com/ceastld/reflex/actions/runs/53205312377\n"
+  "release": "0.4.152",
+  "version": "0.4.152.0",
+  "publishedAt": "2027-01-01T22:56:41Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.152/OmniTrigger-0.4.152-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.152/SHA256SUMS.txt",
+  "sha256": "960307d4bfb60b1bbe6a6c034cf6d826cacbf4bdcb19ed72aedeafe3f39dba5b",
+  "size": 16188359,
+  "notes": "# Reflex 0.4.152\n\n## 在网页核对同步进度\n\n打开[账号与同步](http://127.0.0.1:5178/?page=account)，在「本机与云端」分别查看基础配置、鼠标手势和轮盘。可以看到哪边有修改、是否需要处理冲突，以及本机是否已确认云端的最新修订。页面保留未提交的修改。核对不会上传数据或改变同步开关。\n\n已同步过的触发器、手势或主题文件暂时缺失时，如果使用内置默认值会改写原配置，桌面端会暂停同步并提示恢复或重新保存。服务返回的同一修订内容发生变化时，客户端也会停止写入。\n\n网页需要在本机启动，手势和轮盘仍需服务支持并在各设备单独开启。详见[账号与同步](https://github.com/ceastld/reflex/blob/main/docs/ACCOUNT_WORKSPACE.md)。\n\n\n源码提交：49e9ebd1eacb003eeb37527b2222deabe459afe9\n构建记录：https://github.com/ceastld/reflex/actions/runs/53210872956\n"
 }
