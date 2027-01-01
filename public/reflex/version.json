@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.139",
-  "version": "0.4.139.0",
-  "publishedAt": "2027-01-01T06:43:43Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.139/OmniTrigger-0.4.139-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.139/SHA256SUMS.txt",
-  "sha256": "cebd68d3e554d63623f430597bb40c0120ea42b4060bc073c7767c577c192d65",
-  "size": 15849072,
-  "notes": "# Reflex 0.4.139\n\n## 手势练习按目标的触发条件评分\n\n在「试画手势」选中一条操作练习时，程序会先排除鼠标键、前缀键或适用范围不相容的画法。例如练习中键 V 粘贴时，右键上的 V 不会再抢走结果，也不会让中键原本画不出的笔迹算作命中。\n\n练习提示和新增画法的回放使用同样的筛选。切回「自由试画」可继续对照列表或方案中的全部启用手势。日常绑定无需调整。\n\n\n源码提交：b56b1a7c94592ab193d79cf40746618a00e61f21\n构建记录：https://github.com/ceastld/reflex/actions/runs/53100653545\n"
+  "release": "0.4.140",
+  "version": "0.4.140.0",
+  "publishedAt": "2027-01-01T07:55:28Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.140/OmniTrigger-0.4.140-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.140/SHA256SUMS.txt",
+  "sha256": "47f9a89506e3009367117cb04777eea0f6b9c31353c28488a9b8bf269ca9ec3c",
+  "size": 15851390,
+  "notes": "# Reflex 0.4.140\n\n## 用中键练习复制、粘贴和退格\n\n在「我的操作」打开「试画手势」，点一条单独用中键触发的手势旁的「练习」。监听开启且主窗口在前台时，看到「按住中键或左键试画」就可以用平时的手势练习。请在画板内单独按下中键，画完在画板内松开。画板显示这一笔的识别结果和本轮命中率，练习不会发送快捷键。\n\n中键试画使用监听端采集的实际轨迹，能提示起笔过慢、距离太短或收笔带钩。在画板内起笔后到外面松开会取消这一笔。画板外起笔和已有组合键照常使用。\n\n\n源码提交：1a7cee8542389f17f0ea9dc3e73fb38f259cd37c\n构建记录：https://github.com/ceastld/reflex/actions/runs/53107825048\n"
 }
