@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.137",
-  "version": "0.4.137.0",
-  "publishedAt": "2027-01-01T05:09:54Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.137/OmniTrigger-0.4.137-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.137/SHA256SUMS.txt",
-  "sha256": "3cf99cfa4e1d6ef655ab961ccabd59c649730c50a090bcca2d716dfea632bdc7",
-  "size": 15853017,
-  "notes": "# Reflex 0.4.137\n\n## 画小 C 时减少「手势太短」的漏判\n\n按住中键画 C 复制时，如果弧线刚好够长，过去可能因为采样跳过了弯曲处的小步而被判太短。现在程序会再检查鼠标实际经过的弧线，弧线轮廓达到 32 个物理像素就有机会命中。\n\n试画和录制也使用同一套检查。原有手势无需重录，反复抖动不能用来补足这段距离。\n\n\n源码提交：56b9526dacfb44b3bbc32949d12ec2e50e0ccd96\n构建记录：https://github.com/ceastld/reflex/actions/runs/53091335825\n"
+  "release": "0.4.138",
+  "version": "0.4.138.0",
+  "publishedAt": "2027-01-01T05:55:24Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.138/OmniTrigger-0.4.138-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.138/SHA256SUMS.txt",
+  "sha256": "a0340987a78665146df7337440d4cc314d6b733579d385cc18a65094f70331d3",
+  "size": 15854039,
+  "notes": "# Reflex 0.4.138\n\n## 同一个鼠标键可以兼顾局部长按和全局手势\n\n如果中键长按只在特定窗口或屏幕边缘生效，同时又绑定了全局手势，过去移动鼠标时可能提前触发普通中键按下，导致整笔手势失效。\n\n现在移出长按范围时，仍能继续画按下时就可用的手势。原地长按、短按点击和手势起步时限保持原有规则。\n\n\n源码提交：ab1d8280c857e5f33df14b62a6c616681f572b2c\n构建记录：https://github.com/ceastld/reflex/actions/runs/53095370214\n"
 }
