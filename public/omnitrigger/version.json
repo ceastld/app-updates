@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.136",
-  "version": "0.4.136.0",
-  "publishedAt": "2027-01-01T04:17:26Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.136/OmniTrigger-0.4.136-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.136/SHA256SUMS.txt",
-  "sha256": "4e9226ab16f810a3c23914bf2a210c07d00354d97d62befcd81f4b668551d1dc",
-  "size": 15853514,
-  "notes": "# Reflex 0.4.136\n\n## 退格手势中途手抖，松手时也能稍微回拉\n\n按住中键向左划再向上挑，横划或上挑中途有轻微抖动，松手又往下回拉了 1 至 4 个物理像素时，更容易识别为退格。一次回拉和分几步回拉都支持。\n\n程序仍优先匹配完整笔迹。试画命中时会提示「已忽略直角手势的抖动和松手偏移」。原有手势无需重录。\n\n\n源码提交：f2285c8ea7f9559e7090c0125108e15d2ed9e863\n构建记录：https://github.com/ceastld/reflex/actions/runs/53085929013\n"
+  "release": "0.4.137",
+  "version": "0.4.137.0",
+  "publishedAt": "2027-01-01T05:09:54Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.137/OmniTrigger-0.4.137-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.137/SHA256SUMS.txt",
+  "sha256": "3cf99cfa4e1d6ef655ab961ccabd59c649730c50a090bcca2d716dfea632bdc7",
+  "size": 15853017,
+  "notes": "# Reflex 0.4.137\n\n## 画小 C 时减少「手势太短」的漏判\n\n按住中键画 C 复制时，如果弧线刚好够长，过去可能因为采样跳过了弯曲处的小步而被判太短。现在程序会再检查鼠标实际经过的弧线，弧线轮廓达到 32 个物理像素就有机会命中。\n\n试画和录制也使用同一套检查。原有手势无需重录，反复抖动不能用来补足这段距离。\n\n\n源码提交：56b9526dacfb44b3bbc32949d12ec2e50e0ccd96\n构建记录：https://github.com/ceastld/reflex/actions/runs/53091335825\n"
 }
