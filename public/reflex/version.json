@@ -1,11 +1,11 @@
 {
   "product": "reflex",
-  "release": "0.4.146",
-  "version": "0.4.146.0",
-  "publishedAt": "2027-01-01T14:44:49Z",
-  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.146/OmniTrigger-0.4.146-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.146/SHA256SUMS.txt",
-  "sha256": "ad2fc6d8f53982c09e12191cb3e952b3c62206499e1f578ed250ac9fd75b5bcf",
-  "size": 15884310,
-  "notes": "# Reflex 0.4.146\n\n## 向左再向上时，两段一起稍微画斜也能识别\n\n按住中键画退格手势，两段仍接近直角，整笔却稍微画斜时，松手后会复核两段的方向和转折位置。练习命中会提示「已识别倾斜的直角」。\n\n完整笔迹已有绑定时仍优先执行原操作。原有绑定无需调整，试画和日常触发使用相同的复核规则。\n\n\n源码提交：d64739bd2f1527bc7b4d36b572b6911dc05f8d2d\n构建记录：https://github.com/ceastld/reflex/actions/runs/53152258832\n"
+  "release": "0.4.147",
+  "version": "0.4.147.0",
+  "publishedAt": "2027-01-01T16:46:06Z",
+  "downloadUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.147/OmniTrigger-0.4.147-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/reflex/releases/download/v0.4.147/SHA256SUMS.txt",
+  "sha256": "54718a68b7c9cf3577f4f442591ddf6bf0c83ff996e991d8a6cb2cec3fc2bcb8",
+  "size": 15874362,
+  "notes": "# Reflex 0.4.147\n\n## 减少长边画斜时的退格漏判\n\n向左再向上时，如果第一段较长又稍微倾斜，整笔可能看起来像一个偏斜的 V。现在尖角没有匹配到操作时，程序会回到原笔迹检查两段是否仍是直角。\n\n整笔和尖角已经命中、需要选择或受到应用范围限制时，都会保留原结果。练习提示和添加画法前的回放采用相同的识别顺序，已有手势无需重录。\n\n\n源码提交：67536d74562a8a246f7e611702ef43c44b708137\n构建记录：https://github.com/ceastld/reflex/actions/runs/53158655104\n"
 }
