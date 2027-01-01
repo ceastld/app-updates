@@ -1,11 +1,11 @@
 {
   "product": "omnitrigger",
-  "release": "0.4.142",
-  "version": "0.4.142.0",
-  "publishedAt": "2027-01-01T10:33:54Z",
-  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.142/OmniTrigger-0.4.142-windows-x86_64.zip",
-  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.142/SHA256SUMS.txt",
-  "sha256": "4d0fc3a34a30af54d93bf67eec4b414a826514af1ff41c19b119683643f8b0c6",
-  "size": 15864580,
-  "notes": "# Reflex 0.4.142\n\n## 减少退格和复制手势的漏判\n\n先向左划一段、再短促上挑时，横段略有倾斜或拐角稍圆也更容易识别为退格。整笔已经匹配到其他操作时，仍优先采用原结果。\n\n画小 C 复制时，开口刚好达到半高、或起点和终点略有错位的弧线也会复核。原始轨迹和弧线轮廓都要达到 32 个物理像素。\n\n中键练习与日常手势共用这两项改进。已有手势无需重新录制。\n\n\n源码提交：2dc4ad5b5ee95deeca4d4f147ccbfc47959620ea\n构建记录：https://github.com/ceastld/reflex/actions/runs/53124903909\n"
+  "release": "0.4.143",
+  "version": "0.4.143.0",
+  "publishedAt": "2027-01-01T11:40:49Z",
+  "downloadUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.143/OmniTrigger-0.4.143-windows-x86_64.zip",
+  "sha256SumsUrl": "https://github.com/ceastld/omnitrigger/releases/download/v0.4.143/SHA256SUMS.txt",
+  "sha256": "6434e612c4636f2193953e6e07675931a7b87b8503e7486dbf70d464c9a18d56",
+  "size": 15877230,
+  "notes": "# Reflex 0.4.143\n\n## 核对刚才未命中的中键手势\n\n单独按住中键画完一笔，轨迹已经足够长却没有匹配到操作时，打开「我的操作」就能看到最近一笔的缩略图。点「核对这笔」可查看原因，只对照起笔时实际参与匹配的手势。\n\n选「练习」可以从零开始试画。选「添加这笔」会先生成待确认方案，确认后才新增画法，原手势保留。\n\n未打开的提示在五分钟后消失，也可点「忽略」。回看只在本次运行的内存中保留归一化形状和必要的匹配信息，不保存屏幕坐标。\n\n\n源码提交：36d62c72f9f6fc5a09f895e8bcdb007f0fbe1502\n构建记录：https://github.com/ceastld/reflex/actions/runs/53131294777\n"
 }
